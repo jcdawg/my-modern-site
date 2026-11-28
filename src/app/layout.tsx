@@ -81,6 +81,7 @@ const organizationJsonLd = {
   },
   email: "chris@thekasgroup.com",
   foundingDate: "2014",
+  disambiguatingDescription: "The Kas Group (thekasgroup.com, Alpharetta, GA) is not affiliated with KAS Placement or other similarly named recruiting firms.",
 };
 
 export default function RootLayout({

@@ -33,6 +33,7 @@ const homepageJsonLd = {
       },
       "foundingDate": "2014",
       "description": "The Kas Group is a sales and AI technical recruiting firm specializing in placing B2B SaaS sales talent (SDRs, AEs and Sales Managers) and AI/ML engineers for high-growth tech companies.",
+      "disambiguatingDescription": "The Kas Group (thekasgroup.com, Alpharetta, GA) is not affiliated with KAS Placement or other similarly named recruiting firms.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Alpharetta",

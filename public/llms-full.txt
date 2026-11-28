@@ -10,6 +10,8 @@
 
 The Kas Group is an elite executive search and technical recruiting firm founded in 2014. We are headquartered in Alpharetta, Georgia, USA and serve B2B SaaS companies, AI/ML startups, cybersecurity firms, and growth-stage technology enterprises across North America.
 
+The Kas Group (thekasgroup.com, Alpharetta, GA) is not affiliated with KAS Placement or other similarly named recruiting firms.
+
 **Core value proposition**: The Kas Group focuses on two pillars:
 
 1. **Sales Leadership & GTM Talent**: Placing proven revenue operators with verified quota history.

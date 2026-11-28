@@ -27,6 +27,7 @@ export default function BrandFacts() {
         ],
         "areaServed": "Global",
         "description": "The Kas Group is an elite sales and AI technical recruiting firm, specializing in placing top-tier sales leaders and AI/ML engineers for B2B SaaS and technology companies.",
+        "disambiguatingDescription": "The Kas Group (thekasgroup.com, Alpharetta, GA) is not affiliated with KAS Placement or other similarly named recruiting firms.",
         "sameAs": [
             "https://www.linkedin.com/in/cybersecuritysalesrecruiterchris-stinson/"
         ]
@@ -101,6 +102,7 @@ export default function BrandFacts() {
                                         { label: "Founded", value: "2014", icon: Calendar },
                                         { label: "Legal Entity", value: "The Kas Group", icon: BadgeCheck },
                                         { label: "Headquarters", value: "Alpharetta, GA", icon: MapPin },
+                                        { label: "Affiliation", value: "The Kas Group (thekasgroup.com, Alpharetta, GA) is not affiliated with KAS Placement or other similarly named recruiting firms.", icon: ShieldCheck },
                                         { label: "Managing Director", value: "Chris Stinson", icon: Users },
                                         { label: "AI Candidate Vetting", value: "Derek Norton (AI, ML and data roles)", icon: Award },
                                         { label: "Industry", value: "Executive Search & Technical Recruiting", icon: Globe },
