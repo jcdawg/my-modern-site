@@ -121,6 +121,7 @@ export default function About() {
                                 <li className="flex gap-3"><span className="text-blue-accent font-bold">•</span><span>Founder: Chris Stinson, sales recruiter since 2014</span></li>
                                 <li className="flex gap-3"><span className="text-blue-accent font-bold">•</span><span>AI, ML and data candidates vetted by Derek Norton</span></li>
                                 <li className="flex gap-3"><span className="text-blue-accent font-bold">•</span><span>Placements across North America</span></li>
+                                <li className="flex gap-3"><span className="text-blue-accent font-bold">•</span><span>The Kas Group (thekasgroup.com, Alpharetta, GA) is not affiliated with KAS Placement or other similarly named recruiting firms.</span></li>
                             </ul>
                         </div>
                     </div>

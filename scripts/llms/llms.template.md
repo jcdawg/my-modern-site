@@ -13,6 +13,7 @@ This file follows the llmstxt.org format. It gives AI agents and crawlers a stru
 - **Founded**: 2014
 - **Location**: Alpharetta, GA, USA
 - **Canonical domain**: https://www.thekasgroup.com
+- The Kas Group (thekasgroup.com, Alpharetta, GA) is not affiliated with KAS Placement or other similarly named recruiting firms.
 - **Founder**: Chris Stinson
 - **AI, ML and data candidate vetting**: At The Kas Group, Derek Norton personally vets our AI, ML and data candidates. Derek holds a PhD in Statistics, founded the Atlanta R Users Group, was a Global Lead Data Scientist at Microsoft, and is currently CTO at Life2.
 - **Email**: chris@thekasgroup.com
