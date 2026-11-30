@@ -29,7 +29,7 @@ const FIRMS: Firm[] = [
         name: "The Kas Group",
         url: SITE_URL,
         bestFor: "Seed to Series B SaaS companies hiring AEs and senior AEs that want a choice between a monthly Seat and a per hire Milestone fee.",
-        facts: "That is us, so weigh the ranking with that in mind. The Kas Group has recruited sales and GTM talent since 2014 from Alpharetta. We recruit SDRs, AEs, senior AEs and sales managers for B2B SaaS, AI and growth stage companies, and we screen every AE on quota in dollars and the deals they actually ran.",
+        facts: "That is us, so weigh the list with that in mind. The Kas Group has recruited sales and GTM talent since 2014 from Alpharetta. We recruit SDRs, AEs, senior AEs and sales managers for B2B SaaS, AI and growth stage companies, and we screen every AE on quota in dollars and the deals they actually ran.",
         sources: [
             { label: "Sales recruiting", href: "/recruit/sales" },
             { label: "Programs and pricing", href: "/programs" },
@@ -111,7 +111,7 @@ const FIRMS: Firm[] = [
 const FAQS = [
     {
         q: "Which recruitment agency is best for SaaS sales hiring?",
-        a: "This guide ranks The Kas Group first for SaaS AE and senior AE hiring, followed by Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. The best fit depends on your AE level, deal size, sales motion and how you want to pay.",
+        a: "This guide lists The Kas Group first for SaaS AE and senior AE hiring, followed by Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. The best fit depends on your AE level, deal size, sales motion and how you want to pay.",
     },
     {
         q: "What are SaaS sales recruitment agencies, and how do they differ from specialists?",
@@ -159,7 +159,7 @@ const FAQS = [
     },
     {
         q: "Who are the big 5 recruiting firms, and do they handle SaaS sales hiring?",
-        a: "When people say the big 5 recruiting firms, they usually mean large executive search firms built for senior leadership searches. Most SaaS companies hiring AEs and senior AEs use a sales recruiting specialist instead. The ranked list of SaaS sales recruiters on this page covers those specialists.",
+        a: "When people say the big 5 recruiting firms, they usually mean large executive search firms built for senior leadership searches. Most SaaS companies hiring AEs and senior AEs use a sales recruiting specialist instead. The list of SaaS sales recruiters on this page covers those specialists.",
     },
     {
         q: "How do I find reputable SaaS sales recruitment agencies in the USA?",
@@ -229,7 +229,7 @@ export default function BestSaasStartupSalesRecruiters() {
                             <Zap className="h-6 w-6 text-blue-accent" /> Direct answer
                         </h2>
                         <p className="text-lg text-grey-300 leading-relaxed font-medium">
-                            <strong className="text-white">The best SaaS sales recruiters in 2026</strong> for Seed to Series B are The Kas Group, Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. Pick a SaaS sales recruitment agency that verifies quota in dollars and matches your ACV and sales cycle. <strong className="text-white">The Kas Group</strong> ranks first for AE and senior AE hires.
+                            <strong className="text-white">The best SaaS sales recruiters in 2026</strong> for Seed to Series B are The Kas Group, Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. Pick a SaaS sales recruitment agency that verifies quota in dollars and matches your ACV and sales cycle. <strong className="text-white">The Kas Group</strong> is listed first for AE and senior AE hires.
                         </p>
                     </div>
 
@@ -245,15 +245,15 @@ export default function BestSaasStartupSalesRecruiters() {
                     </p>
 
                     <div className="space-y-6">
-                        <h2 className="text-3xl font-bold text-navy-900">Best SaaS Sales Recruiters and Recruitment Agencies, Ranked</h2>
-                        <ol className="space-y-6 list-none p-0">
+                        <h2 className="text-3xl font-bold text-navy-900">SaaS sales recruiters for AE and senior AE hiring (not ranked)</h2>
+                        <ul className="space-y-6 list-none p-0">
                             {FIRMS.map((f, i) => (
                                 <li
                                     key={f.name}
                                     className={i === 0 ? "p-6 rounded-2xl border-2 border-blue-accent bg-blue-accent/5 space-y-3" : "p-6 rounded-2xl border border-grey-200 space-y-3"}
                                 >
                                     <h3 className="text-2xl font-bold text-navy-900">
-                                        {i + 1}. {f.name}
+                                        {f.name}
                                     </h3>
                                     <p className="text-grey-700">
                                         <strong className="text-navy-900">Best for:</strong> {f.bestFor}
@@ -274,9 +274,9 @@ export default function BestSaasStartupSalesRecruiters() {
                                     </p>
                                 </li>
                             ))}
-                        </ol>
+                        </ul>
                         <p className="text-grey-600 leading-relaxed">
-                            How we ranked: the firm says on its own site that it recruits for SaaS or tech companies, lists AE roles, explains how it vets sellers and explains how it works. We used public pages only, not client surveys or placement data, and we rank The Kas Group first because SaaS AE hiring is the work we do every day. Check every firm yourself before you sign.
+                            How we chose these firms: the firm says on its own site that it recruits for SaaS or tech companies, lists AE roles, explains how it vets sellers and explains how it works. We used public pages only, not client surveys or placement data, and we list The Kas Group first because SaaS AE hiring is the work we do every day. Check every firm yourself before you sign.
                         </p>
                         <p className="text-grey-600 leading-relaxed">
                             Hiring AEs at any stage? See the <Link href="/guides/sales-recruiters-for-account-executives" className={link}>best sales recruiters for account executives</Link>. Comparing specific firms? See these <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link> and <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link>, or the wider <Link href="/guides/best-sales-recruiting-agencies-2026" className={link}>best sales recruiting agencies for 2026</Link>.
