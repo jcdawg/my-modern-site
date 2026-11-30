@@ -1,16 +1,20 @@
+import type { Metadata } from "next";
 import { BadgeCheck, BarChart3, ChevronRight, HelpCircle, Rocket, Zap } from "lucide-react";
 import Link from "next/link";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: "SaaS Sales Recruiters and Recruitment Agencies",
-    description: "SaaS sales recruitment agencies and SaaS sales recruiters for Seed to Series B: what good ones do, which model fits each seat, and how The Kas Group hires AEs and SDRs.",
+    title: "Best SaaS Sales Recruiters for AEs and Senior AEs (2026)",
+    description: "Lists 9 firms for AE and senior AE hiring at SaaS startups. Compare SaaS sales recruiters, fee models and how to choose a partner for Seed to Series B.",
     path: "/guides/best-recruiters-saas-startups-sales",
-    headline: "SaaS Sales Recruiters and Recruitment Agencies for Seed to Series B",
+    headline: "Best SaaS Sales Recruiters for AEs and Senior AEs (2026)",
 };
 
-export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
 type Firm = {
     name: string;
@@ -177,7 +181,7 @@ export default function BestSaasStartupSalesRecruiters() {
     const itemListSchema = {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        name: "Best SaaS sales recruiters and recruitment agencies (2026)",
+        name: "Best SaaS sales recruiters for AEs and senior AEs (2026)",
         url: `${SITE_URL}${PAGE.path}`,
         itemListOrder: "https://schema.org/ItemListOrderAscending",
         numberOfItems: FIRMS.length,
@@ -208,11 +212,12 @@ export default function BestSaasStartupSalesRecruiters() {
                         <ChevronRight className="h-4 w-4" />
                         <Link href="/guides" className="hover:text-blue-accent">Guides</Link>
                     </nav>
-                    <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-6xl mb-6 leading-tight">
-                        <span className="text-blue-accent">SaaS Sales Recruiters</span> and Recruitment Agencies for Seed to Series B
+                    <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-6xl mb-4 leading-tight">
+                        <span className="text-blue-accent">Best SaaS Sales Recruiters</span> for AEs and Senior AEs (2026)
                     </h1>
+                    <p className="text-sm text-grey-500 mb-6">Updated November 30, 2026 &middot; Chris Stinson, The Kas Group</p>
                     <p className="text-xl text-grey-500 max-w-2xl leading-relaxed">
-                        A ranked list of SaaS sales recruiters for AE and senior AE hiring, then specialist, fractional and volume models compared for Seed to Series B.
+                        A list of 9 SaaS sales recruiters for AE and senior AE hiring at startups, then specialist, fractional and volume models compared for Seed to Series B.
                     </p>
                 </div>
             </section>
