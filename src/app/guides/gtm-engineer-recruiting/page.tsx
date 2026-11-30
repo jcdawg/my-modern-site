@@ -4,11 +4,11 @@ import { pageMetadata } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: "GTM Engineer Recruiting and Sales Engineer Hiring",
+    title: "GTM Engineer Recruiters: How to Hire (2026)",
     description:
-        "How to recruit a GTM engineer vs a sales engineer: what to screen for, public-source pay ranges, and how The Kas Group runs these searches.",
+        "Who recruits GTM engineers, how The Kas Group runs these searches, GTM engineer vs sales engineer, and public-source pay ranges.",
     path: "/guides/gtm-engineer-recruiting",
-    headline: "GTM Engineer Recruiting: How to Hire GTM Engineers and Sales Engineers",
+    headline: "GTM Engineer Recruiters: How to Hire GTM Engineers and Sales Engineers",
 };
 
 export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
@@ -22,12 +22,24 @@ const SRC = {
 
 const FAQS = [
     {
+        q: "Who recruits GTM engineers?",
+        a: "The Kas Group recruits GTM engineers and sales engineers for B2B SaaS and complex tech teams. We lock the archetype first, then screen for shipping proof on builder seats or deal support on classic sales engineer seats. These searches run on Kas Seat or Kas Directed Pursuit. Pricing is on the programs page.",
+    },
+    {
         q: "What is a GTM engineer?",
         a: "TechCrunch reports that Clay coined the title in 2023. Clay describes GTM engineers as people who build automated revenue workflows instead of doing each go-to-market task by hand. That is outside data, not a Kas placement definition.",
     },
     {
         q: "What is the difference between a GTM engineer and a sales engineer?",
         a: "A sales engineer sells technical products and supports AEs on demos, discovery and deal design. BLS covers that occupation. A GTM engineer usually builds outbound and revenue systems with tools like Clay, CRM and code. Some postings blur the titles, so read the job for customer facing vs internal builder work.",
+    },
+    {
+        q: "Are GTM engineers in demand?",
+        a: "Outside sources show a lot of open roles, with different counts. TechCrunch reports Clay coined the title in 2023 and says about 100 GTM engineering listings appear each month (Clay's own count). A GTM Council guest post drew on 1,394 listings, 781 open at the time. Revnu Partners found about 211 unique employers hiring in late May 2026. That is outside data, not a Kas dataset.",
+    },
+    {
+        q: "What should I look for when hiring a GTM engineer?",
+        a: "Lock the archetype first: internal builder, customer facing GTM engineer, or classic sales engineer. For a builder seat, ask for one workflow they shipped, what broke, and how sales used it. For a sales engineer seat, look for product fluency, a live demo, and how they partnered with an AE on a committee deal.",
     },
     {
         q: "How much do sales engineers make?",
@@ -73,12 +85,12 @@ export default function GtmEngineerRecruiting() {
                         <ChevronRight className="h-4 w-4" />
                         <Link href="/guides" className="hover:text-blue-accent">Guides</Link>
                         <ChevronRight className="h-4 w-4" />
-                        <span className="text-grey-600">GTM Engineer Recruiting</span>
+                        <span className="text-grey-600">GTM Engineer Recruiters</span>
                     </nav>
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl mb-6 leading-tight">
-                        GTM Engineer Recruiting: How to Hire GTM Engineers and Sales Engineers
+                        GTM Engineer Recruiters: How to Hire GTM Engineers and Sales Engineers
                     </h1>
-                    <p className="text-sm text-grey-500">November 9, 2026 &middot; Chris Stinson, The Kas Group</p>
+                    <p className="text-sm text-grey-500">Published November 9, 2026 &middot; Updated November 30, 2026 &middot; Chris Stinson, The Kas Group</p>
                 </div>
             </section>
 
@@ -87,7 +99,7 @@ export default function GtmEngineerRecruiting() {
                     <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
                         <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
                         <p className="text-base text-grey-700 leading-relaxed">
-                            A GTM engineer builds automated go to market systems. A sales engineer sells technical products and supports AEs on deals. Screen them differently. For pay, use named public sources only: <a href={SRC.bls} className={link}>BLS</a> puts sales engineers at a $124,900 median wage in May 2025, and <a href={SRC.revnu} className={link}>Revnu Partners</a> found a $159,500 median midpoint across 70 disclosed GTM engineer ranges in June 2026. The Kas Group recruits both roles for B2B SaaS and complex tech teams.
+                            The Kas Group recruits GTM engineers and sales engineers for B2B SaaS and complex tech teams. A GTM engineer builds automated go to market systems, often with Clay, CRM and code. GTM engineer recruiters lock the seat archetype first, then screen for shipping proof on builder seats or deal support on classic sales engineer seats. The Kas Group runs these searches on Kas Seat or Kas Directed Pursuit.
                         </p>
                     </div>
 
@@ -96,7 +108,7 @@ export default function GtmEngineerRecruiting() {
                     </p>
 
                     <div className="space-y-4">
-                        <h2 className={h2}>My View: Why This Hire Is Hot</h2>
+                        <h2 className={h2}>My View: Are GTM Engineers in Demand?</h2>
                         <p>
                             There is a big push right now, and a lot of open roles, for go to market engineers. Founders who used to ask only about SDRs now ask about GTM engineers in the same breath. That is my observation from conversations, not a Kas dataset.
                         </p>
@@ -123,7 +135,7 @@ export default function GtmEngineerRecruiting() {
                     </div>
 
                     <div className="space-y-4">
-                        <h2 className={h2}>What to Screen For</h2>
+                        <h2 className={h2}>What to Look for When Hiring a GTM Engineer</h2>
                         <p>My view on a practical screen:</p>
                         <ul className="list-disc pl-6 space-y-2">
                             <li><strong className="text-navy-900">For a GTM engineer (builder):</strong> proof they shipped a workflow, not only configured a tool. Ask for one system they built, what broke, and how sales used it.</li>

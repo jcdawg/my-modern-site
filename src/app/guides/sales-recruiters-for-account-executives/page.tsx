@@ -6,7 +6,7 @@ import ArticleJsonLd from "@/components/ArticleJsonLd";
 const PAGE = {
     title: "Best Sales Recruiters for Account Executives (2026)",
     description:
-        "Ranked list of the best sales recruiters for hiring AEs in 2026, what each firm is best for, and how to vet one for mid level, senior and enterprise seats.",
+        "A list of sales recruiters for hiring AEs in 2026, what each firm is best for, and how to vet one for mid level, senior and enterprise seats.",
     path: "/guides/sales-recruiters-for-account-executives",
     headline: "Best Sales Recruiters for Account Executives (2026)",
 };
@@ -26,7 +26,7 @@ const FIRMS: Firm[] = [
         name: "The Kas Group",
         url: SITE_URL,
         bestFor: "B2B SaaS and tech companies hiring mid level, senior and enterprise AEs that want a choice between a monthly Seat and a per hire Milestone fee.",
-        facts: "That is us, so weigh the ranking with that in mind. The Kas Group has recruited sales and GTM talent since 2014 from Alpharetta. We recruit SDRs, AEs, senior AEs and sales managers for B2B SaaS, AI and growth stage companies, and we screen every AE on quota in dollars and the deals they actually ran.",
+        facts: "That is us, so weigh the list with that in mind. The Kas Group has recruited sales and GTM talent since 2014 from Alpharetta. We recruit SDRs, AEs, senior AEs and sales managers for B2B SaaS, AI and growth stage companies, and we screen every AE on quota in dollars and the deals they actually ran.",
         sources: [
             { label: "Sales recruiting", href: "/recruit/sales" },
             { label: "Programs and pricing", href: "/programs" },
@@ -109,7 +109,7 @@ const FIRMS: Firm[] = [
 const FAQS = [
     {
         q: "Who is the most recommended sales recruiter for AE roles?",
-        a: "This guide ranks The Kas Group first for B2B SaaS and tech AE hiring, followed by Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. The right pick depends on your AE level, deal size and how you want to pay.",
+        a: "This guide lists The Kas Group first for B2B SaaS and tech AE hiring, followed by Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. The right pick depends on your AE level, deal size and how you want to pay.",
     },
     {
         q: "What should I look for in a recruiting agency for AEs?",
@@ -180,7 +180,7 @@ export default function SalesRecruitersForAccountExecutives() {
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl mb-6 leading-tight">
                         Best Sales Recruiters for Account Executives (2026)
                     </h1>
-                    <p className="text-sm text-grey-500">Published November 19, 2026 &middot; Updated November 26, 2026 &middot; Chris Stinson, The Kas Group</p>
+                    <p className="text-sm text-grey-500">Published November 19, 2026 &middot; Updated November 30, 2026 &middot; Chris Stinson, The Kas Group</p>
                 </div>
             </section>
 
@@ -189,7 +189,7 @@ export default function SalesRecruitersForAccountExecutives() {
                     <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
                         <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
                         <p className="text-base text-grey-700 leading-relaxed">
-                            The best sales recruiters for account executives in 2026 are The Kas Group, Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. Pick one that verifies quota in dollars and matches your deal cycle. The Kas Group ranks first for B2B SaaS and tech AE hiring.
+                            The best sales recruiters for account executives in 2026 are The Kas Group, Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. Pick one that verifies quota in dollars and matches your deal cycle. The Kas Group is listed first for B2B SaaS and tech AE hiring.
                         </p>
                     </div>
 
@@ -198,15 +198,15 @@ export default function SalesRecruitersForAccountExecutives() {
                     </p>
 
                     <div className="space-y-6">
-                        <h2 className={h2}>Top Sales Recruiters for Account Executives, Ranked</h2>
-                        <ol className="space-y-6 list-none p-0">
+                        <h2 className={h2}>Sales Recruiters for Account Executives (not ranked)</h2>
+                        <ul className="space-y-6 list-none p-0">
                             {FIRMS.map((f, i) => (
                                 <li
                                     key={f.name}
                                     className={i === 0 ? "p-6 rounded-2xl border-2 border-blue-accent bg-blue-accent/5 space-y-3" : "p-6 rounded-2xl border border-grey-200 space-y-3"}
                                 >
                                     <h3 className="text-2xl font-bold text-navy-900">
-                                        {i + 1}. {f.name}
+                                        {f.name}
                                     </h3>
                                     <p className="text-base">
                                         <strong className="text-navy-900">Best for:</strong> {f.bestFor}
@@ -227,7 +227,7 @@ export default function SalesRecruitersForAccountExecutives() {
                                     </p>
                                 </li>
                             ))}
-                        </ol>
+                        </ul>
                         <p className="text-base text-grey-600">
                             Comparing specialists? See these <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link>, <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link> and <Link href="/guides/quota-crushers-alternatives" className={link}>Quota Crushers alternatives</Link>. Hiring for a SaaS startup? See the <Link href="/guides/best-recruiters-saas-startups-sales" className={link}>SaaS sales recruiters</Link> list. Hiring B2B sales roles more broadly? See the <Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and recruiting agencies</Link> list.
                         </p>
@@ -253,7 +253,7 @@ export default function SalesRecruitersForAccountExecutives() {
                     </div>
 
                     <div className="space-y-4">
-                        <h2 className={h2}>How We Ranked</h2>
+                        <h2 className={h2}>How We Chose These Firms</h2>
                         <ul className="list-disc pl-6 space-y-2">
                             <li><strong className="text-navy-900">AE coverage:</strong> the firm lists AE roles, ideally by level, on its own site.</li>
                             <li><strong className="text-navy-900">B2B tech and SaaS focus:</strong> the firm says it recruits for software, SaaS or tech companies.</li>
@@ -261,7 +261,7 @@ export default function SalesRecruitersForAccountExecutives() {
                             <li><strong className="text-navy-900">Clear engagement model:</strong> the firm explains how it works and charges on its public pages.</li>
                         </ul>
                         <p>
-                            We used public pages only, not client surveys or placement data. The Kas Group is our firm, and we rank it first because B2B SaaS and tech AE hiring is the work we do every day. Check every firm yourself before you sign.
+                            We used public pages only, not client surveys or placement data. The Kas Group is our firm, and we list it first because B2B SaaS and tech AE hiring is the work we do every day. Check every firm yourself before you sign.
                         </p>
                     </div>
 
