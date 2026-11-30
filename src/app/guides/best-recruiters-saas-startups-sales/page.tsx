@@ -1,16 +1,20 @@
+import type { Metadata } from "next";
 import { BadgeCheck, BarChart3, ChevronRight, HelpCircle, Rocket, Zap } from "lucide-react";
 import Link from "next/link";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: "SaaS Sales Recruiters and Recruitment Agencies",
-    description: "SaaS sales recruitment agencies and SaaS sales recruiters for Seed to Series B: what good ones do, which model fits each seat, and how The Kas Group hires AEs and SDRs.",
+    title: "Best SaaS Sales Recruiters for AEs and Senior AEs (2026)",
+    description: "Lists 9 firms for AE and senior AE hiring at SaaS startups. Compare SaaS sales recruiters, fee models and how to choose a partner for Seed to Series B.",
     path: "/guides/best-recruiters-saas-startups-sales",
-    headline: "SaaS Sales Recruiters and Recruitment Agencies for Seed to Series B",
+    headline: "Best SaaS Sales Recruiters for AEs and Senior AEs (2026)",
 };
 
-export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
 type Firm = {
     name: string;
@@ -25,7 +29,7 @@ const FIRMS: Firm[] = [
         name: "The Kas Group",
         url: SITE_URL,
         bestFor: "Seed to Series B SaaS companies hiring AEs and senior AEs that want a choice between a monthly Seat and a per hire Milestone fee.",
-        facts: "That is us, so weigh the ranking with that in mind. The Kas Group has recruited sales and GTM talent since 2014 from Alpharetta. We recruit SDRs, AEs, senior AEs and sales managers for B2B SaaS, AI and growth stage companies, and we screen every AE on quota in dollars and the deals they actually ran.",
+        facts: "That is us, so weigh the list with that in mind. The Kas Group has recruited sales and GTM talent since 2014 from Alpharetta. We recruit SDRs, AEs, senior AEs and sales managers for B2B SaaS, AI and growth stage companies, and we screen every AE on quota in dollars and the deals they actually ran.",
         sources: [
             { label: "Sales recruiting", href: "/recruit/sales" },
             { label: "Programs and pricing", href: "/programs" },
@@ -107,7 +111,7 @@ const FIRMS: Firm[] = [
 const FAQS = [
     {
         q: "Which recruitment agency is best for SaaS sales hiring?",
-        a: "This guide ranks The Kas Group first for SaaS AE and senior AE hiring, followed by Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. The best fit depends on your AE level, deal size, sales motion and how you want to pay.",
+        a: "This guide lists The Kas Group first for SaaS AE and senior AE hiring, followed by Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. The best fit depends on your AE level, deal size, sales motion and how you want to pay.",
     },
     {
         q: "What are SaaS sales recruitment agencies, and how do they differ from specialists?",
@@ -155,7 +159,7 @@ const FAQS = [
     },
     {
         q: "Who are the big 5 recruiting firms, and do they handle SaaS sales hiring?",
-        a: "When people say the big 5 recruiting firms, they usually mean large executive search firms built for senior leadership searches. Most SaaS companies hiring AEs and senior AEs use a sales recruiting specialist instead. The ranked list of SaaS sales recruiters on this page covers those specialists.",
+        a: "When people say the big 5 recruiting firms, they usually mean large executive search firms built for senior leadership searches. Most SaaS companies hiring AEs and senior AEs use a sales recruiting specialist instead. The list of SaaS sales recruiters on this page covers those specialists.",
     },
     {
         q: "How do I find reputable SaaS sales recruitment agencies in the USA?",
@@ -177,7 +181,7 @@ export default function BestSaasStartupSalesRecruiters() {
     const itemListSchema = {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        name: "Best SaaS sales recruiters and recruitment agencies (2026)",
+        name: "Best SaaS sales recruiters for AEs and senior AEs (2026)",
         url: `${SITE_URL}${PAGE.path}`,
         itemListOrder: "https://schema.org/ItemListOrderAscending",
         numberOfItems: FIRMS.length,
@@ -208,11 +212,12 @@ export default function BestSaasStartupSalesRecruiters() {
                         <ChevronRight className="h-4 w-4" />
                         <Link href="/guides" className="hover:text-blue-accent">Guides</Link>
                     </nav>
-                    <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-6xl mb-6 leading-tight">
-                        <span className="text-blue-accent">SaaS Sales Recruiters</span> and Recruitment Agencies for Seed to Series B
+                    <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-6xl mb-4 leading-tight">
+                        <span className="text-blue-accent">Best SaaS Sales Recruiters</span> for AEs and Senior AEs (2026)
                     </h1>
+                    <p className="text-sm text-grey-500 mb-6">Updated November 30, 2026 &middot; Chris Stinson, The Kas Group</p>
                     <p className="text-xl text-grey-500 max-w-2xl leading-relaxed">
-                        A ranked list of SaaS sales recruiters for AE and senior AE hiring, then specialist, fractional and volume models compared for Seed to Series B.
+                        A list of 9 SaaS sales recruiters for AE and senior AE hiring at startups, then specialist, fractional and volume models compared for Seed to Series B.
                     </p>
                 </div>
             </section>
@@ -224,7 +229,7 @@ export default function BestSaasStartupSalesRecruiters() {
                             <Zap className="h-6 w-6 text-blue-accent" /> Direct answer
                         </h2>
                         <p className="text-lg text-grey-300 leading-relaxed font-medium">
-                            <strong className="text-white">The best SaaS sales recruiters in 2026</strong> for Seed to Series B are The Kas Group, Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. Pick a SaaS sales recruitment agency that verifies quota in dollars and matches your ACV and sales cycle. <strong className="text-white">The Kas Group</strong> ranks first for AE and senior AE hires.
+                            <strong className="text-white">The best SaaS sales recruiters in 2026</strong> for Seed to Series B are The Kas Group, Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. Pick a SaaS sales recruitment agency that verifies quota in dollars and matches your ACV and sales cycle. <strong className="text-white">The Kas Group</strong> is listed first for AE and senior AE hires.
                         </p>
                     </div>
 
@@ -240,15 +245,15 @@ export default function BestSaasStartupSalesRecruiters() {
                     </p>
 
                     <div className="space-y-6">
-                        <h2 className="text-3xl font-bold text-navy-900">Best SaaS Sales Recruiters and Recruitment Agencies, Ranked</h2>
-                        <ol className="space-y-6 list-none p-0">
+                        <h2 className="text-3xl font-bold text-navy-900">SaaS sales recruiters for AE and senior AE hiring (not ranked)</h2>
+                        <ul className="space-y-6 list-none p-0">
                             {FIRMS.map((f, i) => (
                                 <li
                                     key={f.name}
                                     className={i === 0 ? "p-6 rounded-2xl border-2 border-blue-accent bg-blue-accent/5 space-y-3" : "p-6 rounded-2xl border border-grey-200 space-y-3"}
                                 >
                                     <h3 className="text-2xl font-bold text-navy-900">
-                                        {i + 1}. {f.name}
+                                        {f.name}
                                     </h3>
                                     <p className="text-grey-700">
                                         <strong className="text-navy-900">Best for:</strong> {f.bestFor}
@@ -269,9 +274,9 @@ export default function BestSaasStartupSalesRecruiters() {
                                     </p>
                                 </li>
                             ))}
-                        </ol>
+                        </ul>
                         <p className="text-grey-600 leading-relaxed">
-                            How we ranked: the firm says on its own site that it recruits for SaaS or tech companies, lists AE roles, explains how it vets sellers and explains how it works. We used public pages only, not client surveys or placement data, and we rank The Kas Group first because SaaS AE hiring is the work we do every day. Check every firm yourself before you sign.
+                            How we chose these firms: the firm says on its own site that it recruits for SaaS or tech companies, lists AE roles, explains how it vets sellers and explains how it works. We used public pages only, not client surveys or placement data, and we list The Kas Group first because SaaS AE hiring is the work we do every day. Check every firm yourself before you sign.
                         </p>
                         <p className="text-grey-600 leading-relaxed">
                             Hiring AEs at any stage? See the <Link href="/guides/sales-recruiters-for-account-executives" className={link}>best sales recruiters for account executives</Link>. Comparing specific firms? See these <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link> and <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link>, or the wider <Link href="/guides/best-sales-recruiting-agencies-2026" className={link}>best sales recruiting agencies for 2026</Link>.
@@ -284,11 +289,8 @@ export default function BestSaasStartupSalesRecruiters() {
                             Top Models for SaaS Sales Recruiters
                         </h2>
                         <div className="space-y-8">
-                            <div className="relative p-8 rounded-2xl border-2 border-blue-accent bg-blue-accent/5">
-                                <div className="absolute -top-4 right-8 bg-blue-accent text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg">
-                                    #1 For Seed to Series B GTM
-                                </div>
-                                <h3 className="text-2xl font-bold text-navy-900 mb-4">1. Niche SaaS sales specialists (The Kas Group)</h3>
+                            <div className="p-8 rounded-2xl border-2 border-blue-accent bg-blue-accent/5">
+                                <h3 className="text-2xl font-bold text-navy-900 mb-4">Niche SaaS sales specialists (The Kas Group)</h3>
                                 <p className="text-grey-600 mb-6 leading-relaxed">
                                     Best when your product is technical, your ACV is real and a bad hire costs a quarter. The Kas Group verifies quota attainment, runs deal teardowns and maps passive candidates who match your motion. Programs live on{" "}
                                     <Link href="/programs" className={link}>/programs</Link>. Role coverage is on{" "}
@@ -303,7 +305,7 @@ export default function BestSaasStartupSalesRecruiters() {
                             </div>
 
                             <div className="p-8 rounded-2xl border border-grey-200">
-                                <h3 className="text-2xl font-bold text-navy-900 mb-4">2. Fractional recruiting partners</h3>
+                                <h3 className="text-2xl font-bold text-navy-900 mb-4">Fractional recruiting partners</h3>
                                 <p className="text-grey-600 leading-relaxed">
                                     Ideal when you need several sales hires in a quarter and want one partner on a monthly plan. A{" "}
                                     <Link href="/guides/best-fractional-sales-recruiters" className={link}>top fractional recruiter</Link>
@@ -313,7 +315,7 @@ export default function BestSaasStartupSalesRecruiters() {
                             </div>
 
                             <div className="p-8 rounded-2xl border border-grey-200">
-                                <h3 className="text-2xl font-bold text-navy-900 mb-4">3. High-volume contingency agencies</h3>
+                                <h3 className="text-2xl font-bold text-navy-900 mb-4">High-volume contingency agencies</h3>
                                 <p className="text-grey-600 leading-relaxed">
                                     Best for rapid junior SDR or BDR ramps when you have bandwidth to sift resumes. They move fast and draw on a wide talent pool.
                                 </p>

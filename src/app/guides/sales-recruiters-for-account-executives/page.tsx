@@ -334,7 +334,7 @@ export default function SalesRecruitersForAccountExecutives() {
                             <li><Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link></li>
                             <li><Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link></li>
                             <li><Link href="/guides/quota-crushers-alternatives" className={link}>Quota Crushers alternatives</Link></li>
-                            <li><Link href="/guides/best-recruiters-saas-startups-sales" className={link}>SaaS sales recruiters and recruitment agencies</Link></li>
+                            <li><Link href="/guides/best-recruiters-saas-startups-sales" className={link}>Best SaaS recruiters for AE and senior AE hiring</Link></li>
                             <li><Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and recruiting agencies</Link></li>
                         </ul>
                     </div>

@@ -360,7 +360,7 @@ export default function BettsRecruitingAlternatives() {
                             <li><Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link></li>
                             <li><Link href="/guides/quota-crushers-alternatives" className={link}>Quota Crushers alternatives</Link></li>
                             <li><Link href="/guides/sales-recruiters-for-account-executives" className={link}>Best sales recruiters for account executives</Link></li>
-                            <li><Link href="/guides/best-recruiters-saas-startups-sales" className={link}>SaaS sales recruiters and recruitment agencies</Link></li>
+                            <li><Link href="/guides/best-recruiters-saas-startups-sales" className={link}>SaaS sales recruiters for AEs and senior AEs</Link></li>
                             <li><Link href="/guides/best-sales-recruiting-agencies-2026" className={link}>Best sales recruiting agencies for 2026</Link></li>
                             <li><Link href="/guides/affordable-alternatives-korn-ferry" className={link}>Korn Ferry alternatives</Link></li>
                             <li><Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and recruiting agencies</Link></li>
