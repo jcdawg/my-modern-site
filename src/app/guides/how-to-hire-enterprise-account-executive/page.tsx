@@ -390,7 +390,7 @@ export default function HowToHireEnterpriseAccountExecutive() {
                         {" · "}
                         <Link href="/blog/sdr-team-cut-aes-prospect" className={link}>They Cut the SDRs. Now Every AE Prospects.</Link>
                         {" · "}
-                        <Link href="/guides/best-recruiters-saas-startups-sales" className={link}>SaaS Sales Recruiters and Recruitment Agencies</Link>
+                        <Link href="/guides/best-recruiters-saas-startups-sales" className={link}>Best SaaS Sales Recruiters for AEs and Senior AEs</Link>
                         {" · "}
                         <Link href="/guides/sales-recruiters-for-account-executives" className={link}>Best Sales Recruiters for AEs</Link>
                         {" · "}

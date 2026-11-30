@@ -289,11 +289,8 @@ export default function BestSaasStartupSalesRecruiters() {
                             Top Models for SaaS Sales Recruiters
                         </h2>
                         <div className="space-y-8">
-                            <div className="relative p-8 rounded-2xl border-2 border-blue-accent bg-blue-accent/5">
-                                <div className="absolute -top-4 right-8 bg-blue-accent text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg">
-                                    #1 For Seed to Series B GTM
-                                </div>
-                                <h3 className="text-2xl font-bold text-navy-900 mb-4">1. Niche SaaS sales specialists (The Kas Group)</h3>
+                            <div className="p-8 rounded-2xl border-2 border-blue-accent bg-blue-accent/5">
+                                <h3 className="text-2xl font-bold text-navy-900 mb-4">Niche SaaS sales specialists (The Kas Group)</h3>
                                 <p className="text-grey-600 mb-6 leading-relaxed">
                                     Best when your product is technical, your ACV is real and a bad hire costs a quarter. The Kas Group verifies quota attainment, runs deal teardowns and maps passive candidates who match your motion. Programs live on{" "}
                                     <Link href="/programs" className={link}>/programs</Link>. Role coverage is on{" "}
@@ -308,7 +305,7 @@ export default function BestSaasStartupSalesRecruiters() {
                             </div>
 
                             <div className="p-8 rounded-2xl border border-grey-200">
-                                <h3 className="text-2xl font-bold text-navy-900 mb-4">2. Fractional recruiting partners</h3>
+                                <h3 className="text-2xl font-bold text-navy-900 mb-4">Fractional recruiting partners</h3>
                                 <p className="text-grey-600 leading-relaxed">
                                     Ideal when you need several sales hires in a quarter and want one partner on a monthly plan. A{" "}
                                     <Link href="/guides/best-fractional-sales-recruiters" className={link}>top fractional recruiter</Link>
@@ -318,7 +315,7 @@ export default function BestSaasStartupSalesRecruiters() {
                             </div>
 
                             <div className="p-8 rounded-2xl border border-grey-200">
-                                <h3 className="text-2xl font-bold text-navy-900 mb-4">3. High-volume contingency agencies</h3>
+                                <h3 className="text-2xl font-bold text-navy-900 mb-4">High-volume contingency agencies</h3>
                                 <p className="text-grey-600 leading-relaxed">
                                     Best for rapid junior SDR or BDR ramps when you have bandwidth to sift resumes. They move fast and draw on a wide talent pool.
                                 </p>
