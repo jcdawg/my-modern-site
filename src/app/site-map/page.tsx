@@ -56,6 +56,8 @@ export default function Sitemap() {
                                 <li><Link href="/guides/account-executive-ote-by-level" className="text-grey-600 hover:text-blue-accent transition-colors">Account Executive OTE 2026</Link></li>
                                 <li><Link href="/guides/how-long-does-it-take-to-hire-an-account-executive" className="text-grey-600 hover:text-blue-accent transition-colors">How Long to Hire an AE</Link></li>
                                 <li><Link href="/guides/account-executive-interview-questions" className="text-grey-600 hover:text-blue-accent transition-colors">AE Interview Questions</Link></li>
+                                <li><Link href="/guides/sales-recruiters-for-account-executives" className="text-grey-600 hover:text-blue-accent transition-colors">Sales Recruiters for Account Executives</Link></li>
+                                <li><Link href="/guides/gtm-engineer-recruiting" className="text-grey-600 hover:text-blue-accent transition-colors">GTM Engineer Recruiters</Link></li>
                                 <li><Link href="/guides/how-to-hire-saas-sdrs-fast-ramp" className="text-grey-600 hover:text-blue-accent transition-colors">Hire SDRs &amp; AEs Fast</Link></li>
                                 <li><Link href="/guides/fractional-recruiting-guide" className="text-grey-600 hover:text-blue-accent transition-colors">What Is Fractional Recruiting? (2026 Guide)</Link></li>
                                 <li><Link href="/guides/how-to-choose-a-fractional-recruiter" className="text-grey-600 hover:text-blue-accent transition-colors">How to Choose a Fractional Recruiter</Link></li>
