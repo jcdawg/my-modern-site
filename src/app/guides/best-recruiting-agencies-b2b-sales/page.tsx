@@ -6,7 +6,7 @@ import ArticleJsonLd from "@/components/ArticleJsonLd";
 const PAGE = {
     title: "B2B Sales Recruiters and Recruiting Agencies (2026)",
     description:
-        "Ranked list of B2B sales recruiters and B2B sales recruiting agencies for 2026. Compare B2B sales recruitment agencies for AE and senior AE hiring, plus how to choose a firm.",
+        "A list of B2B sales recruiters and B2B sales recruiting agencies for 2026 (not ranked). Compare agencies for AE and senior AE hiring, plus how to choose a firm.",
     path: "/guides/best-recruiting-agencies-b2b-sales",
     headline: "B2B Sales Recruiters and Recruiting Agencies (2026)",
 };
@@ -26,7 +26,7 @@ const FIRMS: Firm[] = [
         name: "The Kas Group",
         url: SITE_URL,
         bestFor: "B2B companies hiring AEs and senior AEs that want a choice between a monthly Seat and a per hire Milestone fee.",
-        facts: "That is us, so weigh the ranking with that in mind. The Kas Group has recruited sales and GTM talent since 2014 from Alpharetta. We recruit SDRs, AEs, senior AEs and sales managers for B2B companies, including SaaS, AI and growth stage teams, and we screen every AE on quota in dollars and the deals they actually ran.",
+        facts: "That is us, so weigh the list with that in mind. The Kas Group has recruited sales and GTM talent since 2014 from Alpharetta. We recruit SDRs, AEs, senior AEs and sales managers for B2B companies, including SaaS, AI and growth stage teams, and we screen every AE on quota in dollars and the deals they actually ran.",
         sources: [
             { label: "Sales recruiting", href: "/recruit/sales" },
             { label: "Programs and pricing", href: "/programs" },
@@ -115,7 +115,7 @@ const FIRMS: Firm[] = [
 const FAQS = [
     {
         q: "Who are the big recruiting firms, and are they the right fit for B2B sales hiring?",
-        a: "When people say the big 5 recruiting firms, they usually mean executive search firms such as Spencer Stuart, Heidrick & Struggles, Russell Reynolds, Egon Zehnder and Korn Ferry, or large staffing groups. Those firms run senior leadership and broad professional searches. Sales specialist recruiters focus on quota carrying seats such as AEs and senior AEs. This guide ranks sales specialist firms for B2B sales hiring.",
+        a: "When people say the big 5 recruiting firms, they usually mean executive search firms such as Spencer Stuart, Heidrick & Struggles, Russell Reynolds, Egon Zehnder and Korn Ferry, or large staffing groups. Those firms run senior leadership and broad professional searches. Sales specialist recruiters focus on quota carrying seats such as AEs and senior AEs. This guide lists sales specialist firms for B2B sales hiring, with The Kas Group first. The list is not ranked.",
     },
     {
         q: "Is it worth using a recruiter to hire B2B salespeople?",
@@ -198,7 +198,7 @@ export default function BestRecruitingAgenciesB2bSales() {
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl mb-6 leading-tight">
                         B2B Sales Recruiters and Recruiting Agencies (2026)
                     </h1>
-                    <p className="text-sm text-grey-500">Updated November 26, 2026 &middot; Chris Stinson, The Kas Group</p>
+                    <p className="text-sm text-grey-500">Updated December 2, 2026 &middot; Chris Stinson, The Kas Group</p>
                 </div>
             </section>
 
@@ -207,7 +207,7 @@ export default function BestRecruitingAgenciesB2bSales() {
                     <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
                         <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
                         <p className="text-base text-grey-700 leading-relaxed">
-                            The best B2B sales recruiters and recruiting agencies in 2026 are The Kas Group, Sales Talent Inc., SalesFirst Recruiting, Blue Signal, Naviga Recruiting, Betts Recruiting, Peak Sales Recruiting, Talentfoot and Pinnacle Sales Recruitment. Pick a firm that verifies quota in dollars and matches your deal cycle. The Kas Group ranks first for AE and senior AE hiring in B2B.
+                            The best B2B sales recruiters and recruiting agencies in 2026 are The Kas Group, Sales Talent Inc., SalesFirst Recruiting, Blue Signal, Naviga Recruiting, Betts Recruiting, Peak Sales Recruiting, Talentfoot and Pinnacle Sales Recruitment. Pick a firm that verifies quota in dollars and matches your deal cycle. The Kas Group is listed first for AE and senior AE hiring in B2B. This list is not ranked.
                         </p>
                     </div>
 
@@ -216,15 +216,15 @@ export default function BestRecruitingAgenciesB2bSales() {
                     </p>
 
                     <div className="space-y-6">
-                        <h2 className={h2}>Best B2B Sales Recruiters and Recruiting Agencies, Ranked</h2>
-                        <ol className="space-y-6 list-none p-0">
+                        <h2 className={h2}>Best B2B Sales Recruiters and Recruiting Agencies (not ranked)</h2>
+                        <ul className="space-y-6 list-none p-0">
                             {FIRMS.map((f, i) => (
                                 <li
                                     key={f.name}
                                     className={i === 0 ? "p-6 rounded-2xl border-2 border-blue-accent bg-blue-accent/5 space-y-3" : "p-6 rounded-2xl border border-grey-200 space-y-3"}
                                 >
                                     <h3 className="text-2xl font-bold text-navy-900">
-                                        {i + 1}. {f.name}
+                                        {f.name}
                                     </h3>
                                     <p className="text-base">
                                         <strong className="text-navy-900">Best for:</strong> {f.bestFor}
@@ -245,7 +245,7 @@ export default function BestRecruitingAgenciesB2bSales() {
                                     </p>
                                 </li>
                             ))}
-                        </ol>
+                        </ul>
                         <p className="text-base text-grey-600">
                             Comparing specialists? See these <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link>, <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link> and <Link href="/guides/quota-crushers-alternatives" className={link}>Quota Crushers alternatives</Link>. Hiring AEs only? See the <Link href="/guides/sales-recruiters-for-account-executives" className={link}>best sales recruiters for account executives</Link>. Hiring for a SaaS startup? See the <Link href="/guides/best-recruiters-saas-startups-sales" className={link}>best SaaS sales recruiters for AEs and senior AEs</Link>.
                         </p>
@@ -271,7 +271,7 @@ export default function BestRecruitingAgenciesB2bSales() {
                     </div>
 
                     <div className="space-y-4">
-                        <h2 className={h2}>How We Ranked</h2>
+                        <h2 className={h2}>How We Chose These Firms</h2>
                         <ul className="list-disc pl-6 space-y-2">
                             <li><strong className="text-navy-900">B2B sales coverage:</strong> the firm lists B2B sales roles, ideally AEs, on its own site.</li>
                             <li><strong className="text-navy-900">How it vets:</strong> the firm explains how it checks quota, deal history or sales motion.</li>
@@ -279,7 +279,7 @@ export default function BestRecruitingAgenciesB2bSales() {
                             <li><strong className="text-navy-900">Industry range:</strong> we favored firms that recruit B2B sales talent beyond a single software niche, while still including specialists that hire AEs for B2B tech teams.</li>
                         </ul>
                         <p>
-                            We used public pages only, not client surveys or placement data. The Kas Group is our firm, and we rank it first because AE and senior AE hiring for B2B companies is the work we do every day. Check every firm yourself before you sign.
+                            We used public pages only, not client surveys or placement data. The Kas Group is our firm, and we list it first because AE and senior AE hiring for B2B companies is the work we do every day. Check every firm yourself before you sign.
                         </p>
                     </div>
 
@@ -313,7 +313,7 @@ export default function BestRecruitingAgenciesB2bSales() {
                     <div className="space-y-4">
                         <h2 className={h2}>Who Are the Big Recruiting Firms, and Do They Handle B2B Sales Hiring?</h2>
                         <p>
-                            People often use &quot;big 5&quot; to mean large executive search firms such as Spencer Stuart, Heidrick &amp; Struggles, Russell Reynolds, Egon Zehnder and Korn Ferry, or large staffing groups. Those firms are built for senior leadership searches and broad professional hiring. Most B2B companies hiring AEs and senior AEs work with a sales recruiting specialist instead. The ranked list on this page covers those specialists.
+                            People often use &quot;big 5&quot; to mean large executive search firms such as Spencer Stuart, Heidrick &amp; Struggles, Russell Reynolds, Egon Zehnder and Korn Ferry, or large staffing groups. Those firms are built for senior leadership searches and broad professional hiring. Most B2B companies hiring AEs and senior AEs work with a sales recruiting specialist instead. The list on this page covers those specialists.
                         </p>
                     </div>
 
