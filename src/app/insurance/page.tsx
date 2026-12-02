@@ -36,7 +36,7 @@ const faqs = [
     ["Do candidates need insurance experience?", "Not always. We decide that together in the alignment meeting. For some roles, insurance or regulated-industry experience is a must. For others, strong production experience and the ability to learn the domain matter more."],
     ["What does \"production-ready\" mean to you?", "It means the candidate has built and shipped real systems, not just prototypes. They have put models or pipelines into production, monitored them, and kept them working as data and business needs changed."],
     ["How do you handle model governance and explainability requirements?", "If your models face internal model risk review or regulatory scrutiny, we build that into the scorecard and the interview. We look for people who have documented, monitored, and explained models for review, and Derek probes for it in the technical interview."],
-    ["How quickly will we see candidates?", "It depends on the role and how deep the pool is. After the market scan, we agree on a candidate timeline together, and if we miss it, we keep hunting at no extra cost."],
+    ["How quickly will we see candidates?", "It depends on the role and how deep the pool is. After the market scan, we agree on a candidate timeline together."],
 ];
 
 function Step({ n, title, children }: { n: number; title: string; children: React.ReactNode }) {
@@ -189,8 +189,7 @@ export default function InsuranceAIRecruiting() {
                     <div>
                         <h2 className="text-3xl font-bold tracking-tight text-navy-900">What we stand behind</h2>
                         <ul className="mt-6 space-y-5 text-grey-600 leading-relaxed">
-                            <li><strong className="text-navy-900">A timeline we agree on together.</strong> After the market scan, we commit to a candidate timeline for your role. If we miss it, we keep hunting at no extra cost.</li>
-                            <li><strong className="text-navy-900">60-day re-hunt guarantee.</strong> If a placement doesn&apos;t work out in the first 60 days, we&apos;ll search again.</li>
+                            <li><strong className="text-navy-900">A timeline we agree on together.</strong> After the market scan, we agree on a candidate timeline for your role.</li>
                             <li><strong className="text-navy-900">Every candidate vetted by Derek.</strong> Each one comes with a written assessment.</li>
                         </ul>
                     </div>
