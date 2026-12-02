@@ -49,7 +49,7 @@ export default function Sitemap() {
                         <div>
                             <h2 className="text-xl font-semibold text-navy-900 mb-6 border-b border-grey-200 pb-2">Sales Guides</h2>
                             <ul className="space-y-4 text-sm">
-                                <li><Link href="/guides/best-sales-recruiting-agencies-2026" className="text-grey-600 hover:text-blue-accent transition-colors">Top Sales Agencies 2026</Link></li>
+                                <li><Link href="/guides/best-sales-recruiting-agencies-2026" className="text-grey-600 hover:text-blue-accent transition-colors">Sales Recruiting Firms for AE Hires (2026)</Link></li>
                                 <li><Link href="/guides/who-to-hire-vp-sales-startup" className="text-grey-600 hover:text-blue-accent transition-colors">How to Hire a VP of Sales</Link></li>
                                 <li><Link href="/guides/how-to-hire-enterprise-account-executive" className="text-grey-600 hover:text-blue-accent transition-colors">How to Hire an Enterprise AE</Link></li>
                                 <li><Link href="/guides/how-to-hire-senior-account-executive" className="text-grey-600 hover:text-blue-accent transition-colors">How to Hire a Senior AE</Link></li>

@@ -209,7 +209,7 @@ Generated from https://www.thekasgroup.com/sitemap.xml. Format: `- [Title](url):
 
 ### Sales Hiring Guides
 
-- [Best Sales Recruiting Agencies 2026: AE Fit](https://www.thekasgroup.com/guides/best-sales-recruiting-agencies-2026): Looking past Sales Talent Inc? See which sales recruiting agencies fit AE and senior AE hires in B2B SaaS and AI, and what to ask before you pick one.
+- [Sales Recruiting Firms for AE Hires (2026)](https://www.thekasgroup.com/guides/best-sales-recruiting-agencies-2026): What a sales recruiting firm does, how The Kas Group runs AE and senior AE searches, a short list of firms (not ranked), and how GTM recruiting fits.
 - [Retained Search vs Contingency Recruiting](https://www.thekasgroup.com/guides/retained-vs-contingency-recruiting): A deep-dive comparison between retained search and contingency recruiting models to help you choose the right partner for elite sales and AI hiring.
 - [What Is Fractional Recruiting? How It Works](https://www.thekasgroup.com/guides/fractional-recruiting-guide): Fractional recruiting is a monthly retainer for an embedded recruiting partner. How it differs from contingency and retained, who it fits, and cost.
 - [How to Choose a Fractional Recruiter: Checklist](https://www.thekasgroup.com/guides/how-to-choose-a-fractional-recruiter): How to choose a fractional recruiter: a practical checklist, the questions to ask on the first call, what good answers sound like, and how to run the first 30 days.
