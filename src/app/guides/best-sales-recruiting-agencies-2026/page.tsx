@@ -18,8 +18,8 @@ const FAQS = [
         a: "A sales recruiting firm is a search partner that finds and vets salespeople for hiring companies. Typical work includes defining the seat, reaching passive candidates, checking quota in dollars and deal experience, and presenting a shortlist. The Kas Group does this for B2B SaaS and tech teams, with a focus on AE and senior AE seats.",
     },
     {
-        q: "How much do sales recruiting firms cost?",
-        a: "Fees vary by firm and by model. The Kas Group publishes Kas Seat at $5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above. Kas Milestone is $5,000 for an SDR, $7,500 for an AE and $10,000 for a Senior AE or Sales Manager. Directed Pursuit is quoted on request. Companies typically pay these fees, not candidates. Full details are on the programs page.",
+        q: "How much does a sales recruiting firm charge?",
+        a: "Fees vary by firm and by model. A 2016 SHRM article says contingency recruiters usually earn about 20 to 25 percent of a role's first-year cash compensation, including salary, bonus and signing bonus, and that a typical retained search fee is about 33 percent of that first-year package. Korn Ferry's Form 10-Q for the period ended July 31, 2025 states that its search fee is generally one-third of the estimated first-year cash compensation of the placed candidate. Confirm whether a quoted percentage applies to base salary or to on-target earnings. The Kas Group publishes Kas Seat at $5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above. Kas Milestone is $5,000 for an SDR, $7,500 for an AE and $10,000 for a Senior AE or Sales Manager. Directed Pursuit is quoted on request. Companies typically pay these fees, not candidates. Full details are on the programs page.",
     },
     {
         q: "What does GTM recruiting mean?",
@@ -30,8 +30,12 @@ const FAQS = [
         a: "The firms often called the Big 5 in executive search are Korn Ferry, Spencer Stuart, Russell Reynolds Associates, Egon Zehnder and Heidrick & Struggles, as listed by Hunt Scanlon. They focus on leadership and executive search. This guide covers sales recruiting firms for AE and senior AE seats, which is a different kind of search.",
     },
     {
-        q: "How should I choose a sales recruiting firm?",
-        a: "Ask how the firm verifies quota in dollars, not percentages alone, and whether its search work matches your deal cycle. Be clear if you need AE and senior AE seats, SDR volume, or sales leadership, then compare fee models such as a monthly seat, a milestone fee, retained search or contingency. Ask who sources and who vets the shortlist.",
+        q: "How do I choose a sales recruiting firm?",
+        a: "Ask how the firm verifies quota in dollars, not percentages alone, and whether its search work matches your deal cycle. Be clear if you need AE and senior AE seats, SDR volume, or sales leadership, then compare fee models such as a monthly seat, a milestone fee, retained search or contingency. Ask who sources and who vets the shortlist, and whether any percentage fee is calculated on base salary or on-target earnings.",
+    },
+    {
+        q: "What questions should I ask before hiring a sales recruiting firm?",
+        a: "Ask how the firm verifies quota in dollars, whether the fee is calculated on base salary or on-target earnings, and who sources and who vets the shortlist. Confirm the fee model in writing, including whether the search is a monthly seat, a milestone fee, retained or contingency. Ask whether the firm has filled AE or senior AE seats in a deal cycle like yours.",
     },
     {
         q: "What is fractional recruiting?",
@@ -186,6 +190,12 @@ export default function BestSalesRecruiting2026() {
                     <div className="space-y-3">
                         <h2 className="text-3xl font-bold text-navy-900">Sources</h2>
                         <ul className="list-disc pl-6 space-y-2 text-base">
+                            <li>
+                                <a href="https://www.shrm.org/topics-tools/news/talent-acquisition/how-to-work-effectively-executive-search-firm" className={link} target="_blank" rel="noopener noreferrer">SHRM, How to Work Effectively with an Executive Search Firm (July 18, 2016)</a>
+                            </li>
+                            <li>
+                                <a href="https://www.sec.gov/Archives/edgar/data/56679/000005667925000012/kfy-20250731.htm" className={link} target="_blank" rel="noopener noreferrer">Korn Ferry, Form 10-Q for the period ended July 31, 2025</a>
+                            </li>
                             <li>
                                 <a href="https://huntscanlon.com/the-big-5/" className={link} target="_blank" rel="noopener noreferrer">Hunt Scanlon, The Big 5 Executive Search Firms</a>
                             </li>

@@ -11,33 +11,49 @@ const PAGE = {
 
 export const metadata = pageMetadata({ ...PAGE, type: "article" });
 
+const FAQS = [
+    {
+        q: "How much does a sales recruiting firm charge?",
+        a: "Fees vary by firm and by model. A 2016 SHRM article says contingency recruiters usually earn about 20 to 25 percent of a role's first-year cash compensation, including salary, bonus and signing bonus, and that a typical retained search fee is about 33 percent of that first-year package. Korn Ferry's Form 10-Q for the period ended July 31, 2025 states that its search fee is generally one-third of the estimated first-year cash compensation of the placed candidate. Confirm whether a quoted percentage applies to base salary or to on-target earnings. The Kas Group publishes Kas Seat at $5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above. Kas Milestone is $5,000 for an SDR, $7,500 for an AE and $10,000 for a Senior AE or Sales Manager. Directed Pursuit is quoted on request. Companies typically pay these fees, not candidates. Full details are on the programs page.",
+    },
+    {
+        q: "How do I choose a sales recruiting firm?",
+        a: "Ask how the firm verifies quota in dollars, not percentages alone, and whether its search work matches your deal cycle. Be clear if you need AE and senior AE seats, SDR volume, or sales leadership, then compare fee models such as a monthly seat, a milestone fee, retained search or contingency. Ask who sources and who vets the shortlist, and whether any percentage fee is calculated on base salary or on-target earnings.",
+    },
+    {
+        q: "What questions should I ask before hiring a sales recruiting firm?",
+        a: "Ask how the firm verifies quota in dollars, whether the fee is calculated on base salary or on-target earnings, and who sources and who vets the shortlist. Confirm the fee model in writing, including whether the search is a monthly seat, a milestone fee, retained or contingency. Ask whether the firm has filled AE or senior AE seats in a deal cycle like yours.",
+    },
+    {
+        q: "Are retained search fees higher than contingency?",
+        a: "The percentage (typically 25 to 33%) is often the same. The difference is the timing of payments. Retained search splits the fee into phases, while contingency is paid at the end. However, the cost of a bad hire from a low-vetting model is always higher.",
+    },
+    {
+        q: "Can I use retained and contingency recruiters at the same time?",
+        a: "For a single role, it's highly discouraged. Using multiple contingency firms creates a race to the bottom where recruiters rush to submit resumes first without proper vetting. Retained search requires exclusivity to be effective.",
+    },
+    {
+        q: "What is fractional recruiting?",
+        a: "Fractional recruiting combines the benefits of a retained search with the flexibility of an internal team. It allows you to keep an expert partner on retainer for ongoing headcount needs at a lower cost per hire.",
+    },
+    {
+        q: "Which recruiting model gets faster results?",
+        a: "Contingency can feel faster initially because you receive a high volume of resumes quickly. However, retained search is often faster to a successful hire because candidates are higher quality and ready for final interviews.",
+    },
+];
+
 export default function RetainedVsContingency() {
     const faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Are retained search fees higher than contingency?",
-                "acceptedAnswer": { "@type": "Answer", "text": "The percentage (typically 25 to 33%) is often the same. The difference is the timing of payments. Retained search splits the fee into phases, while contingency is paid at the end. However, the cost of a bad hire from a low-vetting model is always higher." }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I use retained and contingency recruiters at the same time?",
-                "acceptedAnswer": { "@type": "Answer", "text": "For a single role, it's highly discouraged. Using multiple contingency firms creates a race to the bottom where recruiters rush to submit resumes first without proper vetting. Retained search requires exclusivity to be effective." }
-            },
-            {
-                "@type": "Question",
-                "name": "What is fractional recruiting?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Fractional recruiting combines the benefits of a retained search with the flexibility of an internal team. It allows you to keep an expert partner on retainer for ongoing headcount needs at a lower cost per hire." }
-            },
-            {
-                "@type": "Question",
-                "name": "Which recruiting model gets faster results?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Contingency can feel faster initially because you receive a high volume of resumes quickly. However, retained search is often faster to a successful hire because candidates are higher quality and ready for final interviews." }
-            }
-        ]
+        mainEntity: FAQS.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
     };
+
+    const link = "text-blue-accent hover:underline font-semibold";
 
     return (
         <div className="flex flex-col min-h-screen bg-white">
@@ -58,6 +74,9 @@ export default function RetainedVsContingency() {
                     </h1>
                     <p className="text-xl text-grey-500 max-w-2xl leading-relaxed">
                         Understanding the fundamental differences in methodology, commitment, and results to choose the best partner for your high-stakes hires.
+                    </p>
+                    <p className="text-sm text-grey-500 mt-6">
+                        Updated December 2, 2026 &middot; Chris Stinson, The Kas Group
                     </p>
                 </div>
             </section>
@@ -156,31 +175,28 @@ export default function RetainedVsContingency() {
                             Common Model Questions
                         </h2>
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                            <div className="space-y-4">
-                                <h4 className="font-bold text-navy-900 text-lg">Are retained search fees higher?</h4>
-                                <p className="text-grey-600 leading-relaxed">
-                                    The percentage (typically 25 to 33%) is often the same. The difference is the *timing* of payments. Retained search splits the fee into phases, while contingency is paid at the end. However, the cost of a *bad hire* from a low-vetting model is always higher.
-                                </p>
-                            </div>
-                            <div className="space-y-4">
-                                <h4 className="font-bold text-navy-900 text-lg">Can I use both at once?</h4>
-                                <p className="text-grey-600 leading-relaxed">
-                                    For a single role, it&apos;s highly discouraged. Using multiple contingency firms for one role creates a &quot;race to the bottom&quot; where recruiters rush to submit resumes first without proper vetting. Retained search requires exclusivity to be effective.
-                                </p>
-                            </div>
-                            <div className="space-y-4">
-                                <h4 className="font-bold text-navy-900 text-lg">What is Fractional Recruiting?</h4>
-                                <p className="text-grey-600 leading-relaxed">
-                                    Fractional recruiting combines the benefits of a retained search with the flexibility of an internal team. It allows you to keep an expert partner on retainer for ongoing headcount needs at a lower cost per hire.
-                                </p>
-                            </div>
-                            <div className="space-y-4">
-                                <h4 className="font-bold text-navy-900 text-lg">Which model gets faster results?</h4>
-                                <p className="text-grey-600 leading-relaxed">
-                                    Contingency can feel faster initially because you receive a high volume of resumes quickly. However, retained search is often faster *to a success hire* because the candidates presented are higher quality and ready for final interviews.
-                                </p>
-                            </div>
+                            {FAQS.map((f) => (
+                                <div key={f.q} className="space-y-4">
+                                    <h3 className="font-bold text-navy-900 text-lg">{f.q}</h3>
+                                    <p className="text-grey-600 leading-relaxed">{f.a}</p>
+                                </div>
+                            ))}
                         </div>
+                    </div>
+
+                    <div className="space-y-3 pb-20">
+                        <h2 className="text-3xl font-bold text-navy-900">Sources</h2>
+                        <ul className="list-disc pl-6 space-y-2 text-base text-grey-600">
+                            <li>
+                                <a href="https://www.shrm.org/topics-tools/news/talent-acquisition/how-to-work-effectively-executive-search-firm" className={link} target="_blank" rel="noopener noreferrer">SHRM, How to Work Effectively with an Executive Search Firm (July 18, 2016)</a>
+                            </li>
+                            <li>
+                                <a href="https://www.sec.gov/Archives/edgar/data/56679/000005667925000012/kfy-20250731.htm" className={link} target="_blank" rel="noopener noreferrer">Korn Ferry, Form 10-Q for the period ended July 31, 2025</a>
+                            </li>
+                            <li>
+                                <Link href="/programs" className={link}>The Kas Group programs and pricing</Link>
+                            </li>
+                        </ul>
                     </div>
 
                     {/* CTA Section */}
