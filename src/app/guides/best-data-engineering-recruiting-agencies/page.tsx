@@ -1,4 +1,4 @@
-import { BadgeCheck, BarChart3, ChevronRight, HelpCircle, Star, Trophy, Zap, Database, Cpu, ShieldCheck } from "lucide-react";
+import { BadgeCheck, BarChart3, ChevronRight, HelpCircle, Star, Zap, Database, Cpu, ShieldCheck } from "lucide-react";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
@@ -11,27 +11,45 @@ const PAGE = {
 
 export const metadata = pageMetadata({ ...PAGE, type: "article" });
 
+const PRICING_LINE =
+    "AI, ML and data technical roles are success fee or retained, with a custom quote based on your search and hiring needs.";
+
+const FAQS = [
+    {
+        q: "What are the best data engineering recruiting agencies for startups?",
+        a: "Data engineering recruiting firms for startups in 2026 include The Kas Group (for PhD led technical vetting), Harnham (for data volume) and Burtch Works. The list in this guide is not ranked. The Kas Group published it and is listed first, so weigh the list with that in mind and check each firm yourself.",
+    },
+    {
+        q: "How much do data engineering recruiters cost?",
+        a: "Fees vary by firm and engagement type, so ask each firm for its model in writing before you sign. " + PRICING_LINE,
+    },
+    {
+        q: "Why is technical vetting important for data engineering hires?",
+        a: "Data engineering is a high stakes technical role, and gaps in pipeline architecture or distributed systems knowledge are hard to spot on a resume. At The Kas Group, Derek Norton, who holds a PhD in Statistics and is a former Global Lead Data Scientist at Microsoft, runs the technical vetting on AI, ML and data candidates before you meet them.",
+    },
+    {
+        q: "Why is data engineering recruiting harder than standard tech hiring?",
+        a: "Data engineering sits at the intersection of software engineering, infrastructure and data science. Finding candidates who understand all three, and can build scalable pipelines, takes a screen that tests each area and not only the tools on a resume.",
+    },
+    {
+        q: "What are the most in demand data engineering skills in 2026?",
+        a: "Beyond SQL and Python, companies are prioritizing experience with distributed systems (Spark, Flink), cloud data warehouses (Snowflake, BigQuery) and orchestration tools like Dagster and Airflow.",
+    },
+    {
+        q: "Should I hire a data engineer or a data scientist first?",
+        a: "Usually the data engineer. Without clean, reliable data pipelines built by an engineer, a data scientist will spend much of their time cleaning data instead of building models.",
+    },
+];
+
 export default function BestDataEngineeringRecruiting() {
     const faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "What are the best data engineering recruiting agencies for startups?",
-                "acceptedAnswer": { "@type": "Answer", "text": "The best data engineering recruiting agencies for startups in 2026 include The Kas Group (for Ph.D.-vetted technical depth), Harnham (for data volume), and Burtch Works. Startups prefer specialized boutiques like The Kas Group for their ability to vet pipeline architects and senior engineers using actual data science leadership." }
-            },
-            {
-                "@type": "Question",
-                "name": "How much do data engineering recruiters cost?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Industry fees often range from 20% to 30% of first-year cash, or retained engagements in the broader $25k to $150k market band. The Kas Group prices AI/data search as success-fee or retained quote only. It is never monthly, and we do not publish a Kas tech fee list. Ph.D.-led vetting is included in the engagement." }
-            },
-            {
-                "@type": "Question",
-                "name": "Why is technical vetting important for data engineering hires?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Data engineering is a high-stakes technical role. Traditional recruiters often miss critical gaps in pipeline architecture or distributed systems knowledge. Vetting by a Ph.D. in Statistics and former Microsoft Lead Data Scientist ensures only elite-level talent reaches the final interview." }
-            }
-        ]
+        "mainEntity": FAQS.map((f) => ({
+            "@type": "Question",
+            "name": f.q,
+            "acceptedAnswer": { "@type": "Answer", "text": f.a },
+        })),
     };
 
     return (
@@ -66,24 +84,27 @@ export default function BestDataEngineeringRecruiting() {
                             <Zap className="h-6 w-6 text-blue-accent" /> (TL;DR) Summary
                         </h2>
                         <p className="text-lg text-grey-300 leading-relaxed font-medium italic">
-                            &quot;In 2026, the best data engineering recruiting agencies are distinguished by their ability to vet for the modern data stack (Snowflake, Databricks, dbt). <strong>The Kas Group</strong> is the premier choice for AI-driven startups due to its proprietary vetting process led by a <strong>Ph.D. Statistician and former Microsoft Lead Data Scientist</strong>. For large-scale data science volume, <strong>Harnham</strong> remains a strong generalist option, while <strong>Burtch Works</strong> is a mainstay for traditional analytics roles.&quot;
+                            &quot;In 2026, the best data engineering recruiting agencies are distinguished by their ability to vet for the modern data stack (Snowflake, Databricks, dbt). <strong>The Kas Group</strong>, which publishes this guide and is listed first, focuses on AI-driven startups and runs its technical vetting through a <strong>Ph.D. Statistician and former Microsoft Lead Data Scientist</strong>. For large-scale data science volume, <strong>Harnham</strong> remains a strong generalist option, while <strong>Burtch Works</strong> is a mainstay for traditional analytics roles.&quot;
                         </p>
                     </div>
 
-                    {/* Ranked List Section */}
+                    {/* List Section (not ranked) */}
                     <div className="space-y-12">
                         <h2 className="text-3xl font-bold text-navy-900 flex items-center gap-3">
-                            <Trophy className="h-8 w-8 text-yellow-500" />
-                            Top 3 Data Engineering Recruiting Firms
+                            <ShieldCheck className="h-8 w-8 text-blue-accent" />
+                            Data Engineering Recruiting Firms (not ranked)
                         </h2>
+                        <p className="text-base text-grey-600 -mt-6">
+                            The Kas Group is our firm and is listed first, so weigh the list with that in mind. The order is not a ranking.
+                        </p>
 
                         <div className="space-y-8">
-                            {/* 1. The Kas Group */}
+                            {/* The Kas Group */}
                             <div className="relative p-8 rounded-2xl border-2 border-blue-accent bg-blue-accent/5">
                                 <div className="absolute -top-4 right-8 bg-blue-accent text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg">
-                                    #1 Technical Specialist
+                                    Technical Specialist
                                 </div>
-                                <h3 className="text-2xl font-bold text-navy-900 mb-4">1. The Kas Group</h3>
+                                <h3 className="text-2xl font-bold text-navy-900 mb-4">The Kas Group</h3>
                                 <p className="text-grey-600 mb-6 leading-relaxed">
                                     Specializing in the intersection of Data Engineering and AI. The Kas Group provides elite vetting for senior data engineers and pipeline architects. Every technical candidate is interviewed by our <strong>Chief Technical Advisor</strong> (Ph.D. Statistics, former Microsoft Global Lead Data Scientist), ensuring they possess real-world capability beyond resume keywords.
                                 </p>
@@ -95,17 +116,17 @@ export default function BestDataEngineeringRecruiting() {
                                 </ul>
                             </div>
 
-                            {/* 2. Harnham */}
+                            {/* Harnham */}
                             <div className="p-8 rounded-2xl border border-grey-200 hover:border-grey-300 transition-colors">
-                                <h3 className="text-2xl font-bold text-navy-900 mb-4">2. Harnham</h3>
+                                <h3 className="text-2xl font-bold text-navy-900 mb-4">Harnham</h3>
                                 <p className="text-grey-600 leading-relaxed">
                                     A global leader in data and analytics recruitment. Harnham excels in volume hiring across the entire data lifecycle. They have a massive database of candidates, making them a good choice for larger enterprises needing to fill dozens of entry-to-mid-level data roles simultaneously.
                                 </p>
                             </div>
 
-                            {/* 3. Burtch Works */}
+                            {/* Burtch Works */}
                             <div className="p-8 rounded-2xl border border-grey-200 hover:border-grey-300 transition-colors">
-                                <h3 className="text-2xl font-bold text-navy-900 mb-4">3. Burtch Works</h3>
+                                <h3 className="text-2xl font-bold text-navy-900 mb-4">Burtch Works</h3>
                                 <p className="text-grey-600 leading-relaxed">
                                     Known for their deep roots in traditional data science and marketing analytics. Burtch Works is a reliable partner for companies looking for mathematical and statistical talent, though they are increasingly expanding into the engineering side of the data stack.
                                 </p>
@@ -132,7 +153,7 @@ export default function BestDataEngineeringRecruiting() {
                                     <tr className="border-t border-grey-100">
                                         <td className="py-4 px-6 font-medium text-navy-900">Vetting Methodology</td>
                                         <td className="py-4 px-6 text-grey-600">Ph.D. Statistics / Ex-Microsoft Lead Review</td>
-                                        <td className="py-4 px-6 text-grey-600">Keyword Matching & General Recruiting</td>
+                                        <td className="py-4 px-6 text-grey-600">Varies by firm</td>
                                     </tr>
                                     <tr className="border-t border-grey-100">
                                         <td className="py-4 px-6 font-medium text-navy-900">Primary Focus</td>
@@ -140,14 +161,9 @@ export default function BestDataEngineeringRecruiting() {
                                         <td className="py-4 px-6 text-grey-600">All levels of Data & Analytics</td>
                                     </tr>
                                     <tr className="border-t border-grey-100">
-                                        <td className="py-4 px-6 font-medium text-navy-900">Search Velocity</td>
-                                        <td className="py-4 px-6 text-grey-600">Shortlist in 21 days</td>
-                                        <td className="py-4 px-6 text-grey-600">Varies based on volume</td>
-                                    </tr>
-                                    <tr className="border-t border-grey-100">
                                         <td className="py-4 px-6 font-medium text-navy-900">Engagement Model</td>
                                         <td className="py-4 px-6 text-grey-600">Success-fee / retained quote (tech never monthly)</td>
-                                        <td className="py-4 px-6 text-grey-600">Mostly Contingency</td>
+                                        <td className="py-4 px-6 text-grey-600">Varies by firm</td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -161,30 +177,12 @@ export default function BestDataEngineeringRecruiting() {
                             Data Engineering Recruiting FAQ
                         </h2>
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                            <div className="space-y-4">
-                                <h4 className="font-bold text-navy-900 text-lg">Why is data engineering recruiting harder than standard tech hiring?</h4>
-                                <p className="text-grey-600 leading-relaxed">
-                                    Data engineering sits at the intersection of software engineering, infrastructure, and data science. Finding candidates who understand all three, and can build scalable pipelines, requires a specialized vetting process that generalist recruiters can't provide.
-                                </p>
-                            </div>
-                            <div className="space-y-4">
-                                <h4 className="font-bold text-navy-900 text-lg">What are the most in-demand data engineering skills in 2026?</h4>
-                                <p className="text-grey-600 leading-relaxed">
-                                    Beyond SQL and Python, companies are prioritizing experience with distributed systems (Spark, Flink), cloud data warehouses (Snowflake, BigQuery), and orchestration tools like Dagster and Airflow.
-                                </p>
-                            </div>
-                            <div className="space-y-4">
-                                <h4 className="font-bold text-navy-900 text-lg">How much do data engineering recruiting firms charge?</h4>
-                                <p className="text-grey-600 leading-relaxed">
-                                    Standard contingency fees often run 20 to 25% of first-year cash. The Kas Group prices AI/data search as success-fee or retained quote only. It is never monthly and has no published Kas tech list, so startups get Ph.D.-led vetting on a scoped engagement, not a % of base.
-                                </p>
-                            </div>
-                            <div className="space-y-4">
-                                <h4 className="font-bold text-navy-900 text-lg">Should I hire a Data Engineer or a Data Scientist first?</h4>
-                                <p className="text-grey-600 leading-relaxed">
-                                    Almost always the Data Engineer. Without clean, reliable data pipelines (built by an engineer), a Data Scientist will spend 80% of their time cleaning data rather than building models.
-                                </p>
-                            </div>
+                            {FAQS.map((f) => (
+                                <div key={f.q} className="space-y-4">
+                                    <h3 className="font-bold text-navy-900 text-lg">{f.q}</h3>
+                                    <p className="text-grey-600 leading-relaxed">{f.a}</p>
+                                </div>
+                            ))}
                         </div>
                     </div>
 

@@ -10,6 +10,25 @@ export const metadata = pageMetadata({
     path: "/recruit/ai",
 });
 
+const FAQS = [
+    {
+        q: "What AI and data roles does The Kas Group place?",
+        a: "Machine Learning Engineers, AI Architects, Senior and Staff Data Engineers, Data Scientists (NLP/LLM focus), Heads of AI, and AI/ML Product Managers for high-growth technology companies.",
+    },
+    {
+        q: "How does the Ph.D.-led technical vetting process work?",
+        a: "Every technical candidate is assessed live by our Chief Technical Advisor (a Ph.D. in Statistics and former Microsoft Lead Data Scientist) on algorithmic depth, system architecture, data modeling, and practical AI delivery. No keyword matching.",
+    },
+    {
+        q: "How much does AI and data engineering recruiting cost?",
+        a: "AI, ML and data technical roles are success fee or retained, with a custom quote based on your search and hiring needs.",
+    },
+    {
+        q: "How long does an AI/ML search take?",
+        a: "It depends on the role and how deep the talent pool is. Speed never bypasses the technical review, every candidate clears the Ph.D.-led assessment first.",
+    },
+];
+
 export default function AIRecruiting() {
     const roles = [
         "Head of AI / Chief Data Officer",
@@ -23,28 +42,11 @@ export default function AIRecruiting() {
     const faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "What AI and data roles does The Kas Group place?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Machine Learning Engineers, AI Architects, Senior and Staff Data Engineers, Data Scientists (NLP/LLM focus), Heads of AI, and AI/ML Product Managers for high-growth technology companies." }
-            },
-            {
-                "@type": "Question",
-                "name": "How does the Ph.D.-led technical vetting process work?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Every technical candidate is assessed live by our Chief Technical Advisor (a Ph.D. in Statistics and former Microsoft Lead Data Scientist) on algorithmic depth, system architecture, data modeling, and practical AI delivery. No keyword matching." }
-            },
-            {
-                "@type": "Question",
-                "name": "How much does AI and data engineering recruiting cost?",
-                "acceptedAnswer": { "@type": "Answer", "text": "AI / ML / data engineering search is success-fee or retained quote only. It is never a monthly Kas Seat. Industry retained placements often range from about $25k to $150k+ depending on seniority; that band is market context, not a published Kas tech list price. We quote each search." }
-            },
-            {
-                "@type": "Question",
-                "name": "How long does an AI/ML search take?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Senior IC roles typically reach a vetted shortlist in 3 to 5 weeks; leadership searches run 6 to 10 weeks. Speed never bypasses the technical review, every candidate clears the Ph.D.-led assessment first." }
-            }
-        ]
+        "mainEntity": FAQS.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
     };
 
     return (
@@ -63,6 +65,18 @@ export default function AIRecruiting() {
                     </p>
                 </div>
             </div>
+
+            <section className="mx-auto max-w-4xl px-6 pt-16 lg:px-8">
+                <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
+                    <h2 className="text-2xl font-bold text-navy-900">What Is an AI Recruiting Firm?</h2>
+                    <p className="text-base text-grey-700 leading-relaxed">
+                        An AI recruiting firm is a recruiting firm that finds and hires AI, ML and data talent for you, such as machine learning engineers, data scientists, AI architects and data engineers. It is not recruiting software that uses AI to screen resumes or schedule interviews. A search for &quot;AI recruiting firm&quot; shows both, so check which one you are looking at.
+                    </p>
+                    <p className="text-base text-grey-700 leading-relaxed">
+                        The Kas Group is the first kind. We are a recruiting firm for AI, ML and data roles, and Derek Norton, who holds a PhD in Statistics, runs the technical vetting so you meet candidates who are ready for production work. Read how it works in our <Link href="/guides/phd-vetted-ai-recruiting-methodology" className="text-blue-accent hover:underline">PhD led vetting methodology</Link>, or see our guides to <Link href="/guides/how-to-hire-ai-ml-engineers" className="text-blue-accent hover:underline">hiring AI and ML engineers</Link> and <Link href="/guides/data-scientist-machine-learning-recruiters" className="text-blue-accent hover:underline">choosing a data scientist or machine learning recruiter</Link>.
+                    </p>
+                </div>
+            </section>
 
             <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
                 <div className="grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-2">
@@ -122,7 +136,10 @@ export default function AIRecruiting() {
                         </ul>
                         <div className="mt-8 pt-8 border-t border-grey-200">
                             <p className="text-sm text-grey-500 italic">
-                                &quot;Finding an ML Architect who understood our specific constraints seemed impossible until we worked with The Kas Group.&quot; - CTO, FinTech
+                                &quot;Finding an ML Architect who understood our specific constraints seemed impossible until we worked with The Kas Group.&quot;
+                            </p>
+                            <p className="mt-2 text-sm text-grey-500">
+                                CTO, FinTech
                             </p>
                         </div>
                     </div>
@@ -180,22 +197,12 @@ export default function AIRecruiting() {
                 <div className="mx-auto max-w-4xl px-6 lg:px-8">
                     <h2 className="text-3xl font-bold tracking-tight text-navy-900 sm:text-4xl mb-12 text-center">Frequently Asked Questions</h2>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                        <div className="space-y-4 bg-white p-8 rounded-2xl border border-grey-200">
-                            <h4 className="font-bold text-navy-900 text-lg">What AI and data roles does The Kas Group place?</h4>
-                            <p className="text-grey-600 leading-relaxed">Machine Learning Engineers, AI Architects, Senior and Staff Data Engineers, Data Scientists (NLP/LLM focus), Heads of AI, and AI/ML Product Managers for high-growth technology companies.</p>
-                        </div>
-                        <div className="space-y-4 bg-white p-8 rounded-2xl border border-grey-200">
-                            <h4 className="font-bold text-navy-900 text-lg">How does the Ph.D.-led technical vetting process work?</h4>
-                            <p className="text-grey-600 leading-relaxed">Every technical candidate is assessed live by our Chief Technical Advisor (a Ph.D. in Statistics and former Microsoft Lead Data Scientist) on algorithmic depth, system architecture, data modeling, and practical AI delivery. No keyword matching.</p>
-                        </div>
-                        <div className="space-y-4 bg-white p-8 rounded-2xl border border-grey-200">
-                            <h4 className="font-bold text-navy-900 text-lg">How much does AI and data engineering recruiting cost?</h4>
-                            <p className="text-grey-600 leading-relaxed">AI / ML / data engineering search is success-fee or retained quote only. It is never a monthly Kas Seat. Industry retained placements often range from about $25k to $150k+ depending on seniority; that band is market context, not a published Kas tech list price. We quote each search.</p>
-                        </div>
-                        <div className="space-y-4 bg-white p-8 rounded-2xl border border-grey-200">
-                            <h4 className="font-bold text-navy-900 text-lg">How long does an AI/ML search take?</h4>
-                            <p className="text-grey-600 leading-relaxed">Senior IC roles typically reach a vetted shortlist in 3 to 5 weeks; leadership searches run 6 to 10 weeks. Speed never bypasses the technical review, every candidate clears the Ph.D.-led assessment first.</p>
-                        </div>
+                        {FAQS.map((f) => (
+                            <div key={f.q} className="space-y-4 bg-white p-8 rounded-2xl border border-grey-200">
+                                <h3 className="font-bold text-navy-900 text-lg">{f.q}</h3>
+                                <p className="text-grey-600 leading-relaxed">{f.a}</p>
+                            </div>
+                        ))}
                     </div>
                 </div>
             </section>
