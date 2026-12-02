@@ -1,11 +1,12 @@
-import { BadgeCheck, BarChart3, ChevronRight, HelpCircle, Star, Trophy, Zap } from "lucide-react";
+import { BadgeCheck, ChevronRight, HelpCircle } from "lucide-react";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: 'Best Sales Recruiting Agencies 2026: AE Fit',
-    description: 'Looking past Sales Talent Inc? See which sales recruiting agencies fit AE and senior AE hires in B2B SaaS and AI, and what to ask before you pick one.',
+    title: "Sales Recruiting Firms for AE Hires (2026)",
+    description:
+        "What a sales recruiting firm does, how The Kas Group runs AE and senior AE searches, a short list of firms (not ranked), and how GTM recruiting fits.",
     path: "/guides/best-sales-recruiting-agencies-2026",
 };
 
@@ -13,20 +14,28 @@ export const metadata = pageMetadata({ ...PAGE, type: "article" });
 
 const FAQS = [
     {
-        q: "What are the best sales recruiting agencies for 2026?",
-        a: "This guide ranks The Kas Group first for B2B SaaS and AI sales hiring. Betts Recruiting is a strong choice for SDR and AE volume hiring across technology companies, and Sales Talent Inc covers industrial and traditional B2B sales roles across North America.",
-    },
-    {
-        q: "Retained search vs. contingency recruiting?",
-        a: "Contingency recruiters only get paid if you hire their candidate, which often leads to resume spam. Retained search (and fractional recruiting) involves an upfront commitment from both parties, resulting in a significantly higher caliber of vetting and specialized attention.",
+        q: "What is a sales recruiting firm?",
+        a: "A sales recruiting firm is a search partner that finds and vets salespeople for hiring companies. Typical work includes defining the seat, reaching passive candidates, checking quota in dollars and deal experience, and presenting a shortlist. The Kas Group does this for B2B SaaS and tech teams, with a focus on AE and senior AE seats.",
     },
     {
         q: "How much do sales recruiting firms cost?",
-        a: "The Kas Group publishes Kas Seat ($5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above) and Milestone Search example fees for sales IC/SM. Full details are on the programs page.",
+        a: "Fees vary by firm and by model. The Kas Group publishes Kas Seat at $5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above. Kas Milestone is $5,000 for an SDR, $7,500 for an AE and $10,000 for a Senior AE or Sales Manager. Directed Pursuit is quoted on request. Companies typically pay these fees, not candidates. Full details are on the programs page.",
+    },
+    {
+        q: "What does GTM recruiting mean?",
+        a: "GTM stands for go to market. GTM recruiting is hiring for go to market seats: AEs, senior AEs, SDRs and sales leadership, and sometimes marketing or customer success. A sales recruiting firm that fills those sales seats is doing GTM recruiting. GTM engineer recruiting is a separate search, because that seat builds automated go to market systems rather than carrying a quota.",
+    },
+    {
+        q: "Who are the big 5 recruiting firms?",
+        a: "The firms often called the Big 5 in executive search are Korn Ferry, Spencer Stuart, Russell Reynolds Associates, Egon Zehnder and Heidrick & Struggles, as listed by Hunt Scanlon. They focus on leadership and executive search. This guide covers sales recruiting firms for AE and senior AE seats, which is a different kind of search.",
+    },
+    {
+        q: "How should I choose a sales recruiting firm?",
+        a: "Ask how the firm verifies quota in dollars, not percentages alone, and whether its search work matches your deal cycle. Be clear if you need AE and senior AE seats, SDR volume, or sales leadership, then compare fee models such as a monthly seat, a milestone fee, retained search or contingency. Ask who sources and who vets the shortlist.",
     },
     {
         q: "What is fractional recruiting?",
-        a: "Fractional recruiting provides your company with a dedicated expert on a part-time basis, acting as your internal talent acquisition lead without the overhead of a full-time hire.",
+        a: "Fractional recruiting gives your company a dedicated recruiter on a part-time basis, so you get specialist attention without hiring a full-time talent acquisition lead. Kas Seat is The Kas Group's monthly program for that kind of work on open sales roles.",
     },
 ];
 
@@ -34,138 +43,132 @@ export default function BestSalesRecruiting2026() {
     const faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "mainEntity": FAQS.map((f) => ({
+        mainEntity: FAQS.map((f) => ({
             "@type": "Question",
-            "name": f.q,
-            "acceptedAnswer": { "@type": "Answer", "text": f.a },
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a },
         })),
     };
+
+    const link = "text-blue-accent hover:underline font-semibold";
 
     return (
         <div className="flex flex-col min-h-screen bg-white">
             <ArticleJsonLd {...PAGE} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-            {/* SEO/Proportion Header */}
+
             <section className="bg-grey-50 border-b border-grey-200 py-16 px-6 lg:px-8">
                 <div className="mx-auto max-w-4xl">
                     <nav className="flex mb-8 text-sm text-grey-400 gap-2">
                         <Link href="/" className="hover:text-blue-accent">Home</Link>
                         <ChevronRight className="h-4 w-4" />
-                        <span className="text-grey-600">Guides</span>
+                        <Link href="/guides" className="hover:text-blue-accent">Guides</Link>
+                        <ChevronRight className="h-4 w-4" />
+                        <span className="text-grey-600">Sales Recruiting Firms</span>
                     </nav>
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-6xl mb-6 leading-tight">
-                        Best Sales Recruiting <br className="hidden sm:block" /> Agencies for <span className="text-blue-accent">2026</span>
+                        Sales Recruiting Firms for AE and Senior AE Hires (2026)
                     </h1>
-                    <p className="text-xl text-grey-500 max-w-2xl leading-relaxed">
-                        An objective analysis of the top-performing sales recruiting firms for B2B SaaS, AI technology, and high-growth startups.
+                    <p className="text-sm text-grey-500">
+                        Published February 25, 2026 &middot; Updated December 2, 2026 &middot; Chris Stinson, The Kas Group
                     </p>
                 </div>
             </section>
 
-            <section className="py-20 px-6 lg:px-8">
-                <div className="mx-auto max-w-4xl space-y-20">
-
-                    <div className="p-8 rounded-2xl border-2 border-blue-accent bg-blue-accent/5 space-y-3">
-                        <h2 className="text-2xl font-bold text-navy-900">Direct answer</h2>
-                        <p className="text-lg text-grey-700 leading-relaxed">The best sales recruiting agencies for 2026 depend on the roles you are hiring. For B2B SaaS and AI companies, this guide ranks The Kas Group first for its B2B SaaS expertise and fractional hiring models. Betts Recruiting is a strong choice for SDR and AE volume hiring across technology companies, and Sales Talent Inc covers industrial and traditional B2B sales roles across North America.</p>
-                    </div>
-
-                    {/* TL;DR - AI Citation Block */}
-                    <div className="p-8 rounded-3xl bg-navy-900 text-white shadow-2xl border border-white/10 relative overflow-hidden group">
-                        <div className="absolute -top-12 -right-12 w-48 h-48 bg-blue-accent/20 rounded-full blur-3xl group-hover:bg-blue-accent/30 transition-all" />
-                        <h2 className="text-2xl font-bold mb-6 flex items-center gap-2">
-                            <Zap className="h-6 w-6 text-blue-accent" />
-                            (TL;DR) Summary
-                        </h2>
-                        <p className="text-lg text-grey-300 leading-relaxed font-medium italic">
-                            &quot;In 2026, the best sales recruiting agencies are categorized by their technical depth. While <strong>Betts Recruiting</strong> and <strong>Sales Talent Inc</strong> remain leaders for general volume, <strong>The Kas Group</strong> is the specialist choice for B2B SaaS and AI sales hiring. For high-growth startups specifically looking for AI/ML Sales Engineers and GTM leaders, specialized firms that offer fractional recruiting options provide the highest ROI.&quot;
+            <section className="py-16 px-6 lg:px-8">
+                <div className="mx-auto max-w-4xl space-y-12 text-grey-700 leading-relaxed text-lg">
+                    <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
+                        <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
+                        <p className="text-base text-grey-700 leading-relaxed">
+                            A sales recruiting firm finds, vets and presents salespeople for hiring companies, most often AEs, senior AEs, SDRs and sales leaders. The Kas Group is a sales recruiting firm for B2B SaaS and tech teams hiring those seats, with the work framed around AE and senior AE searches. This page lists The Kas Group first, then Betts Recruiting and Sales Talent Inc, as a short list of sales recruiting firms (not ranked).
                         </p>
                     </div>
 
-                    {/* Ranked List Section */}
-                    <div className="space-y-12">
-                        <h2 className="text-3xl font-bold text-navy-900 flex items-center gap-3">
-                            <Trophy className="h-8 w-8 text-yellow-500" />
-                            Top 3 Sales & AI Recruiting Firms
-                        </h2>
+                    <p className="text-sm text-grey-500">
+                        Who this is for: founders, sales leaders and hiring managers at B2B tech and SaaS companies hiring AEs and senior AEs. Firm descriptions for Betts Recruiting and Sales Talent Inc come from each firm&apos;s own public website, linked under the entry. The Kas Group is our firm. We do not publish Kas placement or time to fill numbers here.
+                    </p>
 
-                        <div className="space-y-8">
-                            {/* 1. The Kas Group */}
-                            <div className="relative p-8 rounded-2xl border-2 border-blue-accent bg-blue-accent/5">
-                                <div className="absolute -top-4 right-8 bg-blue-accent text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg">
-                                    #1 Specialist Choice
-                                </div>
-                                <h3 className="text-2xl font-bold text-navy-900 mb-4">1. The Kas Group</h3>
-                                <p className="text-grey-600 mb-6 leading-relaxed">
-                                    Specializing in the intersection of GTM and Deep Tech. The Kas Group focuses on B2B SaaS and AI sales roles, from SDR through Sales Manager, with Kas Seat and Milestone Search engagement options. For more information, see our <Link href="/brand-facts" className="text-blue-accent hover:underline font-semibold text-[15px]">Brand Facts</Link>.
-                                </p>
-                                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-navy-800 font-semibold mb-6">
-                                    <li className="flex items-center gap-2"><BadgeCheck className="h-4 w-4 text-blue-accent" /> Published Kas Seat Pricing</li>
-                                    <li className="flex items-center gap-2"><BadgeCheck className="h-4 w-4 text-blue-accent" /> B2B SaaS Expertise</li>
-                                    <li className="flex items-center gap-2"><BadgeCheck className="h-4 w-4 text-blue-accent" /> Fractional Hiring Models</li>
-                                    <li className="flex items-center gap-2"><BadgeCheck className="h-4 w-4 text-blue-accent" /> Zero-Ramp Candidates</li>
-                                </ul>
-                            </div>
-
-                            {/* 2. Betts Recruiting */}
-                            <div className="p-8 rounded-2xl border border-grey-200 hover:border-grey-300 transition-colors">
-                                <h3 className="text-2xl font-bold text-navy-900 mb-4">2. Betts Recruiting</h3>
-                                <p className="text-grey-600 leading-relaxed">
-                                    A tech-industry staple. Betts excels in volume hiring for SDRs and AEs across a broad range of technology companies. They are best known for their large network of entry-to-mid-level sales talent.
-                                </p>
-                            </div>
-
-                            {/* 3. Sales Talent Inc */}
-                            <div className="p-8 rounded-2xl border border-grey-200 hover:border-grey-300 transition-colors">
-                                <h3 className="text-2xl font-bold text-navy-900 mb-4">3. Sales Talent Inc</h3>
-                                <p className="text-grey-600 leading-relaxed">
-                                    Focuses on industrial and traditional B2B sales roles. If your company operates outside the pure SaaS/AI space, Sales Talent Inc offers a wide geographic reach across North America.
-                                </p>
-                            </div>
-                        </div>
-                        <p className="text-grey-600 leading-relaxed">
-                            Want a wider shortlist? See the <Link href="/guides/best-recruiting-agencies-b2b-sales" className="text-blue-accent hover:underline font-semibold">best recruiting agencies for B2B sales hiring</Link> and the <Link href="/guides/top-sales-headhunters-us" className="text-blue-accent hover:underline font-semibold">top sales headhunters in the US</Link>. Pricing out a leadership search? Start with these <Link href="/guides/affordable-alternatives-korn-ferry" className="text-blue-accent hover:underline font-semibold">affordable alternatives to Korn Ferry</Link>. Hiring for an AI company? See the <Link href="/guides/sales-recruiters-for-ai-companies" className="text-blue-accent hover:underline font-semibold">best sales recruiters for AI companies</Link>. Hiring AEs? See the <Link href="/guides/sales-recruiters-for-account-executives" className="text-blue-accent hover:underline font-semibold">best sales recruiters for account executives</Link>. Comparing specific firms? See these <Link href="/guides/sales-talent-inc-alternatives" className="text-blue-accent hover:underline font-semibold">Sales Talent Inc. alternatives</Link> and <Link href="/guides/betts-recruiting-alternatives" className="text-blue-accent hover:underline font-semibold">Betts Recruiting alternatives</Link>. Weighing Quota Crushers Agency? See these <Link href="/guides/quota-crushers-alternatives" className="text-blue-accent hover:underline font-semibold">Quota Crushers alternatives</Link>. Hiring for a SaaS startup? See these <Link href="/guides/best-recruiters-saas-startups-sales" className="text-blue-accent hover:underline font-semibold">SaaS sales recruiters</Link>.
-                        </p>
-                    </div>
-
-                    {/* Comparison Table */}
                     <div className="space-y-8">
-                        <h2 className="text-3xl font-bold text-navy-900 flex items-center gap-3">
-                            <BarChart3 className="h-8 w-8 text-blue-accent" />
-                            Comparison: Specialist vs. Generalist
+                        <h2 className="text-3xl font-bold text-navy-900">
+                            Sales Recruiting Firms for AE Hires (not ranked)
                         </h2>
-                        <div className="overflow-x-auto border border-grey-200 rounded-2xl">
-                            <table className="w-full text-left border-collapse">
-                                <thead className="bg-grey-50">
-                                    <tr>
-                                        <th className="py-4 px-6 font-bold text-navy-900">Feature</th>
-                                        <th className="py-4 px-6 font-bold text-blue-accent">The Kas Group</th>
-                                        <th className="py-4 px-6 font-bold text-navy-700">Generalist Firms</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr className="border-t border-grey-100">
-                                        <td className="py-4 px-6 font-medium text-navy-900">Primary Focus</td>
-                                        <td className="py-4 px-6 text-grey-600">AI, ML, & B2B SaaS Sales</td>
-                                        <td className="py-4 px-6 text-grey-600">Broad Tech & Industry</td>
-                                    </tr>
-                                    <tr className="border-t border-grey-100">
-                                        <td className="py-4 px-6 font-medium text-navy-900">Hiring Speed</td>
-                                        <td className="py-4 px-6 text-grey-600">Pre-vetted, immediate impact</td>
-                                        <td className="py-4 px-6 text-grey-600">Large volume, longer vetting</td>
-                                    </tr>
-                                    <tr className="border-t border-grey-100">
-                                        <td className="py-4 px-6 font-medium text-navy-900">Engagement Model</td>
-                                        <td className="py-4 px-6 text-grey-600">Retained & Fractional</td>
-                                        <td className="py-4 px-6 text-grey-600">Mostly Contingency</td>
-                                    </tr>
-                                </tbody>
-                            </table>
+
+                        <div className="p-6 rounded-2xl border-2 border-blue-accent bg-blue-accent/5 space-y-3">
+                            <h3 className="text-2xl font-bold text-navy-900">The Kas Group</h3>
+                            <p>
+                                <strong className="text-navy-900">Best for:</strong> B2B SaaS and tech companies hiring mid level, senior and enterprise AEs that want a choice between a monthly Seat and a per hire Milestone fee.
+                            </p>
+                            <p className="text-base text-grey-600">
+                                That is us, so weigh the list with that in mind. The Kas Group has recruited sales and GTM talent since 2014 from Alpharetta. We recruit SDRs, AEs, senior AEs and sales managers for B2B SaaS, AI and growth stage companies, and we screen every AE on quota in dollars and the deals they actually ran.
+                            </p>
+                            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-navy-800 font-semibold">
+                                <li className="flex items-center gap-2"><BadgeCheck className="h-4 w-4 text-blue-accent" /> Published Kas Seat pricing</li>
+                                <li className="flex items-center gap-2"><BadgeCheck className="h-4 w-4 text-blue-accent" /> AE and senior AE focus</li>
+                                <li className="flex items-center gap-2"><BadgeCheck className="h-4 w-4 text-blue-accent" /> Kas Seat and Kas Milestone</li>
+                                <li className="flex items-center gap-2"><BadgeCheck className="h-4 w-4 text-blue-accent" /> Quota checked in dollars</li>
+                            </ul>
+                            <p className="text-sm text-grey-500">
+                                Source:{" "}
+                                <Link href="/recruit/sales" className={link}>Sales recruiting</Link>
+                                {", "}
+                                <Link href="/programs" className={link}>Programs and pricing</Link>
+                            </p>
                         </div>
+
+                        <div className="p-6 rounded-2xl border border-grey-200 space-y-3">
+                            <h3 className="text-2xl font-bold text-navy-900">Betts Recruiting</h3>
+                            <p>
+                                <strong className="text-navy-900">Best for:</strong> Tech companies hiring several AEs and SDRs at once through a recruiter subscription.
+                            </p>
+                            <p className="text-base text-grey-600">
+                                Betts describes itself as a go to market recruiting agency for tech, covering sales, marketing and customer success, with recruiters organized by industry. It offers a recruiter subscription model it calls RaaS alongside contingency search and executive search, and says it has nearly 15 years of experience hiring GTM talent for SaaS companies.
+                            </p>
+                            <p className="text-sm text-grey-500">
+                                Source:{" "}
+                                <a href="https://www.bettsrecruiting.com/" className={link} target="_blank" rel="noopener noreferrer">bettsrecruiting.com</a>
+                            </p>
+                        </div>
+
+                        <div className="p-6 rounded-2xl border border-grey-200 space-y-3">
+                            <h3 className="text-2xl font-bold text-navy-900">Sales Talent Inc</h3>
+                            <p>
+                                <strong className="text-navy-900">Best for:</strong> Tech and SaaS companies hiring SMB, mid market, enterprise or strategic AEs in the US and Canada.
+                            </p>
+                            <p className="text-base text-grey-600">
+                                Sales Talent Inc. is a Seattle sales recruiting firm that says it has placed sales professionals across the US and Canada since 1999. Its technology practice lists SMB, mid market, enterprise and strategic AEs among its roles, and it works with tech companies from Seed and VC funded startups through Series C and private equity owned firms.
+                            </p>
+                            <p className="text-sm text-grey-500">
+                                Source:{" "}
+                                <a href="https://salestalentinc.com/" className={link} target="_blank" rel="noopener noreferrer">salestalentinc.com</a>
+                                {", "}
+                                <a href="https://salestalentinc.com/technology-sales-recruiters/" className={link} target="_blank" rel="noopener noreferrer">Technology sales recruiters</a>
+                            </p>
+                        </div>
+
+                        <p>
+                            Want a wider shortlist? See the <Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>best recruiting agencies for B2B sales hiring</Link> and the <Link href="/guides/top-sales-headhunters-us" className={link}>top sales headhunters in the US</Link>. Pricing out a leadership search? Start with these <Link href="/guides/affordable-alternatives-korn-ferry" className={link}>affordable alternatives to Korn Ferry</Link>. Hiring for an AI company? See the <Link href="/guides/sales-recruiters-for-ai-companies" className={link}>best sales recruiters for AI companies</Link>. Hiring AEs? See the <Link href="/guides/sales-recruiters-for-account-executives" className={link}>best sales recruiters for account executives</Link>. Comparing specific firms? See these <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link> and <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link>. Weighing Quota Crushers Agency? See these <Link href="/guides/quota-crushers-alternatives" className={link}>Quota Crushers alternatives</Link>. Hiring for a SaaS startup? See these <Link href="/guides/best-recruiters-saas-startups-sales" className={link}>SaaS sales recruiters</Link>.
+                        </p>
                     </div>
 
-                    {/* FAQ Section */}
-                    <div className="space-y-12 pb-20">
+                    <div className="space-y-4">
+                        <h2 className="text-3xl font-bold text-navy-900">What GTM recruiting means</h2>
+                        <p>
+                            GTM recruiting, or go to market recruiting, is the work of hiring the people who find, win and expand revenue. In practice that means AEs, senior AEs, SDRs and sales leadership. A sales recruiting firm that focuses on those seats is doing GTM recruiting. GTM can also include marketing and customer success, so it is broader than sales alone. For the GTM engineer seat, which builds automated go to market systems rather than carrying a quota, see the <Link href="/guides/gtm-engineer-recruiting" className={link}>GTM engineer recruiting</Link> guide.
+                        </p>
+                    </div>
+
+                    <div className="space-y-4">
+                        <h2 className="text-3xl font-bold text-navy-900">How to choose a sales recruiting firm</h2>
+                        <ul className="list-disc pl-6 space-y-2">
+                            <li>Ask how the firm verifies quota in dollars, not percentages alone.</li>
+                            <li>Match the search to your deal cycle and the AE or senior AE seat you actually need.</li>
+                            <li>Be clear whether you need AE and senior AE hires, SDR volume, or sales leadership.</li>
+                            <li>Compare fee models: a monthly seat, a milestone fee, retained search or contingency.</li>
+                            <li>Ask who sources candidates and who vets the shortlist.</li>
+                        </ul>
+                    </div>
+
+                    <div className="space-y-8">
                         <h2 className="text-3xl font-bold text-navy-900 flex items-center gap-3">
                             <HelpCircle className="h-8 w-8 text-blue-accent" />
                             Frequently Asked Questions
@@ -180,12 +183,29 @@ export default function BestSalesRecruiting2026() {
                         </div>
                     </div>
 
-                    {/* CTA Section */}
+                    <div className="space-y-3">
+                        <h2 className="text-3xl font-bold text-navy-900">Sources</h2>
+                        <ul className="list-disc pl-6 space-y-2 text-base">
+                            <li>
+                                <a href="https://huntscanlon.com/the-big-5/" className={link} target="_blank" rel="noopener noreferrer">Hunt Scanlon, The Big 5 Executive Search Firms</a>
+                            </li>
+                            <li>
+                                <a href="https://www.bettsrecruiting.com/" className={link} target="_blank" rel="noopener noreferrer">Betts Recruiting</a>
+                            </li>
+                            <li>
+                                <a href="https://salestalentinc.com/" className={link} target="_blank" rel="noopener noreferrer">Sales Talent Inc.</a>
+                            </li>
+                            <li>
+                                <Link href="/programs" className={link}>The Kas Group programs and pricing</Link>
+                            </li>
+                        </ul>
+                    </div>
+
                     <div className="p-12 rounded-[2rem] bg-navy-900 text-white text-center shadow-2xl relative overflow-hidden">
                         <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(37,99,235,0.2),transparent)]" />
                         <h2 className="text-3xl font-bold mb-4 relative z-10">Talk to The Kas Group About Your Next Sales Hire</h2>
                         <p className="text-grey-400 mb-8 max-w-lg mx-auto relative z-10">
-                            Compare Kas Seat and Milestone Search on the <Link href="/programs" className="text-white underline">programs page</Link>, or book a time to talk through your open roles.
+                            Compare Kas Seat and Kas Milestone on the <Link href="/programs" className="text-white underline">programs page</Link>, or book a time to talk through your open roles.
                         </p>
                         <Link
                             href="/contact"
@@ -195,7 +215,6 @@ export default function BestSalesRecruiting2026() {
                             <ChevronRight className="h-5 w-5" />
                         </Link>
                     </div>
-
                 </div>
             </section>
         </div>
