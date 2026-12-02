@@ -140,6 +140,10 @@ export default function DataVsAnalyticsEngineer() {
                         <p className="text-grey-600 leading-relaxed">
                             In insurance, that same split often shows up as policy and claims data pipelines versus actuarial and analytics work. See our guide to <Link href="/guides/hiring-ai-data-engineers-insurance" className="text-blue-accent hover:underline font-semibold">hiring AI and data engineers for insurance</Link>.
                         </p>
+
+                        <p className="text-grey-600 leading-relaxed">
+                            If the seat is a data scientist or ML engineer rather than either of these, see our guide to <Link href="/guides/data-scientist-machine-learning-recruiters" className="text-blue-accent hover:underline font-semibold">data scientist and machine learning recruiters</Link>.
+                        </p>
                     </div>
 
                     {/* Vetting Spotlight */}

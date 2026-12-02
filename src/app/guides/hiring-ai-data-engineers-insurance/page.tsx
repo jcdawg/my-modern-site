@@ -152,6 +152,9 @@ export default function HiringAiDataEngineersInsurance() {
                         <p>
                             For the general version of these roles, read <Link href="/guides/how-to-hire-ai-ml-engineers" className={link}>how to hire AI and ML engineers</Link> and <Link href="/guides/data-engineer-vs-analytics-engineer-hiring-guide" className={link}>data engineer vs analytics engineer</Link>. To compare firms that recruit this talent, see our list of <Link href="/guides/best-data-engineering-recruiting-agencies" className={link}>best data engineering recruiting agencies</Link>.
                         </p>
+                        <p>
+                            For the recruiter side of data scientist and ML seats, see <Link href="/guides/data-scientist-machine-learning-recruiters" className={link}>how to choose a data scientist or machine learning recruiter</Link>.
+                        </p>
                     </div>
 
                     <div className="space-y-4">
