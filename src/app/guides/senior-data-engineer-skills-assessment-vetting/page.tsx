@@ -83,6 +83,10 @@ export default function DataEngineerAssessment() {
                         <p className="text-grey-600 leading-relaxed">
                             If the seat is in insurance, use the same screen. See our guide to <Link href="/guides/hiring-ai-data-engineers-insurance" className="text-blue-accent hover:underline font-semibold">hiring AI and data engineers for insurance</Link>.
                         </p>
+
+                        <p className="text-grey-600 leading-relaxed">
+                            Hiring a data scientist or ML engineer? See the questions to ask in our guide to <Link href="/guides/data-scientist-machine-learning-recruiters" className="text-blue-accent hover:underline font-semibold">data scientist and machine learning recruiters</Link>.
+                        </p>
                     </div>
                     
                     {/* (TL;DR) Summary */}

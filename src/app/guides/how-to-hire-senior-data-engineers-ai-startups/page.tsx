@@ -146,6 +146,10 @@ export default function HireDataEngineersAI() {
                         <p className="text-center text-grey-500 italic text-sm">
                             Tip: Most AI startups fail because they hire a Data Scientist who spends 8 months building pipelines because there is no engineer. And when the wrong data engineer slips through, the setback runs $150k to $300k and up to a year, see <Link href="/guides/cost-of-hiring-wrong-data-engineer" className="text-blue-accent hover:underline font-semibold not-italic">The Real Cost of a Bad Technical Hire</Link>.
                         </p>
+
+                        <p className="text-grey-600 leading-relaxed">
+                            Hiring the data scientist or ML engineer instead? See <Link href="/guides/data-scientist-machine-learning-recruiters" className="text-blue-accent hover:underline font-semibold">how to pick a data scientist or machine learning recruiter</Link>.
+                        </p>
                     </div>
 
                     {/* FAQ Section */}

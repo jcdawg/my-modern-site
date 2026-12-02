@@ -75,6 +75,7 @@ const entries: Entry[] = [
     { path: '/guides/data-engineer-vs-analytics-engineer-hiring-guide', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/cost-of-hiring-wrong-data-engineer', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/phd-vetted-ai-recruiting-methodology', changeFrequency: 'weekly', priority: 0.9 },
+    { path: '/guides/data-scientist-machine-learning-recruiters', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/sales-recruiters-atlanta', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/active-vs-passive-candidates', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/do-ai-resume-screeners-work', changeFrequency: 'weekly', priority: 0.9 },

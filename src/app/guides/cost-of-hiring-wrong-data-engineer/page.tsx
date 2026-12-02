@@ -338,6 +338,10 @@ export default function CostOfHiringWrongDataEngineer() {
                         <p className="text-grey-600 leading-relaxed">
                             Recovering from one bad hire is painful. Repeating the process that caused it is the actual failure. For the full interview framework and technical assessment checklist, see our <Link href="/guides/senior-data-engineer-skills-assessment-vetting" className="text-blue-accent hover:underline font-semibold">senior data engineer skills assessment guide</Link>, and for the AI-specific version, <Link href="/guides/how-to-hire-ai-ml-engineers" className="text-blue-accent hover:underline font-semibold">how to hire AI and ML engineers</Link>. If you are hiring data engineers for regulated insurance teams, see our guide to <Link href="/guides/hiring-ai-data-engineers-insurance" className="text-blue-accent hover:underline font-semibold">hiring data engineers for regulated insurance teams</Link>.
                         </p>
+
+                        <p className="text-grey-600 leading-relaxed">
+                            The same logic applies to data scientist and ML seats. See <Link href="/guides/data-scientist-machine-learning-recruiters" className="text-blue-accent hover:underline font-semibold">how to choose a data scientist or machine learning recruiter</Link> before you brief one.
+                        </p>
                     </div>
 
                     {/* Technical vetting */}

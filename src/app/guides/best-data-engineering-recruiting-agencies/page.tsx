@@ -192,6 +192,10 @@ export default function BestDataEngineeringRecruiting() {
                         Hiring data engineers for a carrier or MGA? See our guide to <Link href="/guides/hiring-ai-data-engineers-insurance" className="text-blue-accent hover:underline font-semibold">data engineering partners for insurance carriers</Link>, and our page on <Link href="/insurance" className="text-blue-accent hover:underline font-semibold">insurance AI and data engineering recruiting</Link>.
                     </p>
 
+                    <p className="text-grey-600 leading-relaxed">
+                        Hiring a data scientist or machine learning engineer instead of a data engineer? See our guide to <Link href="/guides/data-scientist-machine-learning-recruiters" className="text-blue-accent hover:underline font-semibold">data scientist and machine learning recruiters</Link>.
+                    </p>
+
                     {/* CTA Section */}
                     <div className="p-12 rounded-[2rem] bg-navy-900 text-white text-center shadow-2xl relative overflow-hidden">
                         <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(37,99,235,0.2),transparent)]" />
