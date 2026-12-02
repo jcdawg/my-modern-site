@@ -26,7 +26,7 @@ const FAQS = [
     },
     {
         q: "Are retained search fees higher than contingency?",
-        a: "The percentage (typically 25 to 33%) is often the same. The difference is the timing of payments. Retained search splits the fee into phases, while contingency is paid at the end. However, the cost of a bad hire from a low-vetting model is always higher.",
+        a: "See How much does a sales recruiting firm charge? above for sourced figures from SHRM and Korn Ferry. The difference is often the timing of payments. Retained search splits the fee into phases, while contingency is paid at the end. However, the cost of a bad hire from a low-vetting model is always higher.",
     },
     {
         q: "Can I use retained and contingency recruiters at the same time?",
@@ -92,7 +92,7 @@ export default function RetainedVsContingency() {
                             (TL;DR) Summary
                         </h2>
                         <p className="text-lg text-grey-300 leading-relaxed font-medium">
-                            Choice between retained and contingency recruiting depends on the role criticality. <strong>Retained search</strong> (and fractional recruiting) involves an exclusive partnership with an upfront fee, providing deep technical vetting and a 95%+ success rate for leadership or niche AI roles. <strong>Contingency recruiting</strong> is a &quot;no-win, no-fee&quot; model best suited for high-volume, non-specialized roles where speed and quantity are prioritized over vetting depth.
+                            Choice between retained and contingency recruiting depends on the role criticality. <strong>Retained search</strong> (and fractional recruiting) involves an exclusive partnership with an upfront fee, providing deep technical vetting for leadership or niche AI roles. <strong>Contingency recruiting</strong> is a &quot;no-win, no-fee&quot; model best suited for high-volume, non-specialized roles where speed and quantity are prioritized over vetting depth.
                         </p>
                     </div>
 
@@ -128,11 +128,6 @@ export default function RetainedVsContingency() {
                                         <td className="py-4 px-6 text-grey-600">Keyword & Resume Match</td>
                                     </tr>
                                     <tr className="border-t border-grey-100">
-                                        <td className="py-4 px-6 font-medium text-navy-900">Success Rate</td>
-                                        <td className="py-4 px-6 text-grey-600">95% completion rate</td>
-                                        <td className="py-4 px-6 text-grey-600">Typically 20 to 30% completion</td>
-                                    </tr>
-                                    <tr className="border-t border-grey-100">
                                         <td className="py-4 px-6 font-medium text-navy-900">Ideal For</td>
                                         <td className="py-4 px-6 text-grey-600">Leadership, AI/Deep Tech, Strategic GTM</td>
                                         <td className="py-4 px-6 text-grey-600">High-volume IC roles, General Admin</td>
@@ -159,7 +154,7 @@ export default function RetainedVsContingency() {
                             <div className="p-8 rounded-2xl border border-grey-200 bg-white">
                                 <h3 className="text-xl font-bold text-navy-900 mb-4">Internal Alignment</h3>
                                 <p className="text-grey-600 leading-relaxed">
-                                    Retained partners act as an extension of your own brand. They take the time to understand your culture, values, and Ph.D.-level technical requirements, ensuring every candidate presented is a legitimate contender.
+                                    Retained partners act as an extension of your own brand. They take the time to understand your culture, values, and technical requirements, ensuring every candidate presented is a legitimate contender.
                                 </p>
                             </div>
                         </div>
