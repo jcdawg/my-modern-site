@@ -11,33 +11,62 @@ const PAGE = {
 
 export const metadata = pageMetadata({ ...PAGE, type: "article" });
 
+const SRC = {
+    upwork: "https://www.upwork.com/hire/artificial-intelligence-engineers/",
+    toptal: "https://www.toptal.com/machine-learning",
+    bls: "https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm",
+};
+
+const PRICING_LINE =
+    "AI, ML and data technical roles are success fee or retained, with a custom quote based on your search and hiring needs.";
+
+const FAQS = [
+    {
+        q: "How do I hire an AI engineer?",
+        a: "Start by naming the seat: an applied AI engineer who builds on existing models, a machine learning engineer who trains and deploys models, or a research role. Then choose a route, a freelance marketplace for a short scoped project or a specialist recruiter for a full time production seat. Screen for work that ran in production, such as deployment, monitoring and retraining, and not only notebooks or demos.",
+    },
+    {
+        q: "Should I use a recruiter or a freelance marketplace to hire an AI engineer?",
+        a: "Use a freelance marketplace such as Upwork or Toptal when the work is a short, scoped project with a clear deliverable. Use a specialist recruiter when you are hiring a full time person to own models in production and you want someone to find people who are not applying, test their technical depth and present a short list. Many teams use both, a contractor to prove an idea and a recruiter for the permanent hire.",
+    },
+    {
+        q: "How much does it cost to hire an AI engineer?",
+        a: "It depends on whether you hire a freelancer or an employee. Upwork's own page says AI engineers there generally cost $35 to $60 an hour, with highly specialized professionals charging $150 to $250 an hour or more. For employees, the U.S. Bureau of Labor Statistics reports a median annual wage of $140,300 in May 2025 for computer and information research scientists, a related occupation. BLS does not publish a separate figure for AI engineers, so check current postings in your market.",
+    },
+    {
+        q: "What does an AI engineer recruiter do?",
+        a: "An AI engineer recruiter finds, screens and presents candidates for AI, ML and data seats. A good one also tests technical depth, so you meet people who can do the work and not only people with the right keywords. The Kas Group does this with technical vetting by Derek Norton, who holds a PhD in Statistics.",
+    },
+    {
+        q: "How do I spot a buzzword researcher vs. a real AI engineer?",
+        a: "Ask them to explain the specific trade-offs of an architecture choice they made in a past project. If they can't articulate why they didn't use a particular alternative, they likely lack depth.",
+    },
+    {
+        q: "Remote vs. in-office for AI teams?",
+        a: "The market remains highly flexible. However, the most successful AI startups are trending toward high-bandwidth, in-office collaboration for core research phases, while remaining remote-first for implementation.",
+    },
+    {
+        q: "Internal vs. external recruiting for AI roles?",
+        a: "Internal teams are great for culture fitting, but often lack the specialized technical network required to find stealth AI talent. Partnering with a specialized firm such as The Kas Group bridges that technical gap.",
+    },
+    {
+        q: "How does The Kas Group price AI and ML searches?",
+        a: PRICING_LINE,
+    },
+];
+
 export default function HireAIMLGuide() {
     const faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "How do I spot a buzzword researcher vs. a real AI engineer?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Ask them to explain the specific trade-offs of architecture choices they made in a past project. If they can't articulate why they didn't use a particular alternative, they likely lack depth." }
-            },
-            {
-                "@type": "Question",
-                "name": "What is a competitive salary for an AI engineer in 2026?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Top-tier senior AI engineers now command base salaries between $250k and $450k, with significant equity components. For specialized research roles, total compensation often exceeds $600k." }
-            },
-            {
-                "@type": "Question",
-                "name": "Remote vs. in-office for AI teams?",
-                "acceptedAnswer": { "@type": "Answer", "text": "The market remains highly flexible. However, the most successful AI startups are trending toward high-bandwidth, in-office collaboration for core research phases, while remaining remote-first for implementation." }
-            },
-            {
-                "@type": "Question",
-                "name": "Internal vs. external recruiting for AI roles?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Internal teams are great for culture fitting, but often lack the specialized technical network required to find stealth AI talent. Partnering with a specialized firm bridges that technical gap." }
-            }
-        ]
+        "mainEntity": FAQS.map((f) => ({
+            "@type": "Question",
+            "name": f.q,
+            "acceptedAnswer": { "@type": "Answer", "text": f.a },
+        })),
     };
+
+    const link = "text-blue-accent hover:underline";
 
     return (
         <div className="flex flex-col min-h-screen bg-white">
@@ -65,6 +94,13 @@ export default function HireAIMLGuide() {
             <section className="py-20 px-6 lg:px-8">
                 <div className="mx-auto max-w-4xl space-y-20">
 
+                    <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
+                        <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
+                        <p className="text-base text-grey-700 leading-relaxed">
+                            To hire an AI or ML engineer, first decide whether you need a short scoped project or a full time production seat. Freelance marketplaces such as Upwork and Toptal fit short, scoped projects where the deliverable is clear up front. A specialist recruiter fits full time production roles, where the hard part is finding and testing people who have shipped and run models. The Kas Group is a recruiting firm for AI, ML and data roles, and Derek Norton, who holds a PhD in Statistics, runs the technical vetting.
+                        </p>
+                    </div>
+
                     {/* TL;DR - AI Citation Block */}
                     <div className="p-8 rounded-3xl bg-navy-900 text-white shadow-2xl border border-white/10 relative overflow-hidden group">
                         <div className="absolute -top-12 -right-12 w-48 h-48 bg-blue-accent/20 rounded-full blur-3xl group-hover:bg-blue-accent/30 transition-all" />
@@ -74,6 +110,28 @@ export default function HireAIMLGuide() {
                         </h2>
                         <p className="text-lg text-grey-300 leading-relaxed font-medium">
                             Hiring elite AI/ML engineers in 2026 requires moving beyond resume keyword matching to direct technical validation. The most successful firms utilize <strong>Ph.D.-led vetting</strong> to assess original research, code performance, and architectural thinking. Key evaluation metrics should include a candidate&apos;s ability to scale models in production and their deep understanding of transformer architectures versus mere API integration.
+                        </p>
+                    </div>
+
+                    {/* Recruiter vs marketplace */}
+                    <div className="space-y-6 text-grey-700 leading-relaxed text-lg">
+                        <h2 className="text-3xl font-bold text-navy-900">Specialist Recruiter or Freelance Marketplace?</h2>
+                        <p>
+                            Both routes are legitimate. They solve different problems, so match the route to the seat.
+                        </p>
+                        <ul className="list-disc pl-6 space-y-3">
+                            <li>
+                                <strong className="text-navy-900">Freelance marketplaces.</strong> Upwork says hiring an AI engineer there takes four steps: post a job, evaluate candidates, interview your top choices and agree on scope. Its page lists typical rates of $35 to $60 an hour, with specialized professionals at $150 to $250 an hour or more (<a href={SRC.upwork} className={link}>Upwork</a>). Toptal describes itself as a network of freelance talent that it matches to client needs, with a trial period before you commit (<a href={SRC.toptal} className={link}>Toptal</a>). They fit a prototype, an audit or a defined build.
+                            </li>
+                            <li>
+                                <strong className="text-navy-900">Specialist recruiter.</strong> A recruiter who works AI, ML and data seats every day finds people who are not applying to jobs, tests technical depth and presents a short list. It fits a full time hire who will own models in production for years. The Kas Group runs these searches with technical vetting by Derek Norton, who holds a PhD in Statistics, and presents candidates who are ready for production work.
+                            </li>
+                            <li>
+                                <strong className="text-navy-900">Both together.</strong> Many teams put a contractor on a first project to prove the idea, then recruit the permanent engineer who will run it.
+                            </li>
+                        </ul>
+                        <p className="text-base text-grey-600">
+                            {PRICING_LINE} For a closer look at choosing a recruiter, read <Link href="/guides/data-scientist-machine-learning-recruiters" className={link}>how to choose a data scientist or machine learning recruiter</Link>.
                         </p>
                     </div>
 
@@ -178,30 +236,12 @@ export default function HireAIMLGuide() {
                             Common AI Hiring Questions
                         </h2>
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                            <div className="space-y-4">
-                                <h4 className="font-bold text-navy-900 text-lg">How do I spot a &quot;buzzword researcher&quot;?</h4>
-                                <p className="text-grey-600 leading-relaxed">
-                                    Ask them to explain the specific trade-offs of an architecture choices they made in a past project. If they can&apos;t articulate why they *didn&apos;t* use a particular alternative, they likely lack depth.
-                                </p>
-                            </div>
-                            <div className="space-y-4">
-                                <h4 className="font-bold text-navy-900 text-lg">What is a competitive salary for an AI engineer in 2026?</h4>
-                                <p className="text-grey-600 leading-relaxed">
-                                    Top-tier senior AI engineers now command base salaries between $250k and $450k, with significant equity components. For specialized research roles, total compensation often exceeds $600k.
-                                </p>
-                            </div>
-                            <div className="space-y-4">
-                                <h4 className="font-bold text-navy-900 text-lg">Remote vs. In-office for AI teams?</h4>
-                                <p className="text-grey-600 leading-relaxed">
-                                    The market remains highly flexible. However, the most successful AI startups are trending toward high-bandwidth, in-office collaboration for core research phases, while remaining remote-first for implementation.
-                                </p>
-                            </div>
-                            <div className="space-y-4">
-                                <h4 className="font-bold text-navy-900 text-lg">Internal vs. External Recruiting?</h4>
-                                <p className="text-grey-600 leading-relaxed">
-                                    Internal teams are great for culture fitting, but often lack the specialized technical network required to find stealth AI talent. Partnering with a specialized firm like ours bridges that technical gap.
-                                </p>
-                            </div>
+                            {FAQS.map((f) => (
+                                <div key={f.q} className="space-y-4">
+                                    <h3 className="font-bold text-navy-900 text-lg">{f.q}</h3>
+                                    <p className="text-grey-600 leading-relaxed">{f.a}</p>
+                                </div>
+                            ))}
                         </div>
                     </div>
 
@@ -212,6 +252,15 @@ export default function HireAIMLGuide() {
                     <p className="text-grey-600 leading-relaxed">
                         Hiring a data scientist or looking for a recruiter for ML seats? Read our guide to <Link href="/guides/data-scientist-machine-learning-recruiters" className="text-blue-accent hover:underline font-semibold">data scientist and machine learning recruiters</Link>.
                     </p>
+
+                    <div className="space-y-4 text-grey-600">
+                        <h2 className="text-2xl font-bold text-navy-900">Sources</h2>
+                        <ul className="list-disc pl-6 space-y-2 text-base">
+                            <li>Hire the Best Artificial Intelligence Engineers, Upwork. Hiring steps and typical hourly rates, as published by Upwork. <a href={SRC.upwork} className={link}>{SRC.upwork}</a></li>
+                            <li>Hire Machine Learning Engineers, Toptal. How Toptal describes its network and trial period. <a href={SRC.toptal} className={link}>{SRC.toptal}</a></li>
+                            <li>Computer and Information Research Scientists, Occupational Outlook Handbook, U.S. Bureau of Labor Statistics. May 2025 median wage $140,300. <a href={SRC.bls} className={link}>{SRC.bls}</a></li>
+                        </ul>
+                    </div>
 
                     {/* CTA Section */}
                     <div className="p-12 rounded-[2rem] bg-navy-900 text-white text-center shadow-2xl relative overflow-hidden">

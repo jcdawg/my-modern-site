@@ -17,6 +17,10 @@ const INSURANCE = "https://www.thekasgroup.com/insurance";
 
 const FAQS = [
     {
+        q: "Who recruits ML and AI engineers for insurance companies?",
+        a: "Most carriers use their own talent acquisition team for common roles and bring in a specialist recruiting firm for hard AI and ML seats. The Kas Group recruits AI, ML and data engineers for insurance carriers, MGAs and insurtechs, with technical vetting by Derek Norton, who holds a PhD in Statistics, so you meet people who are ready for production work.",
+    },
+    {
         q: "What should an insurer's first AI or data hire be?",
         a: "For most carriers and MGAs, the first hire is a data engineer or data platform lead, because policy, billing and claims data must be reliable before models can help. Hire an AI or ML engineer first only when that data is already usable. The right answer depends on the outcome you need in the first 90 days.",
     },
@@ -118,6 +122,13 @@ export default function HiringAiDataEngineersInsurance() {
 
             <section className="py-16 px-6 lg:px-8">
                 <div className="mx-auto max-w-4xl space-y-12 text-grey-700 leading-relaxed text-lg">
+
+                    <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
+                        <h2 className="text-xl font-bold text-navy-900">Direct answer: who recruits ML and AI engineers for insurance companies?</h2>
+                        <p className="text-base text-grey-700 leading-relaxed">
+                            Insurers hire ML and AI engineers through their own in house talent teams, and through specialist recruiting firms when a seat is hard to fill. The Kas Group is a recruiting firm for AI, ML and data engineers at insurance carriers, MGAs and insurtechs. Derek Norton, who holds a PhD in Statistics, founded the Atlanta R Users Group, is a former Global Lead Data Scientist at Microsoft and is now CTO at Life2. He runs the technical vetting on every AI, ML and data candidate, so you meet people who are ready for production insurance work.
+                        </p>
+                    </div>
 
                     <blockquote className="border-l-4 border-blue-accent pl-4 text-navy-900 font-medium">
                         <strong>Short answer:</strong> Most insurers should start their first AI or data hire with the data platform, because models are only as good as the policy, billing and claims data under them. Whatever the role, screen for production readiness: people who have shipped and run models or pipelines on real insurance data.

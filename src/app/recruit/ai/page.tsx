@@ -64,6 +64,18 @@ export default function AIRecruiting() {
                 </div>
             </div>
 
+            <section className="mx-auto max-w-4xl px-6 pt-16 lg:px-8">
+                <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
+                    <h2 className="text-2xl font-bold text-navy-900">What Is an AI Recruiting Firm?</h2>
+                    <p className="text-base text-grey-700 leading-relaxed">
+                        An AI recruiting firm is a recruiting firm that finds and hires AI, ML and data talent for you, such as machine learning engineers, data scientists, AI architects and data engineers. It is not recruiting software that uses AI to screen resumes or schedule interviews. A search for &quot;AI recruiting firm&quot; shows both, so check which one you are looking at.
+                    </p>
+                    <p className="text-base text-grey-700 leading-relaxed">
+                        The Kas Group is the first kind. We are a recruiting firm for AI, ML and data roles, and Derek Norton, who holds a PhD in Statistics, runs the technical vetting so you meet candidates who are ready for production work. Read how it works in our <Link href="/guides/phd-vetted-ai-recruiting-methodology" className="text-blue-accent hover:underline">PhD led vetting methodology</Link>, or see our guides to <Link href="/guides/how-to-hire-ai-ml-engineers" className="text-blue-accent hover:underline">hiring AI and ML engineers</Link> and <Link href="/guides/data-scientist-machine-learning-recruiters" className="text-blue-accent hover:underline">choosing a data scientist or machine learning recruiter</Link>.
+                    </p>
+                </div>
+            </section>
+
             <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
                 <div className="grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-2">
                     <div>

@@ -31,6 +31,7 @@ const roles = [
 ];
 
 const faqs = [
+    ["Who recruits ML and AI engineers for insurance companies?", "Most carriers use their own talent acquisition team for common roles and bring in a specialist recruiting firm for hard AI and ML seats. The Kas Group recruits AI, ML and data engineers for insurance carriers, MGAs, and insurtechs, with technical vetting by Derek Norton, who holds a PhD in Statistics, so you meet people who are ready for production work."],
     ["Do we have to use the full consult to work with you?", "No. Some teams want every step. Others already have a strong job description and just want help with market calibration or the technical interview. We will fit the work to what you need."],
     ["Do candidates need insurance experience?", "Not always. We decide that together in the alignment meeting. For some roles, insurance or regulated-industry experience is a must. For others, strong production experience and the ability to learn the domain matter more."],
     ["What does \"production-ready\" mean to you?", "It means the candidate has built and shipped real systems, not just prototypes. They have put models or pipelines into production, monitored them, and kept them working as data and business needs changed."],
@@ -83,7 +84,16 @@ export default function InsuranceAIRecruiting() {
                 </div>
             </div>
 
-            <section className="mx-auto max-w-4xl px-6 py-20 lg:px-8 space-y-6 text-lg text-grey-600 leading-relaxed">
+            <section className="mx-auto max-w-4xl px-6 pt-16 lg:px-8">
+                <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
+                    <h2 className="text-xl font-bold text-navy-900">Who recruits ML and AI engineers for insurance companies?</h2>
+                    <p className="text-base text-grey-700 leading-relaxed">
+                        Insurers hire ML and AI engineers through their own in house talent teams, and through specialist recruiting firms when a seat is hard to fill. The Kas Group is a recruiting firm for AI, ML, and data engineers at insurance carriers, MGAs, and insurtechs. Derek Norton, who holds a PhD in Statistics, founded the Atlanta R Users Group, is a former Global Lead Data Scientist at Microsoft, and is now CTO at Life2. He runs the technical vetting on every AI, ML, and data candidate, so you meet people who are ready for production insurance work.
+                    </p>
+                </div>
+            </section>
+
+            <section className="mx-auto max-w-4xl px-6 pt-12 pb-20 lg:px-8 space-y-6 text-lg text-grey-600 leading-relaxed">
                 <p>A model that scores well in a notebook is a long way from a model an underwriter trusts, a claims team uses every day, or a regulator can follow. Insurance asks a lot of technical hires: messy policy and claims data, legacy core systems, actuaries who need to understand the work, and real scrutiny on how decisions get made.</p>
                 <p>That is why we start with a conversation about the work, not a list of keywords. We help you get clear on who you need, then we go find people who have already shipped that kind of work.</p>
             </section>
