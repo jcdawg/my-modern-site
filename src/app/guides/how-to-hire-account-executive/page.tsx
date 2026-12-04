@@ -20,7 +20,7 @@ const SRC = {
     shrm: "https://www.shrm.org/executive-network/insights/people-strategy/state-of-recruiting-2025-insights-to-maximize-recruitment",
 };
 
-const UPDATED = { iso: "2026-11-25", label: "Nov 25, 2026" };
+const UPDATED = { iso: "2026-12-04", label: "Dec 4, 2026" };
 
 const STEPS = [
     {
@@ -141,7 +141,7 @@ export default function HowToHireAccountExecutive() {
                     </div>
 
                     <p className="text-sm text-grey-500">
-                        How to read this guide: sections labeled &quot;My view&quot; come from live sales searches at The Kas Group. Comp, time to fill and ramp figures come from named outside sources. This page is for mid-level AE seats. For senior seats see <Link href="/guides/how-to-hire-senior-account-executive" className={link}>how to hire a senior account executive</Link>. For enterprise seats see <Link href="/guides/how-to-hire-enterprise-account-executive" className={link}>how to hire an enterprise account executive</Link>. Comparing recruiters for the search? See the <Link href="/guides/sales-recruiters-for-account-executives" className={link}>best sales recruiters for account executives</Link>.
+                        How to read this guide: sections labeled &quot;My view&quot; come from live sales searches at The Kas Group. Comp, time to fill and ramp figures come from named outside sources. This page is for mid-level AE seats. For senior seats see <Link href="/guides/how-to-hire-senior-account-executive" className={link}>how to hire a senior account executive</Link>. For enterprise seats see <Link href="/guides/how-to-hire-enterprise-account-executive" className={link}>how to hire an enterprise account executive</Link>. Hiring the manager who will lead your AEs? See <Link href="/guides/how-to-hire-a-sales-manager" className={link}>how to hire a sales manager</Link>. Comparing recruiters for the search? See the <Link href="/guides/sales-recruiters-for-account-executives" className={link}>best sales recruiters for account executives</Link>.
                     </p>
 
                     <div className="space-y-4">
