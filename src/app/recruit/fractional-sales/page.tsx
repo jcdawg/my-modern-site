@@ -292,7 +292,7 @@ export default function FractionalSalesRecruiting() {
                         </li>
                         <li>
                             <Link href="/guides/fractional-sales-recruiting-vs-contingency" className="text-blue-accent hover:underline font-semibold">Fractional sales recruiting vs contingency</Link>
-                            {": "}fee math vs 20 to 30% agencies
+                            {": "}side-by-side fee math for fractional retainers versus contingency and retained search
                         </li>
                         <li>
                             <Link href="/guides/fractional-recruiting-vs-in-house-recruiter" className="text-blue-accent hover:underline font-semibold">Fractional recruiting vs in-house recruiter</Link>
