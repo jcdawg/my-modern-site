@@ -434,6 +434,9 @@ export default function WhoToHireVpSalesStartup() {
                                 </tbody>
                             </table>
                         </div>
+                        <p className="text-lg text-grey-600 leading-relaxed">
+                            Not ready for a VP yet? A frontline manager may be the better next hire. See <Link href="/guides/how-to-hire-a-sales-manager" className="text-blue-accent hover:underline">how to hire a sales manager</Link> for the player coach vs pure manager call, a scorecard and sourced pay.
+                        </p>
                     </div>
 
                     <div className="space-y-12">
