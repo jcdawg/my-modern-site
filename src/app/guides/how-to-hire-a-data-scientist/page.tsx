@@ -97,6 +97,7 @@ export default function HowToHireADataScientist() {
     const link = "text-blue-accent hover:underline";
     const h2 = "text-3xl font-bold text-navy-900";
     const h3 = "text-xl font-bold text-navy-900";
+    const callout = "p-5 rounded-2xl bg-grey-50 border border-grey-200 space-y-2 text-base text-grey-700";
 
     return (
         <div className="bg-white">
@@ -211,10 +212,13 @@ export default function HowToHireADataScientist() {
                                 <li>Multiple comparisons. Many metrics or segments produce false positives by chance. Look for a correction such as Bonferroni or Holm, false discovery rate control, or one primary metric named in advance.</li>
                                 <li>Sample ratio mismatch (SRM). If the observed split between arms differs from the planned split by more than chance allows, usually shown with a chi square test, assignment or logging is broken and the result should not be trusted.</li>
                                 <li>Novelty and primacy effects. Early behavior can differ from steady state, so check whether the effect holds across the full test period and for new and returning users.</li>
-                                <li>Simpson&apos;s paradox. A trend in the aggregate can reverse inside every segment when the mix of segments differs between groups.</li>
                                 <li>Interference. When users affect each other, as in marketplaces or social products, randomizing individual users can bias the estimate.</li>
                                 <li>A flat result with an interval too wide to rule out a meaningful effect is inconclusive. It is not evidence of no effect.</li>
                             </ul>
+                            <aside className={callout}>
+                                <p className="font-bold text-navy-900">Worth knowing</p>
+                                <p>Simpson&apos;s paradox. A trend in the aggregate can reverse inside every segment when the mix of segments differs between groups.</p>
+                            </aside>
                         </div>
 
                         <div className="space-y-3">
@@ -224,9 +228,15 @@ export default function HowToHireADataScientist() {
                             <ul className="list-disc pl-6 space-y-2">
                                 <li>Window functions: ROW_NUMBER over a partition by customer ordered by order date to find the latest order, and LAG to reach the previous one, with ties broken deterministically. A common table expression (CTE) to keep the query readable.</li>
                                 <li>Join keys. Joining on a column that is not unique multiplies rows and inflates counts and sums. Good candidates check row counts before and after each join.</li>
-                                <li>A LEFT JOIN followed by a WHERE condition on a right table column discards the unmatched rows, so it behaves like an inner join. To keep them, the condition belongs in the ON clause.</li>
-                                <li>NULL handling. NULL = NULL is not true, so use IS NULL. COUNT(column) skips NULLs and COUNT(*) does not. NOT IN returns no rows if the subquery returns a NULL, so NOT EXISTS is the safer form.</li>
                             </ul>
+                            <aside className={callout}>
+                                <p className="font-bold text-navy-900">SQL traps</p>
+                                <ul className="list-disc pl-6 space-y-2">
+                                    <li>A LEFT JOIN followed by a WHERE condition on a right table column discards the unmatched rows, so it behaves like an inner join. To keep them, the condition belongs in the ON clause.</li>
+                                    <li>NULL handling. NULL = NULL is not true, so use IS NULL. COUNT(column) skips NULLs and COUNT(*) does not.</li>
+                                    <li>NOT IN returns no rows if the subquery returns a NULL, so NOT EXISTS is the safer form.</li>
+                                </ul>
+                            </aside>
                         </div>
 
                         <div className="space-y-3">
