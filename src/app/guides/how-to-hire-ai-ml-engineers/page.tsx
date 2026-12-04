@@ -250,7 +250,7 @@ export default function HireAIMLGuide() {
                     </p>
 
                     <p className="text-grey-600 leading-relaxed">
-                        Hiring a data scientist or looking for a recruiter for ML seats? Read our guide to <Link href="/guides/data-scientist-machine-learning-recruiters" className="text-blue-accent hover:underline font-semibold">data scientist and machine learning recruiters</Link>.
+                        Hiring a data scientist? Read <Link href="/guides/how-to-hire-a-data-scientist" className="text-blue-accent hover:underline font-semibold">how to hire a data scientist</Link>. Looking for a recruiter for ML seats? Read our guide to <Link href="/guides/data-scientist-machine-learning-recruiters" className="text-blue-accent hover:underline font-semibold">data scientist and machine learning recruiters</Link>.
                     </p>
 
                     <div className="space-y-4 text-grey-600">
