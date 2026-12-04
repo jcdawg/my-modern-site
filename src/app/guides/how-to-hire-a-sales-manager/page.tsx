@@ -5,7 +5,7 @@ import ArticleJsonLd from "@/components/ArticleJsonLd";
 import ToolCallout from "@/components/ToolCallout";
 
 const PAGE = {
-    title: "How to Hire a Sales Manager (2026 Guide)",
+    title: "How to Hire a Sales Manager (2027 Guide)",
     description:
         "How to hire a sales manager: hire or promote a top AE, player coach vs pure manager, interview scorecard, pay from BLS and RepVue, and mistakes to avoid.",
     path: "/guides/how-to-hire-a-sales-manager",

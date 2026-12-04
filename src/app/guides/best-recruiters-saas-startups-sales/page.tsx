@@ -5,10 +5,10 @@ import { pageMetadata, SITE_URL } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: "Top Software Sales Recruiters for SaaS Startups (2026)",
+    title: "Top Software Sales Recruiters for SaaS Startups (2027)",
     description: "Top software sales recruiters for SaaS startups, listed not ranked. See 9 firms for AE and senior AE hiring, how to pick one and how fee models differ.",
     path: "/guides/best-recruiters-saas-startups-sales",
-    headline: "Top Software Sales Recruiters for SaaS Startups (2026)",
+    headline: "Top Software Sales Recruiters for SaaS Startups (2027)",
 };
 
 export const metadata: Metadata = {
@@ -189,7 +189,7 @@ export default function BestSaasStartupSalesRecruiters() {
     const itemListSchema = {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        name: "Top software sales recruiters for SaaS startups (2026, not ranked)",
+        name: "Top software sales recruiters for SaaS startups (2027, not ranked)",
         url: `${SITE_URL}${PAGE.path}`,
         itemListOrder: "https://schema.org/ItemListUnordered",
         numberOfItems: FIRMS.length,
@@ -221,7 +221,7 @@ export default function BestSaasStartupSalesRecruiters() {
                         <Link href="/guides" className="hover:text-blue-accent">Guides</Link>
                     </nav>
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-6xl mb-4 leading-tight">
-                        <span className="text-blue-accent">Top Software Sales Recruiters</span> for SaaS Startups (2026)
+                        <span className="text-blue-accent">Top Software Sales Recruiters</span> for SaaS Startups (2027)
                     </h1>
                     <p className="text-sm text-grey-500 mb-6">Updated December 4, 2026 &middot; Chris Stinson, The Kas Group</p>
                     <p className="text-xl text-grey-500 max-w-2xl leading-relaxed">
