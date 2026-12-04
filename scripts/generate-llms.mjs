@@ -36,6 +36,7 @@ const DATA_AI_GUIDES = new Set([
     "/guides/hiring-ai-data-engineers-insurance",
     "/guides/phd-vetted-ai-recruiting-methodology",
     "/guides/data-scientist-machine-learning-recruiters",
+    "/guides/how-to-hire-a-data-scientist",
     "/guides/active-vs-passive-candidates",
     "/guides/do-ai-resume-screeners-work",
 ]);

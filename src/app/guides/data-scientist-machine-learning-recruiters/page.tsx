@@ -94,7 +94,7 @@ export default function DataScientistMachineLearningRecruiters() {
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl mb-6 leading-tight">
                         Data Scientist and Machine Learning Recruiters: How to Choose One
                     </h1>
-                    <p className="text-sm text-grey-500">Published December 2, 2026 &middot; Updated December 2, 2026 &middot; Chris Stinson, The Kas Group</p>
+                    <p className="text-sm text-grey-500">Published December 2, 2026 &middot; Updated December 4, 2026 &middot; Chris Stinson, The Kas Group</p>
                 </div>
             </section>
 
@@ -153,6 +153,9 @@ export default function DataScientistMachineLearningRecruiters() {
                                 <li key={x}>{x}</li>
                             ))}
                         </ul>
+                        <p>
+                            Hiring the person yourself? Read <Link href="/guides/how-to-hire-a-data-scientist" className={link}>how to hire a data scientist</Link> for the seat, the production ready bar and how to test candidates.
+                        </p>
                         <p>
                             For the interview side once you have candidates, see the <Link href="/guides/senior-data-engineer-skills-assessment-vetting" className={link}>skills assessment and vetting guide</Link>.
                         </p>

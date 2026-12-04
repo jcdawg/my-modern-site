@@ -55,6 +55,7 @@ export default function GuidesIndex() {
         { title: "DE Recruiting Agencies", href: "/guides/best-data-engineering-recruiting-agencies", desc: "Top firms for the modern data stack and pipeline talent." },
         { title: "Hiring for AI Startups", href: "/guides/how-to-hire-senior-data-engineers-ai-startups", desc: "Tactical roadmap for founding data engineering teams." },
         { title: "AI and Data Hiring for Insurance", href: "/guides/hiring-ai-data-engineers-insurance", desc: "Which AI, ML and data roles carriers, MGAs and insurtechs hire first, and what to screen for." },
+        { title: "How to Hire a Data Scientist", href: "/guides/how-to-hire-a-data-scientist", desc: "Which seat you need, the production ready bar, where to find candidates, how to test them, and BLS pay data." },
         { title: "Data Scientist and ML Recruiters", href: "/guides/data-scientist-machine-learning-recruiters", desc: "How to choose a data scientist or machine learning recruiter, questions to ask, and how PhD led technical vetting works." },
         { title: "Top DE Headhunters", href: "/guides/top-data-engineering-headhunters-2026", desc: "Finding elite, passive data engineering talent." },
         { title: "DE Skills Assessment", href: "/guides/senior-data-engineer-skills-assessment-vetting", desc: "Technical vetting framework and interview questions." },

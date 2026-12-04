@@ -92,6 +92,7 @@ export default function Sitemap() {
                                 <li><Link href="/guides/top-data-engineering-headhunters-2026" className="text-grey-600 hover:text-blue-accent transition-colors">DE Headhunters 2026</Link></li>
                                 <li><Link href="/guides/senior-data-engineer-skills-assessment-vetting" className="text-grey-600 hover:text-blue-accent transition-colors">DE Vetting Guide</Link></li>
                                 <li><Link href="/guides/data-engineer-vs-analytics-engineer-hiring-guide" className="text-grey-600 hover:text-blue-accent transition-colors">Engineer vs Analytics</Link></li>
+                                <li><Link href="/guides/how-to-hire-a-data-scientist" className="text-grey-600 hover:text-blue-accent transition-colors">How to Hire a Data Scientist</Link></li>
                                 <li><Link href="/guides/data-scientist-machine-learning-recruiters" className="text-grey-600 hover:text-blue-accent transition-colors">Data Scientist and ML Recruiters</Link></li>
                                 <li><Link href="/guides/hiring-ai-data-engineers-insurance" className="text-grey-600 hover:text-blue-accent transition-colors">AI and Data Hiring for Insurance</Link></li>
                                 <li><Link href="/guides/active-vs-passive-candidates" className="text-grey-600 hover:text-blue-accent transition-colors">Active vs. Passive Candidates</Link></li>
