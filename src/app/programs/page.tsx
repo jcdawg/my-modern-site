@@ -324,7 +324,7 @@ export default function Programs() {
                         </li>
                         <li>
                             <Link href="/guides/fractional-sales-recruiting-vs-contingency" className="text-blue-accent hover:underline font-semibold">Fractional sales recruiting vs contingency</Link>
-                            {": "}20 to 30% fee math on AE and VP packages
+                            {": "}side-by-side fee math for fractional retainers versus contingency and retained search
                         </li>
                         <li>
                             <Link href="/guides/fractional-recruiting-vs-in-house-recruiter" className="text-blue-accent hover:underline font-semibold">Fractional recruiting vs in-house recruiter</Link>
