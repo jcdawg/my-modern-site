@@ -5,7 +5,7 @@ import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
     title: "Fractional Sales Recruiting Cost: Kas Pricing for Startups",
-    description: "Kas Seat sales recruiting cost: $5,000 a month for up to two open sales roles and $8,000 a month for three to five (up to $10,000 for senior AE and above), zero success fees. Milestone Search examples: SDR $5k, AE $7.5k, Sr AE/SM $10k. Compare to contingency and in-house.",
+    description: "Kas Seat sales recruiting cost: $5,000 a month for up to two open sales roles and $8,000 a month for three to five (up to $10,000 a month for senior AE and above), zero success fees. Milestone Search examples: SDR $5k, AE $7.5k, Sr AE/SM $10k. Compare to contingency and in-house.",
     path: "/guides/fractional-sales-recruiting-cost",
 };
 
@@ -21,7 +21,7 @@ export default function FractionalSalesRecruitingCost() {
                 name: "How much does fractional sales recruiting cost at Kas?",
                 acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Kas Seat is $5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 for senior AE and above. Seat has zero success fees. Tech roles are never monthly.",
+                    text: "Kas Seat is $5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above. Seat has zero success fees.",
                 },
             },
             {
@@ -29,7 +29,7 @@ export default function FractionalSalesRecruitingCost() {
                 name: "What are Kas Milestone Search example fees?",
                 acceptedAnswer: {
                     "@type": "Answer",
-                    text: "SDR/BDR $5,000. AE $7,500. Senior AE / Sales Manager $10,000. Director / VP / CRO: quote only.",
+                    text: "SDR/BDR $5,000. AE $7,500. Senior AE / Sales Manager $10,000. Director / VP / CRO: specialist or retained quote only.",
                 },
             },
             {
@@ -37,7 +37,7 @@ export default function FractionalSalesRecruitingCost() {
                 name: "Is there a success fee on the fractional retainer?",
                 acceptedAnswer: {
                     "@type": "Answer",
-                    text: "No. Kas Seat ($5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 for senior AE and above) carries zero success fees.",
+                    text: "No. Kas Seat ($5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above) carries zero success fees.",
                 },
             },
             {
@@ -45,7 +45,7 @@ export default function FractionalSalesRecruitingCost() {
                 name: "How does Kas pricing compare to in-house?",
                 acceptedAnswer: {
                     "@type": "Answer",
-                    text: "A mid fully loaded in-house recruiter often runs about $100k to $160k per year. Kas Seat is $5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 for senior AE and above, and can pause. Full headcount decision guide: vs in-house.",
+                    text: "A mid fully loaded in-house recruiter often runs about $100k to $160k per year. Kas Seat is $5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above, and can pause. Full headcount decision guide: vs in-house.",
                 },
             },
             {
@@ -53,15 +53,7 @@ export default function FractionalSalesRecruitingCost() {
                 name: "How does Kas pricing compare to contingency?",
                 acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Contingency is often 20 to 30% of first-year cash or OTE. A $150k AE at 25% is $37,500. Kas Milestone AE example fee is $7,500. Deep fee math: vs contingency.",
-                },
-            },
-            {
-                "@type": "Question",
-                name: "Do the 48 to 72 hour and 3-in-3-weeks guarantees apply to leadership?",
-                acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "No. Free market scan in 48 to 72 hours and 3+ qualified candidates in 3 weeks apply to AE / SDR / Sales Manager under fractional. Director / VP / CRO is specialist or retained quote.",
+                    text: "A 2016 SHRM article says contingency recruiters usually earn about 20 to 25 percent of a role's first-year cash compensation, including salary, bonus and signing bonus. Korn Ferry's Form 10-Q for the period ended July 31, 2025 states that its search fee is generally one-third of the estimated first-year cash compensation of the placed candidate. The Kas Group's Kas Milestone AE fee is $7,500. Deep fee math: vs contingency.",
                 },
             },
             {
@@ -119,7 +111,7 @@ export default function FractionalSalesRecruitingCost() {
                             TL;DR
                         </h2>
                         <p className="text-lg text-grey-300 leading-relaxed font-medium relative z-10">
-                            Kas Seat list price: <strong>$5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 for senior AE and above</strong>. Seat carries <strong>zero success fees</strong>. Prefer per-hire? Kas Milestone Search example fees (not % of OTE): SDR/BDR <strong>$5,000</strong>, AE <strong>$7,500</strong>, Senior AE / Sales Manager <strong>$10,000</strong>. Director / VP / CRO is <strong>specialist/retained quote only</strong>. Kas Directed Pursuit is list-driven outbound with no published price. Seat is month-to-month. Contingency remains available if you want it.
+                            Kas Seat list price: <strong>$5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above</strong>. Seat carries <strong>zero success fees</strong>. Prefer per-hire? Kas Milestone Search example fees (not % of OTE): SDR/BDR <strong>$5,000</strong>, AE <strong>$7,500</strong>, Senior AE / Sales Manager <strong>$10,000</strong>. Director / VP / CRO is <strong>specialist/retained quote only</strong>. Kas Directed Pursuit is quoted on request. Seat is month-to-month. Contingency remains available if you want it.
                         </p>
                         <p className="text-grey-300 leading-relaxed mt-4 relative z-10">
                             For what fractional is and when it fits, read the <Link href="/guides/fractional-recruiting-guide" className="text-blue-accent underline underline-offset-2 hover:text-white">fractional recruiting guide</Link>. For agency fee wars, see <Link href="/guides/fractional-sales-recruiting-vs-contingency" className="text-blue-accent underline underline-offset-2 hover:text-white">vs contingency</Link>. For headcount math, see <Link href="/guides/fractional-recruiting-vs-in-house-recruiter" className="text-blue-accent underline underline-offset-2 hover:text-white">vs in-house</Link>.
@@ -148,7 +140,7 @@ export default function FractionalSalesRecruitingCost() {
                                 <tbody>
                                     <tr className="border-b border-grey-100 last:border-0">
                                             <td className="py-4 px-6 font-bold text-navy-900">Kas Seat</td>
-                                            <td className="py-4 px-6 text-grey-600 font-semibold">$5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 for senior AE and above</td>
+                                            <td className="py-4 px-6 text-grey-600 font-semibold">$5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above</td>
                                             <td className="py-4 px-6 text-grey-600">The sales roles you have open, month to month</td>
                                             <td className="py-4 px-6 text-grey-600">Zero</td>
                                             <td className="py-4 px-6 text-grey-600">First AE/SDR seats through AE pods, SDR teams, and first Sales Manager seats</td>
@@ -188,19 +180,14 @@ export default function FractionalSalesRecruitingCost() {
                                 </tbody>
                             </table>
                         </div>
-                        <p className="text-grey-600 leading-relaxed">Milestone example fees are not contingency percentages. You are not paying 20 to 30% of OTE.</p>
+                        <p className="text-grey-600 leading-relaxed">Milestone example fees are not a percentage of OTE. A <a href="https://www.shrm.org/topics-tools/news/talent-acquisition/how-to-work-effectively-executive-search-firm" className="text-blue-accent hover:underline" target="_blank" rel="noopener noreferrer">2016 SHRM article</a> says contingency recruiters usually earn about 20 to 25 percent of a role&apos;s first-year cash compensation, including salary, bonus and signing bonus. <a href="https://www.sec.gov/Archives/edgar/data/56679/000005667925000012/kfy-20250731.htm" className="text-blue-accent hover:underline" target="_blank" rel="noopener noreferrer">Korn Ferry&apos;s Form 10-Q for the period ended July 31, 2025</a> states that its search fee is generally one-third of the estimated first-year cash compensation of the placed candidate.</p>
 
                         <div className="p-6 rounded-2xl border border-grey-200 bg-grey-50">
                             <h3 className="text-lg font-bold text-navy-900 mb-3 flex items-center gap-2">
                                 <Shield className="h-5 w-5 text-blue-accent" />
-                                What AE / SDR / Sales Manager searches include under fractional
+                                Leadership searches
                             </h3>
-                            <ul className="space-y-2 text-grey-600 leading-relaxed">
-                                <li>Free market scan in <strong>48 to 72 hours</strong></li>
-                                <li>Search target: <strong>3+ qualified candidates in 3 weeks</strong>, or we keep hunting free</li>
-                                <li>Placement guarantee: <strong>60-day re-hunt</strong> (not a refund)</li>
-                            </ul>
-                            <p className="text-grey-600 mt-3 leading-relaxed">Those speed claims apply to <strong>AE / SDR / SM under fractional only</strong>. Director, VP, and CRO searches use a specialist or retained process and quote. Leadership timelines are not the IC/manager guarantee above.</p>
+                            <p className="text-grey-600 leading-relaxed">Director, VP, and CRO searches are specialist or retained quote only.</p>
                             <p className="text-grey-600 mt-3 text-sm">Product page: <Link href="/recruit/fractional-sales" className="text-blue-accent hover:underline">fractional sales recruiting</Link>. Full menu: <Link href="/programs" className="text-blue-accent hover:underline">/programs</Link>.</p>
                         </div>
                     </div>
@@ -248,14 +235,14 @@ export default function FractionalSalesRecruitingCost() {
                             <Scale className="h-8 w-8 text-blue-accent" />
                             Cost vs contingency agency (quick table)
                         </h2>
-                        <p className="text-grey-600 leading-relaxed">Industry contingency is usually <strong>20 to 30%</strong> of first-year cash (or OTE). On GTM packages that math gets loud fast.</p>
+                        <p className="text-grey-600 leading-relaxed">A <a href="https://www.shrm.org/topics-tools/news/talent-acquisition/how-to-work-effectively-executive-search-firm" className="text-blue-accent hover:underline" target="_blank" rel="noopener noreferrer">2016 SHRM article</a> says contingency recruiters usually earn about 20 to 25 percent of a role&apos;s first-year cash compensation, including salary, bonus and signing bonus. <a href="https://www.sec.gov/Archives/edgar/data/56679/000005667925000012/kfy-20250731.htm" className="text-blue-accent hover:underline" target="_blank" rel="noopener noreferrer">Korn Ferry&apos;s Form 10-Q for the period ended July 31, 2025</a> states that its search fee is generally one-third of the estimated first-year cash compensation of the placed candidate. On GTM packages that math adds up fast.</p>
                         <div className="overflow-x-auto border border-grey-200 rounded-2xl shadow-sm bg-white">
                             <table className="w-full text-left border-collapse">
                                 <thead className="bg-grey-50">
                                     <tr className="border-b border-grey-200">
                                         <th className="py-4 px-6 font-bold text-navy-900">Hire</th>
                                         <th className="py-4 px-6 font-bold text-navy-900">Package (example)</th>
-                                        <th className="py-4 px-6 font-bold text-navy-900">Contingency @ 25%</th>
+                                        <th className="py-4 px-6 font-bold text-navy-900">Contingency at 20 to 25 percent (SHRM, 2016)</th>
                                         <th className="py-4 px-6 font-bold text-navy-900">Kas path</th>
                                     </tr>
                                 </thead>
@@ -263,20 +250,20 @@ export default function FractionalSalesRecruitingCost() {
                                     <tr className="border-b border-grey-100 last:border-0">
                                             <td className="py-4 px-6 font-bold text-navy-900">AE</td>
                                             <td className="py-4 px-6 text-grey-600">$150k OTE</td>
-                                            <td className="py-4 px-6 text-grey-600">$37,500</td>
+                                            <td className="py-4 px-6 text-grey-600">$30,000 to $37,500</td>
                                             <td className="py-4 px-6 text-grey-600">$7,500 Milestone example, or covered inside fractional</td>
                                         </tr>
                                         <tr className="border-b border-grey-100 last:border-0">
                                             <td className="py-4 px-6 font-bold text-navy-900">VP Sales</td>
                                             <td className="py-4 px-6 text-grey-600">$350k OTE</td>
-                                            <td className="py-4 px-6 text-grey-600">$87,500</td>
-                                            <td className="py-4 px-6 text-grey-600">Specialist / retained quote only</td>
+                                            <td className="py-4 px-6 text-grey-600">$70,000 to $87,500</td>
+                                            <td className="py-4 px-6 text-grey-600">Specialist or retained quote only</td>
                                         </tr>
                                         <tr className="border-b border-grey-100 last:border-0">
-                                            <td className="py-4 px-6 font-bold text-navy-900">AE + SDR over ~3 months</td>
+                                            <td className="py-4 px-6 font-bold text-navy-900">AE + SDR over about 3 months</td>
                                             <td className="py-4 px-6 text-grey-600">$150k + $80k OTE</td>
-                                            <td className="py-4 px-6 text-grey-600">~$57,500</td>
-                                            <td className="py-4 px-6 text-grey-600">Kas Seat at $5,000/mo x 3 mo = $15,000</td>
+                                            <td className="py-4 px-6 text-grey-600">$46,000 to $57,500</td>
+                                            <td className="py-4 px-6 text-grey-600">Kas Seat at $5,000 a month times 3 months = $15,000</td>
                                         </tr>
                                 </tbody>
                             </table>
@@ -300,7 +287,7 @@ export default function FractionalSalesRecruitingCost() {
                                 <tbody>
                                     <tr className="border-b border-grey-100 last:border-0">
                                             <td className="py-4 px-6 font-bold text-navy-900">Multiple GTM seats, Seed through Series B</td>
-                                            <td className="py-4 px-6 text-grey-600">Kas Seat ($5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 for senior AE and above)</td>
+                                            <td className="py-4 px-6 text-grey-600">Kas Seat ($5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above)</td>
                                         </tr>
                                         <tr className="border-b border-grey-100 last:border-0">
                                             <td className="py-4 px-6 font-bold text-navy-900">One clear SDR / AE / Sr AE / SM seat</td>
@@ -331,7 +318,7 @@ export default function FractionalSalesRecruitingCost() {
                         </h2>
                         <p className="text-grey-600 leading-relaxed"><strong>Buying:</strong> embedded sales/GTM recruiting bandwidth. Scorecards built on quota, ACV, and motion fit. Pipeline, calibration, interview design, close support. Predictable monthly spend or a Milestone example per-hire fee through Sales Manager.</p>
                         <p className="text-grey-600 leading-relaxed"><strong>Not buying:</strong> a hiring marketplace. An ATS seat. A percent-of-OTE contingency race. A generalist desk bouncing between ops and marketing reqs.</p>
-                        <p className="text-grey-600 leading-relaxed">Kas is a sales recruiting firm founded in 2014 (Alpharetta, GA). Contact: <a href="mailto:chris@thekasgroup.com" className="text-blue-accent hover:underline">chris@thekasgroup.com</a>.</p>
+                        <p className="text-grey-600 leading-relaxed">The Kas Group is a sales recruiting firm founded in 2014 (Alpharetta, GA). Contact: <a href="mailto:chris@thekasgroup.com" className="text-blue-accent hover:underline">chris@thekasgroup.com</a>.</p>
                     </div>
 
                     <div className="space-y-8">
@@ -342,32 +329,27 @@ export default function FractionalSalesRecruitingCost() {
                         <div className="space-y-8">
                         <div className="space-y-3">
                             <h3 className="text-xl font-bold text-navy-900">How much does fractional sales recruiting cost at Kas?</h3>
-                            <p className="text-grey-600 leading-relaxed">Kas Seat is <strong>$5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 for senior AE and above</strong>. Seat has <strong>zero success fees</strong>. Tech roles are never monthly.</p>
+                            <p className="text-grey-600 leading-relaxed">Kas Seat is <strong>$5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above</strong>. Seat has <strong>zero success fees</strong>.</p>
                         </div>
 
                         <div className="space-y-3">
                             <h3 className="text-xl font-bold text-navy-900">What are Kas Milestone Search example fees?</h3>
-                            <p className="text-grey-600 leading-relaxed">SDR/BDR <strong>$5,000</strong>. AE <strong>$7,500</strong>. Senior AE / Sales Manager <strong>$10,000</strong>. Director / VP / CRO: quote only.</p>
+                            <p className="text-grey-600 leading-relaxed">SDR/BDR <strong>$5,000</strong>. AE <strong>$7,500</strong>. Senior AE / Sales Manager <strong>$10,000</strong>. Director / VP / CRO: specialist or retained quote only.</p>
                         </div>
 
                         <div className="space-y-3">
                             <h3 className="text-xl font-bold text-navy-900">Is there a success fee on the fractional retainer?</h3>
-                            <p className="text-grey-600 leading-relaxed">No. Kas Seat ($5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 for senior AE and above) carries zero success fees.</p>
+                            <p className="text-grey-600 leading-relaxed">No. Kas Seat ($5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above) carries zero success fees.</p>
                         </div>
 
                         <div className="space-y-3">
                             <h3 className="text-xl font-bold text-navy-900">How does Kas pricing compare to in-house?</h3>
-                            <p className="text-grey-600 leading-relaxed">A mid fully loaded in-house recruiter often runs about <strong>$100k to $160k</strong> per year. Kas Seat is <strong>$5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 for senior AE and above</strong>, and can pause. Full headcount decision guide: <Link href="/guides/fractional-recruiting-vs-in-house-recruiter" className="text-blue-accent hover:underline">vs in-house</Link>.</p>
+                            <p className="text-grey-600 leading-relaxed">A mid fully loaded in-house recruiter often runs about <strong>$100k to $160k</strong> per year. Kas Seat is <strong>$5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above</strong>, and can pause. Full headcount decision guide: <Link href="/guides/fractional-recruiting-vs-in-house-recruiter" className="text-blue-accent hover:underline">vs in-house</Link>.</p>
                         </div>
 
                         <div className="space-y-3">
                             <h3 className="text-xl font-bold text-navy-900">How does Kas pricing compare to contingency?</h3>
-                            <p className="text-grey-600 leading-relaxed">Contingency is often <strong>20 to 30%</strong> of first-year cash or OTE. A $150k AE at 25% is <strong>$37,500</strong>. Kas Milestone AE example fee is <strong>$7,500</strong>. Deep fee math: <Link href="/guides/fractional-sales-recruiting-vs-contingency" className="text-blue-accent hover:underline">vs contingency</Link>.</p>
-                        </div>
-
-                        <div className="space-y-3">
-                            <h3 className="text-xl font-bold text-navy-900">Do the 48 to 72 hour and 3-in-3-weeks guarantees apply to leadership?</h3>
-                            <p className="text-grey-600 leading-relaxed">No. Free market scan in 48 to 72 hours and 3+ qualified candidates in 3 weeks apply to <strong>AE / SDR / Sales Manager under fractional</strong>. Director / VP / CRO is specialist or retained quote.</p>
+                            <p className="text-grey-600 leading-relaxed">A <a href="https://www.shrm.org/topics-tools/news/talent-acquisition/how-to-work-effectively-executive-search-firm" className="text-blue-accent hover:underline" target="_blank" rel="noopener noreferrer">2016 SHRM article</a> says contingency recruiters usually earn about 20 to 25 percent of a role&apos;s first-year cash compensation, including salary, bonus and signing bonus. <a href="https://www.sec.gov/Archives/edgar/data/56679/000005667925000012/kfy-20250731.htm" className="text-blue-accent hover:underline" target="_blank" rel="noopener noreferrer">Korn Ferry&apos;s Form 10-Q for the period ended July 31, 2025</a> states that its search fee is generally one-third of the estimated first-year cash compensation of the placed candidate. The Kas Group&apos;s Kas Milestone AE fee is <strong>$7,500</strong>. Deep fee math: <Link href="/guides/fractional-sales-recruiting-vs-contingency" className="text-blue-accent hover:underline">vs contingency</Link>.</p>
                         </div>
 
                         <div className="space-y-3">
@@ -411,7 +393,7 @@ export default function FractionalSalesRecruitingCost() {
 
                     <div className="p-10 rounded-[2rem] bg-navy-900 text-white text-center space-y-6 shadow-2xl">
                         <h2 className="text-3xl font-bold">Ready to price your open seats?</h2>
-                        <p className="text-grey-300 text-lg leading-relaxed max-w-2xl mx-auto">Email chris@thekasgroup.com with stage, open GTM roles, and target packages. You get a clear recommend: Kas Seat ($5k a month for up to two open sales roles and $8k a month for three to five, up to $10k for senior AE and above), Kas Milestone Search, Kas Directed Pursuit, or quote for leadership. For AE/SDR/SM under fractional, market scan lands in 48 to 72 hours.</p>
+                        <p className="text-grey-300 text-lg leading-relaxed max-w-2xl mx-auto">Email chris@thekasgroup.com with stage, open GTM roles, and target packages. You get a clear recommend: Kas Seat ($5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above), Kas Milestone Search, Kas Directed Pursuit (quoted on request), or a specialist or retained quote for leadership.</p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
                             <Link href="/contact" className="inline-flex items-center justify-center rounded-full bg-blue-accent px-8 py-4 font-bold text-white hover:bg-blue-hover transition-all">
                                 Email chris@thekasgroup.com
