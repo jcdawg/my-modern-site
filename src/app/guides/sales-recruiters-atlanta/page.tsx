@@ -202,6 +202,9 @@ export default function SalesRecruitersAtlanta() {
                                     <Link href="/guides/account-executive-ote-by-level" className={`${link} font-semibold`}>Account executive OTE by level</Link>
                                 </li>
                                 <li>
+                                    <Link href="/guides/how-to-hire-a-sales-manager" className={`${link} font-semibold`}>How to hire a sales manager</Link>
+                                </li>
+                                <li>
                                     <Link href="/recruit/sales" className={`${link} font-semibold`}>Sales recruiting with The Kas Group</Link>
                                 </li>
                             </ul>
@@ -266,7 +269,7 @@ export default function SalesRecruitersAtlanta() {
                             <li><strong className="text-navy-900">Kas Directed Pursuit:</strong> pricing on request.</li>
                         </ul>
                         <p className="text-lg text-grey-600 leading-relaxed">
-                            Details are on the <Link href="/programs" className={link}>programs page</Link>. For pay and hiring guidance, see <Link href="/guides/how-to-hire-senior-account-executive" className={link}>how to hire a senior account executive</Link>.
+                            Details are on the <Link href="/programs" className={link}>programs page</Link>. For pay and hiring guidance, see <Link href="/guides/how-to-hire-senior-account-executive" className={link}>how to hire a senior account executive</Link>, or <Link href="/guides/how-to-hire-a-sales-manager" className={link}>how to hire a sales manager</Link> if the seat leads the team.
                         </p>
                     </div>
 

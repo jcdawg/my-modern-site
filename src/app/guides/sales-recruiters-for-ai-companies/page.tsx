@@ -4,11 +4,11 @@ import { pageMetadata, SITE_URL } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: "Best Sales Recruiters for AI Companies (2026)",
+    title: "Best Sales Recruiters to Hire for AI Companies (2027)",
     description:
         "Sales recruiters for AI companies in 2026, listed by fit, not ranked, with what each firm is best for and what to look for when you hire AEs and GTM engineers.",
     path: "/guides/sales-recruiters-for-ai-companies",
-    headline: "Best Sales Recruiters for AI Companies (2026)",
+    headline: "Best Sales Recruiters to Hire for AI Companies (2027)",
 };
 
 export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
@@ -187,7 +187,7 @@ export default function SalesRecruitersForAiCompanies() {
     const itemListSchema = {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        name: "Sales Recruiters for AI Companies (2026)",
+        name: "Sales Recruiters to Hire for AI Companies (2027)",
         url: `${SITE_URL}${PAGE.path}`,
         itemListOrder: "https://schema.org/ItemListUnordered",
         numberOfItems: FIRMS.length,
@@ -222,7 +222,7 @@ export default function SalesRecruitersForAiCompanies() {
                         <span className="text-grey-600">Sales Recruiters for AI Companies</span>
                     </nav>
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl mb-6 leading-tight">
-                        Best Sales Recruiters for AI Companies (2026)
+                        Best Sales Recruiters to Hire for AI Companies (2027)
                     </h1>
                     <p className="text-sm text-grey-500">Updated Nov 25, 2026 &middot; Chris Stinson, The Kas Group</p>
                 </div>
@@ -386,14 +386,14 @@ export default function SalesRecruitersForAiCompanies() {
                             <a href={SRC.techcrunch} className={link}>TechCrunch reports</a> that Clay coined the GTM engineer title in 2023 for people who build automated revenue workflows. That is a different hire from an AE. A recruiter should ask for a workflow the candidate shipped and how sales used it, not just a tool list. See <Link href="/guides/gtm-engineer-recruiting" className={link}>GTM engineer recruiting</Link> for the full screen.
                         </p>
                         <p className="text-base text-grey-600">
-                            Side note on leadership: if the seat is VP Sales or CRO, a retained leadership search like Formative or a broader <Link href="/guides/best-sales-recruiting-agencies-2026" className={link}>sales recruiting agency</Link> may fit better than an AE focused firm.
+                            Side note on leadership: if the seat is VP Sales or CRO, a retained leadership search like Formative or a broader <Link href="/guides/best-sales-recruiting-agencies-2026" className={link}>sales recruiting agency</Link> may fit better than an AE focused firm. For a front line sales manager, see <Link href="/guides/how-to-hire-a-sales-manager" className={link}>how to hire a sales manager</Link>.
                         </p>
                     </div>
 
                     <div className="space-y-4">
                         <h2 className={h2}>How The Kas Group Works With AI Companies</h2>
                         <p>
-                            We recruit AEs, SDRs and GTM engineers for AI and B2B SaaS teams. When the seat is an AI, data or ML role, Derek Norton, our technical advisor, who holds a PhD in Statistics, personally runs the technical vetting. That PhD led vetting covers AI and data roles only, not sales seats. More on that on our <Link href="/recruit/ai" className={link}>AI recruiting page</Link>.
+                            We recruit AEs, SDRs and GTM engineers for AI and B2B SaaS teams. When the seat is an AI, data or ML role, Derek Norton, our technical advisor, who holds a PhD in Statistics, personally runs the technical vetting. That PhD led vetting covers AI and data roles only, not sales seats. More on that on our <Link href="/recruit/ai" className={link}>AI recruiting page</Link>. Hiring a data scientist? See <Link href="/guides/how-to-hire-a-data-scientist" className={link}>how to hire a data scientist</Link>.
                         </p>
                         <ul className="list-disc pl-6 space-y-2">
                             <li><strong className="text-navy-900">Kas Seat:</strong> $5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above.</li>
@@ -422,6 +422,7 @@ export default function SalesRecruitersForAiCompanies() {
                             <li><Link href="/guides/best-sales-recruiting-agencies-2026" className={link}>Best sales recruiting agencies for 2026</Link></li>
                             <li><Link href="/recruit/ai" className={link}>AI, ML and data recruiting at The Kas Group</Link></li>
                             <li><Link href="/guides/gtm-engineer-recruiting" className={link}>GTM engineer recruiting</Link></li>
+                            <li><Link href="/guides/how-to-hire-a-sales-manager" className={link}>How to hire a sales manager</Link></li>
                             <li><Link href="/guides/best-recruiters-saas-startups-sales" className={link}>Best SaaS sales recruiters for startups</Link></li>
                         </ul>
                     </div>

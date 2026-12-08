@@ -57,7 +57,7 @@ export default function Sitemap() {
                                 <li><Link href="/guides/account-executive-ote-by-level" className="text-grey-600 hover:text-blue-accent transition-colors">Account Executive OTE 2026</Link></li>
                                 <li><Link href="/guides/how-long-does-it-take-to-hire-an-account-executive" className="text-grey-600 hover:text-blue-accent transition-colors">How Long to Hire an AE</Link></li>
                                 <li><Link href="/guides/account-executive-interview-questions" className="text-grey-600 hover:text-blue-accent transition-colors">AE Interview Questions</Link></li>
-                                <li><Link href="/guides/sales-recruiters-for-account-executives" className="text-grey-600 hover:text-blue-accent transition-colors">Sales Recruiters for Account Executives</Link></li>
+                                <li><Link href="/guides/sales-recruiters-for-account-executives" className="text-grey-600 hover:text-blue-accent transition-colors">Sales Recruiters to Hire Account Executives</Link></li>
                                 <li><Link href="/guides/gtm-engineer-recruiting" className="text-grey-600 hover:text-blue-accent transition-colors">GTM Engineer Recruiters</Link></li>
                                 <li><Link href="/guides/how-to-hire-saas-sdrs-fast-ramp" className="text-grey-600 hover:text-blue-accent transition-colors">Hire SDRs &amp; AEs Fast</Link></li>
                                 <li><Link href="/guides/fractional-recruiting-guide" className="text-grey-600 hover:text-blue-accent transition-colors">What Is Fractional Recruiting? (2026 Guide)</Link></li>
@@ -69,7 +69,7 @@ export default function Sitemap() {
                                 <li><Link href="/guides/best-fractional-sales-recruiters" className="text-grey-600 hover:text-blue-accent transition-colors">Top Fractional Recruiters for Sales Teams (2026)</Link></li>
                                 <li><Link href="/guides/fractional-recruiting-services-sales-teams" className="text-grey-600 hover:text-blue-accent transition-colors">Fractional Recruiting for Sales Teams</Link></li>
                                 <li><Link href="/guides/best-recruiters-saas-startups-sales" className="text-grey-600 hover:text-blue-accent transition-colors">Top Software Sales Recruiters for SaaS Startups</Link></li>
-                                <li><Link href="/guides/best-recruiting-agencies-b2b-sales" className="text-grey-600 hover:text-blue-accent transition-colors">B2B Sales Recruiting Agencies</Link></li>
+                                <li><Link href="/guides/best-recruiting-agencies-b2b-sales" className="text-grey-600 hover:text-blue-accent transition-colors">B2B Sales Recruiters to Hire Account Executives</Link></li>
                                 <li><Link href="/guides/top-sales-headhunters-us" className="text-grey-600 hover:text-blue-accent transition-colors">Top Sales Headhunters (US)</Link></li>
                                 <li><Link href="/guides/top-executive-search-firms-sales-leaders" className="text-grey-600 hover:text-blue-accent transition-colors">Top Exec Search Firms</Link></li>
                                 <li><Link href="/guides/best-firms-hire-cro" className="text-grey-600 hover:text-blue-accent transition-colors">Best Firms to Hire a CRO</Link></li>

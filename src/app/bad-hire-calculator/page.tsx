@@ -118,7 +118,7 @@ export default function BadHireCalculatorPage() {
                     <div className="space-y-4">
                         <h2 className="text-3xl font-bold text-navy-900">What is not in the total</h2>
                         <p>
-                            The core lines leave out severance, a draw you did not put in the seat cost, a customer who will not take the next call, and whatever you pay to search again. Add any of those you can put a number on under Other costs. Leave the rest out rather than inventing them.
+                            The core lines leave out severance, a draw you did not put in the seat cost, a customer who will not take the next call, and whatever you pay to search again. Add any of those you can put a number on under Other costs. Leave the rest out rather than inventing them. If the seat that went wrong was a manager, see <Link href="/guides/how-to-hire-a-sales-manager" className={link}>how to hire a sales manager</Link> before you search again.
                         </p>
                     </div>
 
@@ -132,6 +132,8 @@ export default function BadHireCalculatorPage() {
                             <Link href="/hiring-scorecard" className={link}>Hiring scorecard</Link>
                             {" · "}
                             <Link href="/guides/cost-of-a-bad-hire" className={link}>Cost of a bad hire</Link>
+                            {" · "}
+                            <Link href="/guides/how-to-hire-a-sales-manager" className={link}>How to hire a sales manager</Link>
                             {" · "}
                             <Link href="/contact#contact-form" className={link}>Schedule a consultation</Link>
                         </p>

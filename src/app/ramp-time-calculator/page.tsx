@@ -133,6 +133,10 @@ export default function RampTimeCalculatorPage() {
               <li>Ramp leak: $165,000</li>
             </ul>
             <p>Change any input and the live total updates immediately.</p>
+            <p>
+              Planning ramp for a sales manager seat as well? See{" "}
+              <Link href="/guides/how-to-hire-a-sales-manager" className={link}>how to hire a sales manager</Link>.
+            </p>
           </div>
 
           <div className="space-y-6">
@@ -157,6 +161,8 @@ export default function RampTimeCalculatorPage() {
               <Link href="/guides/how-to-hire-saas-sdrs-fast-ramp" className={link}>How to hire SDRs and AEs with fast ramp</Link>
               {" · "}
               <Link href="/hiring-scorecard" className={link}>Hiring scorecard builder</Link>
+              {" · "}
+              <Link href="/guides/how-to-hire-a-sales-manager" className={link}>How to hire a sales manager</Link>
             </p>
           </div>
 

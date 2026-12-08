@@ -81,7 +81,8 @@ export default function HiringScorecardPage() {
                                 <Link href="/guides/account-executive-interview-questions" className={link}>AE interview questions</Link>
                                 {" "}and{" "}
                                 <Link href="/guides/cost-of-a-bad-hire" className={link}>the cost of a bad hire</Link>
-                                {" "}when the seat is sales or GTM.
+                                {" "}when the seat is sales or GTM. For a manager seat, start with{" "}
+                                <Link href="/guides/how-to-hire-a-sales-manager" className={link}>how to hire a sales manager</Link>, which includes a sales manager scorecard.
                             </p>
                         </div>
                         <div className="lg:col-span-2">
@@ -159,6 +160,8 @@ export default function HiringScorecardPage() {
                             <Link href="/guides/account-executive-interview-questions" className={link}>AE interview questions</Link>
                             {" · "}
                             <Link href="/guides/how-to-hire-senior-account-executive" className={link}>How to hire a senior AE</Link>
+                            {" · "}
+                            <Link href="/guides/how-to-hire-a-sales-manager" className={link}>How to hire a sales manager</Link>
                         </p>
                     </div>
                 </div>
