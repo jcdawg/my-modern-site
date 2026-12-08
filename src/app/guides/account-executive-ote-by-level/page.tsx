@@ -120,6 +120,10 @@ export default function AccountExecutiveOteByLevel() {
                         All figures on this page come from named outside sources, linked in the text and listed at the end. None of it is Kas placement data. RepVue figures are self-reported by reps. Postings are single examples, not medians.
                     </p>
 
+                    <p className="text-base text-navy-900">
+                        <Link href="/contact" className={link}>Hiring AEs or senior AEs? Tell us the seat and timing.</Link> Building the team around them? See <Link href="/guides/how-to-hire-a-sales-manager" className={link}>how to hire a sales manager</Link>.
+                    </p>
+
                     <div className="space-y-4">
                         <h2 className={h2}>Account executive OTE in 2026</h2>
                         <p className="text-navy-900">
@@ -260,6 +264,8 @@ export default function AccountExecutiveOteByLevel() {
                         <Link href="/guides/how-to-hire-enterprise-account-executive" className={link}>How to Hire an Enterprise Account Executive</Link>
                         {" · "}
                         <Link href="/guides/sales-recruiters-for-account-executives" className={link}>Best Sales Recruiters for Account Executives</Link>
+                        {" · "}
+                        <Link href="/guides/how-to-hire-a-sales-manager" className={link}>How to Hire a Sales Manager</Link>
                         {" · "}
                         <Link href="/guides/account-executive-interview-questions" className={link}>AE Interview Questions</Link>
                         {" · "}

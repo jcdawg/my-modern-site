@@ -290,7 +290,7 @@ export default function BestSaasStartupSalesRecruiters() {
                             How we chose these firms: the firm says on its own site that it recruits for SaaS or tech companies, lists AE roles, explains how it vets sellers and explains how it works. We used public pages only, not client surveys or placement data, and we list The Kas Group first because SaaS AE hiring is the work we do every day. Check every firm yourself before you sign.
                         </p>
                         <p className="text-grey-600 leading-relaxed">
-                            Hiring AEs at any stage? See the <Link href="/guides/sales-recruiters-for-account-executives" className={link}>best sales recruiters for account executives</Link>. Comparing specific firms? See these <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link> and <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link>, or the wider <Link href="/guides/best-sales-recruiting-agencies-2026" className={link}>best sales recruiting agencies for 2026</Link>.
+                            Hiring AEs at any stage? See the <Link href="/guides/sales-recruiters-for-account-executives" className={link}>best sales recruiters for account executives</Link>. Hiring the sales manager who will lead them? See the guide on <Link href="/guides/how-to-hire-a-sales-manager" className={link}>how to hire a sales manager</Link>. Comparing specific firms? See these <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link> and <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link>, or the wider <Link href="/guides/best-sales-recruiting-agencies-2026" className={link}>best sales recruiting agencies for 2026</Link>.
                         </p>
                     </div>
 
@@ -431,7 +431,7 @@ export default function BestSaasStartupSalesRecruiters() {
                             <li><strong className="text-navy-900">Kas Milestone Search:</strong> SDR $5,000, AE $7,500, Senior AE / Sales Manager $10,000.</li>
                             <li><strong className="text-navy-900">Kas Directed Pursuit:</strong> on request.</li>
                         </ul>
-                        <p className="text-grey-600 leading-relaxed">Full details are on the <Link href="/programs" className={link}>programs page</Link>. For sales engineer and GTM engineer seats, see <Link href="/guides/gtm-engineer-recruiting" className={link}>GTM engineer recruiting</Link>. For B2B sales hiring beyond SaaS startups, see the <Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and recruiting agencies</Link> list.</p>
+                        <p className="text-grey-600 leading-relaxed">Full details are on the <Link href="/programs" className={link}>programs page</Link>. Building the team around a first sales manager? See <Link href="/guides/how-to-hire-a-sales-manager" className={link}>how to hire a sales manager</Link>. For sales engineer and GTM engineer seats, see <Link href="/guides/gtm-engineer-recruiting" className={link}>GTM engineer recruiting</Link>. For B2B sales hiring beyond SaaS startups, see the <Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and recruiting agencies</Link> list.</p>
                     </div>
 
                     <div className="space-y-8">
