@@ -181,7 +181,7 @@ export default function SalesRecruitersAtlanta() {
                             </p>
                             <div className="flex flex-wrap items-center gap-4">
                                 <Link
-                                    href="/contact"
+                                    href="/contact#contact-form"
                                     className="inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all"
                                 >
                                     Schedule a consultation

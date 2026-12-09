@@ -157,7 +157,7 @@ export default function FractionalRecruitingServicesSalesTeams() {
                             Monthly retainer. Zero success fees. Embedded in your stack.
                         </p>
                         <Link
-                            href="/contact"
+                            href="/contact?topic=fractional#contact-form"
                             className="inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all relative z-10"
                         >
                             Schedule a consultation

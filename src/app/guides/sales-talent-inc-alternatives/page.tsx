@@ -374,7 +374,7 @@ export default function SalesTalentIncAlternatives() {
                             Tell us the level, the deal size and the sales motion, and we will recommend Kas Seat, Kas Milestone Search or Kas Directed Pursuit.
                         </p>
                         <Link
-                            href="/contact"
+                            href="/contact#contact-form"
                             className="inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all relative z-10"
                         >
                             Schedule a consultation

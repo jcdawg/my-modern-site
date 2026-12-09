@@ -222,7 +222,7 @@ export default function Programs() {
                     </p>
                     <div className="mt-10">
                         <Link
-                            href="/contact"
+                            href="/contact#contact-form"
                             className="inline-flex items-center gap-2 rounded-full bg-navy-900 px-10 py-5 text-lg font-bold text-white transition-all hover:bg-blue-accent hover:shadow-xl hover:-translate-y-1"
                         >
                             Book a program conversation
@@ -363,7 +363,7 @@ export default function Programs() {
                     </ol>
                     <div className="text-center mt-12">
                         <Link
-                            href="/contact"
+                            href="/contact#contact-form"
                             className="inline-flex items-center gap-2 rounded-full bg-blue-accent px-10 py-5 text-lg font-bold text-white transition-all hover:bg-blue-hover hover:shadow-xl"
                         >
                             Book a program conversation

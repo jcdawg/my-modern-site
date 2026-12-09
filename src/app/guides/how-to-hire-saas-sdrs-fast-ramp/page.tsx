@@ -474,7 +474,7 @@ export default function HowToHireSaasSdrsFastRamp() {
                             Email chris@thekasgroup.com with your open SDR/AE roles, ACV band, and timeline. You get a motion-matched shortlist and a clear recommendation: fractional, Milestone Search example fee, or build in-house.
                         </p>
                         <Link
-                            href="/contact"
+                            href="/contact#contact-form"
                             className="relative z-10 inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all"
                         >
                             Contact The Kas Group

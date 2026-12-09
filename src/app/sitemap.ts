@@ -26,6 +26,7 @@ const entries: Entry[] = [
     { path: '/guides/retained-vs-contingency-recruiting', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/recruit/ai', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/insurance', changeFrequency: 'monthly', priority: 0.8 },
+    { path: '/market-scan', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/recruit/fractional-sales', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/blog', changeFrequency: 'weekly', priority: 0.5 },
     { path: '/methodology', changeFrequency: 'monthly', priority: 0.8 },

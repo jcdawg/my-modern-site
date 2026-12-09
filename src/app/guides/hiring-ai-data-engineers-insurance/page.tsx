@@ -229,13 +229,13 @@ export default function HiringAiDataEngineersInsurance() {
                         <p className="text-grey-400 mb-6 max-w-xl leading-relaxed relative z-10">
                             Tell us about the AI, ML or data role you are planning. We will show you what the talent pool looks like for it.
                         </p>
-                        <a
-                            href={INSURANCE}
+                        <Link
+                            href="/market-scan"
                             className="relative z-10 inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all"
                         >
                             Get a free market scan
                             <ChevronRight className="h-5 w-5" />
-                        </a>
+                        </Link>
                         <p className="mt-6 text-grey-400 relative z-10">
                             Or email <a href="mailto:chris@thekasgroup.com" className="text-white underline">chris@thekasgroup.com</a>.
                         </p>
