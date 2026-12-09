@@ -19,7 +19,7 @@ const SRC = {
     repvue: "https://www.repvue.com/salaries/sales-manager",
 };
 
-const UPDATED = { iso: "2026-12-04", label: "Dec 4, 2026" };
+const UPDATED = { iso: "2026-12-09", label: "Dec 9, 2026" };
 
 const STEPS = [
     {
@@ -195,7 +195,7 @@ export default function HowToHireASalesManager() {
                     </div>
 
                     <p className="text-sm text-grey-500">
-                        This guide is for hiring leaders at B2B SaaS and AI companies, not job seekers. Pay figures come from named outside sources. Hiring one level up? See <Link href="/guides/who-to-hire-vp-sales-startup" className={link}>how to hire a VP of Sales</Link>. Hiring the reps this person will lead? See <Link href="/guides/how-to-hire-account-executive" className={link}>how to hire an account executive</Link>.
+                        This guide is for hiring leaders at B2B SaaS and AI companies, not job seekers. Pay figures come from named outside sources. Hiring one level up? See <Link href="/guides/who-to-hire-vp-sales-startup" className={link}>how to hire a VP of Sales</Link>. Hiring the reps this person will lead? See <Link href="/guides/how-to-hire-account-executive" className={link}>how to hire an account executive</Link>. Building the whole team? See <Link href="/guides/how-to-hire-a-sales-team" className={link}>how to hire a sales team</Link>.
                     </p>
 
                     <div className="space-y-4">
@@ -344,6 +344,8 @@ export default function HowToHireASalesManager() {
                     <p className="text-grey-600 text-base">
                         <strong>Further reading:</strong>{" "}
                         <Link href="/guides/how-to-hire-account-executive" className={link}>How to Hire an Account Executive</Link>
+                        {" · "}
+                        <Link href="/guides/how-to-hire-a-sales-team" className={link}>How to Hire a Sales Team</Link>
                         {" · "}
                         <Link href="/guides/who-to-hire-vp-sales-startup" className={link}>How to Hire a VP of Sales</Link>
                         {" · "}
