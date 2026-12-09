@@ -96,7 +96,7 @@ export default function Header() {
                 {/* CTA Button */}
                 <div className="hidden md:flex">
                     <Link
-                        href="/contact"
+                        href="/contact#contact-form"
                         className="rounded-full bg-navy-900 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-accent"
                     >
                         Schedule a consultation
@@ -183,7 +183,7 @@ export default function Header() {
 
                         <div className="mt-4 pt-4 border-t border-grey-100">
                             <Link
-                                href="/contact"
+                                href="/contact#contact-form"
                                 className="block w-full rounded-md bg-navy-900 px-5 py-3 text-center text-base font-medium text-white hover:bg-blue-accent"
                             >
                                 Schedule a consultation

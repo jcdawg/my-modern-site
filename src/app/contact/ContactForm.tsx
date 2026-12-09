@@ -1,12 +1,18 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
 import { Send, CheckCircle2, XCircle } from "lucide-react";
 import {
     FORMSPREE_ENDPOINT,
     isFormspreeConfigured,
     CONTACT_EMAIL,
 } from "@/lib/contact-config";
+import {
+    CONTACT_TOPICS,
+    PROGRAM_LABELS,
+    parseContactPreset,
+    type ContactTopic,
+} from "@/lib/contact-presets";
 import {
     fireContactFormConversion,
     formatLeadSource,
@@ -19,15 +25,37 @@ type Status = "idle" | "submitting" | "success" | "error";
 const inputClasses =
     "w-full px-4 py-3 rounded-xl border border-grey-200 bg-white text-navy-900 placeholder:text-grey-400 focus:outline-none focus:border-blue-accent focus:ring-1 focus:ring-blue-accent/20 transition-all text-sm";
 
-export default function ContactForm() {
+const noopSubscribe = () => () => {};
+const readSearch = () => window.location.search;
+const readServerSearch = () => "";
+
+type ContactFormProps = {
+    /** Topic used when the URL carries no (valid) preset. Defaults to sales hiring. */
+    defaultTopic?: ContactTopic;
+    /** "market-scan" fixes the topic to AI/technical, ignores URL presets and tags the submission. */
+    intent?: "market-scan";
+};
+
+export default function ContactForm({ defaultTopic = "Hiring", intent }: ContactFormProps = {}) {
     const [form, setForm] = useState({
         name: "",
         email: "",
         company: "",
-        topic: "Hiring",
         message: "",
     });
     const [status, setStatus] = useState<Status>("idle");
+
+    // Presets come from the URL (?topic=, ?program=, ?practice=). Read on the
+    // client so /contact stays statically rendered; the server snapshot is
+    // empty, so the static HTML always shows the normal defaults.
+    const search = useSyncExternalStore(noopSubscribe, readSearch, readServerSearch);
+    const preset = useMemo(() => (intent ? {} : parseContactPreset(search)), [search, intent]);
+    const [topicChoice, setTopicChoice] = useState<ContactTopic | null>(null);
+    const topic: ContactTopic = intent
+        ? "Hiring AI/Technical"
+        : (topicChoice ?? preset.topic ?? defaultTopic);
+    const programLabel = preset.program ? PROGRAM_LABELS[preset.program] : "";
+    const isScan = intent === "market-scan";
 
     const handleChange = (
         e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
@@ -38,14 +66,16 @@ export default function ContactForm() {
     // Fallback: open a pre-filled email if Formspree isn't configured yet.
     const openMailto = () => {
         const subject = encodeURIComponent(
-            `[${form.topic}] ${form.name}${form.company ? ` - ${form.company}` : ""}`
+            `[${isScan ? "Free market scan" : topic}] ${form.name}${form.company ? ` - ${form.company}` : ""}`
         );
         const body = encodeURIComponent(
             [
                 "Name: " + form.name,
                 "Email: " + form.email,
                 form.company && "Company: " + form.company,
-                "Topic: " + form.topic,
+                "Topic: " + topic,
+                isScan && "Request: Free market scan",
+                programLabel && "Program: " + programLabel,
                 "",
                 "Message:",
                 form.message,
@@ -80,9 +110,13 @@ export default function ContactForm() {
                     name: form.name,
                     email: form.email,
                     company: form.company,
-                    topic: form.topic,
+                    topic,
+                    ...(isScan ? { request: "Free market scan" } : {}),
+                    ...(programLabel ? { program: programLabel } : {}),
                     message: form.message,
-                    _subject: `[Website] ${form.topic} - ${form.name}`,
+                    _subject: isScan
+                        ? `[Website] Free market scan - ${form.name}`
+                        : `[Website] ${topic}${programLabel ? ` (${programLabel})` : ""} - ${form.name}`,
                     _replyto: form.email,
                     ...leadSourceFormFields(getFirstTouch()),
                 }),
@@ -148,24 +182,29 @@ export default function ContactForm() {
                         className={inputClasses}
                     />
                 </div>
-                <div>
-                    <label htmlFor="topic" className="block text-sm font-medium text-navy-900 mb-1.5">
-                        I&apos;m interested in *
-                    </label>
-                    <select
-                        id="topic"
-                        name="topic"
-                        value={form.topic}
-                        onChange={handleChange}
-                        className={inputClasses}
-                    >
-                        <option value="Hiring">Hiring sales talent</option>
-                        <option value="Hiring AI/Technical">Hiring AI / data / technical talent</option>
-                        <option value="Fractional">Fractional sales recruiting</option>
-                        <option value="Candidate">I&apos;m a candidate</option>
-                        <option value="Other">Something else</option>
-                    </select>
-                </div>
+                {isScan ? null : (
+                    <div>
+                        <label htmlFor="topic" className="block text-sm font-medium text-navy-900 mb-1.5">
+                            I&apos;m interested in *
+                        </label>
+                        <select
+                            id="topic"
+                            name="topic"
+                            value={topic}
+                            onChange={(e) => setTopicChoice(e.target.value as ContactTopic)}
+                            className={inputClasses}
+                        >
+                            {CONTACT_TOPICS.map((t) => (
+                                <option key={t.value} value={t.value}>
+                                    {t.label}
+                                </option>
+                            ))}
+                        </select>
+                        {programLabel ? (
+                            <p className="mt-2 text-xs text-grey-500">Program: {programLabel}</p>
+                        ) : null}
+                    </div>
+                )}
             </div>
 
             <div>
@@ -206,7 +245,7 @@ export default function ContactForm() {
                                 "Sending…"
                             ) : (
                                 <>
-                                    Send message
+                                    {isScan ? "Request my free market scan" : "Send message"}
                                     <Send className="h-5 w-5" />
                                 </>
                             )}

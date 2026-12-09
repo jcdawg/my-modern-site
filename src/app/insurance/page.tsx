@@ -8,7 +8,7 @@ export const metadata = pageMetadata({
     path: "/insurance",
 });
 
-const SCAN_HREF = "/contact";
+const SCAN_HREF = "/market-scan";
 
 const workTypes = [
     ["Underwriting models", "Risk scoring, submission triage, and appetite matching that fit into how underwriters actually work."],

@@ -172,7 +172,7 @@ export default function ProgramFitWidget() {
                                     <p className="text-grey-300 leading-relaxed mb-3">{result.line}</p>
                                     <p className="text-grey-400 leading-relaxed text-sm mb-6">{result.best}</p>
                                     <Link
-                                        href={result.ctaHref}
+                                        href={`${result.ctaHref}${hiring === "ai" ? "&practice=ai" : ""}#contact-form`}
                                         className="inline-flex items-center gap-2 rounded-full bg-blue-accent px-6 py-3 font-bold transition-all hover:bg-blue-hover hover:shadow-lg"
                                     >
                                         {result.cta}
@@ -180,7 +180,7 @@ export default function ProgramFitWidget() {
                                     </Link>
                                     {program === "seat" && (
                                         <Link
-                                            href={hiring === "ai" ? "/contact?program=seat&practice=ai" : "/recruit/fractional-sales"}
+                                            href={hiring === "ai" ? "/contact?program=seat&practice=ai#contact-form" : "/recruit/fractional-sales"}
                                             className="mt-4 text-sm font-semibold text-blue-accent hover:underline"
                                         >
                                             {hiring === "ai" ? "Talk to us about an AI/ML Seat" : "See how Seat works for sales teams"}

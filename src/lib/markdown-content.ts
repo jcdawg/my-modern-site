@@ -141,6 +141,25 @@ Unlike generalist recruitment agencies that rely on keyword matching, every tech
 Email chris@thekasgroup.com for AI and data engineering search inquiries.
 `,
 
+    "/market-scan": `# Free Market Scan for AI, ML and Data Roles | The Kas Group
+
+> Tell us about the AI, ML or data role you are planning. Within 48 to 72 hours, we send you a free market scan of the talent pool. No obligation.
+
+Not ready to commit to a search? Start here.
+
+Tell us about the role you are thinking about. Within 48 to 72 hours, we will send you a free market scan:
+- What the talent pool looks like for that role
+- Where the people you want are working now
+- What it will take to attract them
+- For specialized roles, how deep the pool really is, and which tradeoffs on location, comp, or requirements would widen it
+
+It is free, with no obligation. It is a good way to see how we think before you decide anything.
+
+- **Request a scan**: [/market-scan](/market-scan)
+- **Related**: [/recruit/ai](/recruit/ai), [/insurance](/insurance), [/contact](/contact)
+- **Contact**: chris@thekasgroup.com
+`,
+
     "/methodology": `# The Kas Group Recruiting Methodology
 
 > Precision Vetting for Revenue and Technical Talent.

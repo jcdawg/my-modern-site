@@ -218,7 +218,7 @@ export default function BestSalesRecruiting2026() {
                             Compare Kas Seat and Kas Milestone on the <Link href="/programs" className="text-white underline">programs page</Link>, or book a time to talk through your open roles.
                         </p>
                         <Link
-                            href="/contact"
+                            href="/contact#contact-form"
                             className="inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all relative z-10"
                         >
                             Schedule a consultation

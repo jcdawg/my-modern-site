@@ -140,7 +140,7 @@ export default function TopSalesHeadhuntersUs() {
                             Verified candidates. Decade-deep networks. National reach.
                         </p>
                         <Link
-                            href="/contact"
+                            href="/contact#contact-form"
                             className="inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all relative z-10"
                         >
                             Schedule a consultation

@@ -258,7 +258,7 @@ export default function BestRecruitingAgenciesB2bSales() {
                         </p>
                         <div className="flex flex-wrap gap-4">
                             <Link
-                                href="/contact"
+                                href="/contact#contact-form"
                                 className="inline-flex items-center gap-2 px-6 py-3 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all text-base"
                             >
                                 Schedule a consultation

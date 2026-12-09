@@ -14,7 +14,6 @@ export default function PipCalculatorClient({ children }: { children?: React.Rea
   const [pipDuration, setPipDuration] = useState(60); // PIP Duration (Days)
   const [timeToHire, setTimeToHire] = useState(60); // Time to Hire Replacement (Days)
   const [rampUpMonths, setRampUpMonths] = useState(3); // New Hire Ramp-Up (Months)
-  const [userEmail, setUserEmail] = useState("");
 
   // --- Derived Values ---
   const [pipLoss, setPipLoss] = useState(0);
@@ -44,19 +43,6 @@ export default function PipCalculatorClient({ children }: { children?: React.Rea
   // --- Formatting Helpers ---
   const formatCurrency = (val: number) => 
     new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(Math.round(val));
-
-  // --- Form Handler ---
-  const handleAuditSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!userEmail) return;
-    
-    // Assemble the email body with the inputted email 
-    const subject = encodeURIComponent("Free Sales Territory Audit Request");
-    const body = encodeURIComponent(`Hi Chris,\n\nI was running the Territory Optimization Calculator on the website and would like to request a free sales territory audit.\n\nPlease contact me via: ${userEmail}\n\nThanks!`);
-    
-    // Trigger local email client
-    window.location.href = `mailto:chris@thekasgroup.com?subject=${subject}&body=${body}`;
-  };
 
   // --- Timeline Chart Calculation ---
   const totalDays = pipDuration + timeToHire + (rampUpMonths * 30);
@@ -380,27 +366,15 @@ export default function PipCalculatorClient({ children }: { children?: React.Rea
         <div className="mx-auto max-w-4xl px-6 text-center">
           <h2 className="text-4xl font-extrabold text-slate-900 mb-6">Stop Bleeding Revenue.</h2>
           <p className="text-xl text-slate-600 mb-10">
-            Let us audit your territory performance and introduce you to our elite network of pre-vetted sales professionals before you need them.
+            Talk through your results and plan your next hire before you need it.
           </p>
-          
-          <form className="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto items-center justify-center" onSubmit={handleAuditSubmit}>
-            <input 
-              type="email" 
-              placeholder="Your Work Email" 
-              value={userEmail}
-              onChange={(e) => setUserEmail(e.target.value)}
-              className="w-full sm:w-2/3 px-6 py-4 rounded-full border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent text-lg"
-              required
-            />
-            <button 
-              type="submit"
-              className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 bg-blue-600 text-white font-bold text-lg rounded-full hover:bg-blue-700 transition-colors shadow-lg shadow-blue-600/30"
-            >
-              Get Free Audit
-              <ArrowRight className="h-5 w-5" />
-            </button>
-          </form>
-          <p className="text-slate-400 text-sm mt-4">100% confidential. We don&apos;t share your data.</p>
+          <Link
+            href="/contact?topic=sales#contact-form"
+            className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-blue-600 text-white font-bold text-lg rounded-full hover:bg-blue-700 transition-colors shadow-lg shadow-blue-600/30"
+          >
+            Talk through your results
+            <ArrowRight className="h-5 w-5" />
+          </Link>
         </div>
       </section>
 
