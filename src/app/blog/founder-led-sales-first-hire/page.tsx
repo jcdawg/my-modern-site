@@ -150,7 +150,7 @@ export default function FounderLedSalesFirstHirePost() {
                     </p>
 
                     <p>
-                        Sell Successfully makes a related point on seniority. Its profile is a rep with 2 to 4 years of B2B SaaS sales experience at a company under 50 people, a builder who asks detailed questions about your customers. Rubinstein says the first sales hire should usually be a Founding AE, and calls a VP of Sales the tempting mistake because a VP is built to run a team that does not exist yet. When a VP does make sense, our guide on <Link href="/guides/who-to-hire-vp-sales-startup" className={link}>how to hire a VP of Sales for a startup</Link> covers the scorecard and the process.
+                        Sell Successfully makes a related point on seniority. Its profile is a rep with 2 to 4 years of B2B SaaS sales experience at a company under 50 people, a builder who asks detailed questions about your customers. Rubinstein says the first sales hire should usually be a Founding AE, and calls a VP of Sales the tempting mistake because a VP is built to run a team that does not exist yet. When a VP does make sense, our guide on <Link href="/guides/who-to-hire-vp-sales-startup" className={link}>how to hire a VP of Sales for a startup</Link> covers the scorecard and the process. Past the first hire, see how to <Link href="/guides/how-to-hire-a-sales-team" className={link}>hire a sales team</Link>.
                     </p>
 
                     <h2 className="text-2xl font-bold text-navy-900 pt-4">My View: Most Failed First Hires End in a Restart</h2>
