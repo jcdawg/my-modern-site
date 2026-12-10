@@ -5,7 +5,7 @@ import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
     title: 'Korn Ferry Alternatives for Sales Hiring (2026)',
-    description: 'Korn Ferry alternatives for AE and senior AE hiring at venture backed SaaS and AI companies: what to look for, and how The Kas Group programs work.',
+    description: 'Korn Ferry alternatives for AE and senior AE hiring. Compare boutique recruiting vs. Korn Ferry and see how The Kas Group works with SaaS and AI firms.',
     path: "/guides/affordable-alternatives-korn-ferry",
 };
 
@@ -86,7 +86,7 @@ export default function AffordableAlternativesKornFerry() {
                             </div>
                             <div className="bg-grey-50 p-6 rounded-2xl border border-grey-200">
                                 <h3 className="font-bold text-navy-900 text-lg mb-3">Direct Access</h3>
-                                <p className="text-grey-600 text-sm leading-relaxed">You work directly with The Kas Group&apos;s founder, Chris Stinson.</p>
+                                <p className="text-grey-600 text-sm leading-relaxed">You work directly with The Kas Group&apos;s Managing Director, Chris Stinson.</p>
                             </div>
                         </div>
                     </div>
@@ -121,6 +121,18 @@ export default function AffordableAlternativesKornFerry() {
                         </ul>
                         <p className="text-grey-600 leading-relaxed">
                             Comparing sales recruiting firms for AE seats instead? See these <Link href="/guides/sales-talent-inc-alternatives" className="text-blue-accent hover:underline font-semibold">Sales Talent Inc. alternatives</Link>, <Link href="/guides/betts-recruiting-alternatives" className="text-blue-accent hover:underline font-semibold">Betts Recruiting alternatives</Link> and <Link href="/guides/quota-crushers-alternatives" className="text-blue-accent hover:underline font-semibold">Quota Crushers alternatives</Link>.
+                        </p>
+                    </div>
+
+                    <div className="space-y-6">
+                        <h2 className="text-3xl font-bold text-navy-900">Boutique Recruiting vs. Korn Ferry</h2>
+                        <p className="text-grey-600 leading-relaxed">
+                            Korn Ferry is a large global firm. In its{" "}
+                            <a href="https://www.sec.gov/Archives/edgar/data/56679/000005667925000012/kfy-20250731.htm" className="text-blue-accent hover:underline font-semibold" target="_blank" rel="noopener noreferrer">Form 10-Q for the period ended July 31, 2025</a>
+                            , Korn Ferry states that its search fee is generally one-third of the estimated first-year cash compensation of the placed candidate. A boutique recruiting firm is a smaller firm that focuses on one kind of hire.
+                        </p>
+                        <p className="text-grey-600 leading-relaxed">
+                            The Kas Group is a boutique that focuses on AE and senior AE seats at B2B SaaS and AI companies, and it publishes its fee models on the <Link href="/programs" className="text-blue-accent hover:underline font-semibold">programs page</Link>. The right choice depends on the seat. A global, multi country or C suite search can suit a large firm. A focused AE or senior AE search can suit a boutique. Compare fee models in writing before you sign with either.
                         </p>
                     </div>
 

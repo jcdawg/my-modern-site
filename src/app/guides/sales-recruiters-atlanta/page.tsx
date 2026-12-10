@@ -1,11 +1,11 @@
-import { Building2, ChevronRight, HelpCircle, MapPin, Zap } from "lucide-react";
+import { Building2, ChevronRight, HelpCircle, MapPin } from "lucide-react";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
     title: "Tech Sales Recruitment Agency in Atlanta (2026)",
-    description: "Hire AEs, senior AEs and sales leaders for Atlanta SaaS, fintech, cybersecurity and AI. The Kas Group, Alpharetta since 2014. Kas Seat from $5,000 a month.",
+    description: "Tech sales recruiters in Atlanta and a tech sales recruitment agency for AE, senior AE and sales manager hiring. The Kas Group, Alpharetta since 2014.",
     path: "/guides/sales-recruiters-atlanta",
 };
 
@@ -53,7 +53,7 @@ const FAQS = [
 ];
 
 const DIRECT_ANSWER =
-    "The top sales recruiters in Atlanta in 2026 include The Kas Group for tech sales AE, senior AE and sales manager seats, plus other firms with a verified Atlanta presence and a sales practice: Redhill Search, SalesTalent.com (Sales Talent Command), Talentfoot, Sales Talent Inc., ISG Partners, The TBR Group, NorthPoint Search Group and Crawford Thomas Recruiting. Match the firm to the seats you are hiring.";
+    "The top tech sales recruiters in Atlanta in 2026 include The Kas Group for tech sales AE, senior AE and sales manager seats, plus other firms with a verified Atlanta presence and a sales practice: Redhill Search, SalesTalent.com (Sales Talent Command), Talentfoot, Sales Talent Inc., ISG Partners, The TBR Group, NorthPoint Search Group and Crawford Thomas Recruiting. Match the firm to the seats you are hiring.";
 
 const FIRMS = [
     {
@@ -150,7 +150,7 @@ export default function SalesRecruitersAtlanta() {
                         <Link href="/guides" className="hover:text-blue-accent">Guides</Link>
                     </nav>
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-6xl mb-6 leading-tight">
-                        Sales Recruiters <span className="text-blue-accent">Atlanta</span> for Tech Sales Talent
+                        Tech Sales Recruiters in <span className="text-blue-accent">Atlanta</span>
                     </h1>
                     <p className="text-xl text-grey-500 max-w-2xl leading-relaxed">
                         How sales hiring works in metro Atlanta, and how The Kas Group helps from its home base in Alpharetta.
@@ -163,14 +163,8 @@ export default function SalesRecruitersAtlanta() {
                     <div className="space-y-4">
                         <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
                         <p className="text-grey-600 leading-relaxed">{DIRECT_ANSWER}</p>
-                    </div>
-
-                    <div className="p-8 rounded-3xl bg-navy-900 text-white shadow-2xl relative overflow-hidden">
-                        <h2 className="text-2xl font-bold mb-6 flex items-center gap-2">
-                            <Zap className="h-6 w-6 text-blue-accent" /> Short Answer
-                        </h2>
-                        <p className="text-lg text-grey-300 leading-relaxed font-medium">
-                            Sales recruiters Atlanta help tech companies hire AEs, senior AEs and sales leaders, and cover tech sales talent acquisition across B2B SaaS, fintech, cybersecurity and AI. Sales headhunters in Atlanta who know the Alpharetta and metro pool can reach passive reps you will not find on a job board. The Kas Group has been based in Alpharetta since 2014. Kas Seat is $5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above. Kas Milestone Search starts at $5,000 for an SDR or BDR.
+                        <p className="text-grey-600 leading-relaxed">
+                            Tech sales recruiters in Atlanta help companies hire AEs, senior AEs and sales leaders, and cover tech sales talent acquisition across B2B SaaS, fintech, cybersecurity and AI. Sales headhunters in Atlanta who know the Alpharetta and metro pool can reach passive reps you will not find on a job board. The Kas Group has been based in Alpharetta since 2014. Kas Seat is $5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above. Kas Milestone Search starts at $5,000 for an SDR or BDR.
                         </p>
                     </div>
 

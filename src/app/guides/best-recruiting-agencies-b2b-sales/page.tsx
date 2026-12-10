@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
@@ -6,12 +7,15 @@ import ArticleJsonLd from "@/components/ArticleJsonLd";
 const PAGE = {
     title: "B2B Sales Recruiters to Hire Account Executives (2027)",
     description:
-        "A list of B2B sales recruiters and B2B sales recruiting agencies for 2026 (not ranked). Compare agencies for AE and senior AE hiring, plus how to choose a firm.",
+        "B2B sales recruiters, B2B search agencies and B2B headhunters for AE and senior AE hiring (not ranked). Compare firms and see how to choose one.",
     path: "/guides/best-recruiting-agencies-b2b-sales",
     headline: "B2B Sales Recruiters to Hire Account Executives (2027)",
 };
 
-export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
 type Firm = {
     name: string;
@@ -141,6 +145,10 @@ const FAQS = [
         q: "What is a B2B sales recruitment agency?",
         a: "A B2B sales recruitment agency runs focused searches for commercial talent selling to other businesses. Some work on contingency and present candidates as they find them. Others, including The Kas Group, work on a monthly seat or milestone search and stay close to your ICP and ACV band.",
     },
+    {
+        q: "What is a B2B search agency, and how is it different from a B2B sales recruiter?",
+        a: "A B2B search agency is a recruiting firm that runs searches for companies that sell to other businesses. The label is not standardized: some firms use it for retained or executive search, others for contingency or subscription sales hiring. A B2B sales recruiter is narrower and focuses on quota carrying seats such as SDRs, AEs, senior AEs and sales managers. B2B headhunters are recruiters who approach employed sellers directly instead of waiting for applicants. Ask any firm which seats it fills, how it verifies quota in dollars and how it charges. This page lists The Kas Group first for AE and senior AE hiring, and the list is not ranked.",
+    },
 ];
 
 export default function BestRecruitingAgenciesB2bSales() {
@@ -198,7 +206,7 @@ export default function BestRecruitingAgenciesB2bSales() {
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl mb-6 leading-tight">
                         B2B Sales Recruiters to Hire Account Executives (2027)
                     </h1>
-                    <p className="text-sm text-grey-500">Updated December 2, 2026 &middot; Chris Stinson, The Kas Group</p>
+                    <p className="text-sm text-grey-500">Updated December 10, 2026 &middot; Chris Stinson, The Kas Group</p>
                 </div>
             </section>
 
@@ -247,7 +255,7 @@ export default function BestRecruitingAgenciesB2bSales() {
                             ))}
                         </ul>
                         <p className="text-base text-grey-600">
-                            Comparing specialists? See these <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link>, <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link> and <Link href="/guides/quota-crushers-alternatives" className={link}>Quota Crushers alternatives</Link>. Hiring AEs only? See the <Link href="/guides/sales-recruiters-for-account-executives" className={link}>best sales recruiters for account executives</Link>. Hiring for a SaaS startup? See the <Link href="/guides/best-recruiters-saas-startups-sales" className={link}>best SaaS sales recruiters for AEs and senior AEs</Link>.
+                            Comparing specialists? See these <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link>, <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link> and <Link href="/guides/quota-crushers-alternatives" className={link}>Quota Crushers alternatives</Link>. Hiring AEs only? See the <Link href="/guides/sales-recruiters-for-account-executives" className={link}>best sales recruiters for account executives</Link>. Hiring in the Atlanta area? See the <Link href="/guides/sales-recruiters-atlanta" className={link}>tech sales recruiters in Atlanta</Link>. Hiring for a SaaS startup? See the <Link href="/guides/best-recruiters-saas-startups-sales" className={link}>best SaaS sales recruiters for AEs and senior AEs</Link>.
                         </p>
                     </div>
 

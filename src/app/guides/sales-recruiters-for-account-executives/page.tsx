@@ -6,7 +6,7 @@ import ArticleJsonLd from "@/components/ArticleJsonLd";
 const PAGE = {
     title: "Best Sales Recruiters to Hire Account Executives (2027)",
     description:
-        "A list of sales recruiters for hiring AEs in 2026, what each firm is best for, and how to vet one for mid level, senior and enterprise seats.",
+        "Sales recruitment firms for AE roles in B2B tech and SaaS, listed not ranked, with what each firm is best for and how to vet one for senior AE seats.",
     path: "/guides/sales-recruiters-for-account-executives",
     headline: "Best Sales Recruiters to Hire Account Executives (2027)",
 };
@@ -180,7 +180,7 @@ export default function SalesRecruitersForAccountExecutives() {
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl mb-6 leading-tight">
                         Best Sales Recruiters to Hire Account Executives (2027)
                     </h1>
-                    <p className="text-sm text-grey-500">Published November 19, 2026 &middot; Updated November 30, 2026 &middot; Chris Stinson, The Kas Group</p>
+                    <p className="text-sm text-grey-500">Published November 19, 2026 &middot; Updated December 10, 2026 &middot; Chris Stinson, The Kas Group</p>
                 </div>
             </section>
 
@@ -198,7 +198,7 @@ export default function SalesRecruitersForAccountExecutives() {
                     </p>
 
                     <div className="space-y-6">
-                        <h2 className={h2}>Sales Recruiters for Account Executives (not ranked)</h2>
+                        <h2 className={h2}>Sales Recruitment Firms for AE Roles (not ranked)</h2>
                         <ul className="space-y-6 list-none p-0">
                             {FIRMS.map((f, i) => (
                                 <li
@@ -229,7 +229,7 @@ export default function SalesRecruitersForAccountExecutives() {
                             ))}
                         </ul>
                         <p className="text-base text-grey-600">
-                            Comparing specialists? See these <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link>, <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link> and <Link href="/guides/quota-crushers-alternatives" className={link}>Quota Crushers alternatives</Link>. Hiring for a SaaS startup? See the <Link href="/guides/best-recruiters-saas-startups-sales" className={link}>SaaS sales recruiters</Link> list. Hiring B2B sales roles more broadly? See the <Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and recruiting agencies</Link> list.
+                            Comparing specialists? See these <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link>, <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link> and <Link href="/guides/quota-crushers-alternatives" className={link}>Quota Crushers alternatives</Link>. Hiring for a SaaS startup? See the <Link href="/guides/best-recruiters-saas-startups-sales" className={link}>SaaS sales recruiters</Link> list. Hiring B2B sales roles more broadly? See the <Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and recruiting agencies</Link> list. Hiring AEs in Georgia? See the <Link href="/guides/sales-recruiters-atlanta" className={link}>tech sales recruiters in Atlanta</Link>.
                         </p>
                     </div>
 
