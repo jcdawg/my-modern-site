@@ -259,6 +259,7 @@ Paste the job description next to the company. Twelve separate questions score t
 - [How to Hire a Sales Manager](/guides/how-to-hire-a-sales-manager)
 - [How to Hire a Sales Team](/guides/how-to-hire-a-sales-team)
 - [Account Executive OTE 2026: Senior AE OTE by Level](/guides/account-executive-ote-by-level)
+- [2027 Account Executive OTE Report](/guides/account-executive-ote-report-2027)
 - [Account Executive Interview Questions: How to Spot a Real Closer](/guides/account-executive-interview-questions)
 - [Top Fractional Recruiters for Sales Teams (2026)](/guides/best-fractional-sales-recruiters)
 - [Fractional Recruiting Services for Sales Teams](/guides/fractional-recruiting-services-sales-teams)

@@ -57,6 +57,7 @@ export default function Sitemap() {
                                 <li><Link href="/guides/how-to-hire-a-sales-manager" className="text-grey-600 hover:text-blue-accent transition-colors">How to Hire a Sales Manager</Link></li>
                                 <li><Link href="/guides/how-to-hire-a-sales-team" className="text-grey-600 hover:text-blue-accent transition-colors">How to Hire a Sales Team</Link></li>
                                 <li><Link href="/guides/account-executive-ote-by-level" className="text-grey-600 hover:text-blue-accent transition-colors">Account Executive OTE 2026</Link></li>
+                                <li><Link href="/guides/account-executive-ote-report-2027" className="text-grey-600 hover:text-blue-accent transition-colors">2027 AE OTE Report</Link></li>
                                 <li><Link href="/guides/how-long-does-it-take-to-hire-an-account-executive" className="text-grey-600 hover:text-blue-accent transition-colors">How Long to Hire an AE</Link></li>
                                 <li><Link href="/guides/account-executive-interview-questions" className="text-grey-600 hover:text-blue-accent transition-colors">AE Interview Questions</Link></li>
                                 <li><Link href="/guides/sales-recruiters-for-account-executives" className="text-grey-600 hover:text-blue-accent transition-colors">Sales Recruiters to Hire Account Executives</Link></li>
