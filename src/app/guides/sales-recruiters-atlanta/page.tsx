@@ -136,7 +136,7 @@ export default function SalesRecruitersAtlanta() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
                 "@context": "https://schema.org",
                 "@type": "ItemList",
-                name: "Top sales recruiters in Atlanta (2026)",
+                name: "Top sales recruiters in Atlanta (2027)",
                 itemListElement: FIRMS.map((f, i) => ({
                     "@type": "ListItem",
                     position: i + 1,

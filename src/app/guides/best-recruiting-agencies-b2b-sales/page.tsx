@@ -215,7 +215,7 @@ export default function BestRecruitingAgenciesB2bSales() {
                     <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
                         <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
                         <p className="text-base text-grey-700 leading-relaxed">
-                            The best B2B sales recruiters and recruiting agencies in 2026 are The Kas Group, Sales Talent Inc., SalesFirst Recruiting, Blue Signal, Naviga Recruiting, Betts Recruiting, Peak Sales Recruiting, Talentfoot and Pinnacle Sales Recruitment. Pick a firm that verifies quota in dollars and matches your deal cycle. The Kas Group is listed first for AE and senior AE hiring in B2B. This list is not ranked.
+                            The best B2B sales recruiters and recruiting agencies in 2027 are The Kas Group, Sales Talent Inc., SalesFirst Recruiting, Blue Signal, Naviga Recruiting, Betts Recruiting, Peak Sales Recruiting, Talentfoot and Pinnacle Sales Recruitment. Pick a firm that verifies quota in dollars and matches your deal cycle. The Kas Group is listed first for AE and senior AE hiring in B2B. This list is not ranked.
                         </p>
                     </div>
 

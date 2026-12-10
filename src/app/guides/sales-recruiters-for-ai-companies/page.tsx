@@ -156,7 +156,7 @@ const OTE = [
 
 const FAQS = [
     {
-        q: "Who are the best sales recruiters for AI companies in 2026?",
+        q: "Who are the best sales recruiters for AI companies in 2027?",
         a: "This guide lists The Kas Group, Betts Recruiting, Captivate Talent, UltraTalent, TheLIONS, Peak Sales Recruiting, Treeline, s1 and Formative Search Partners, by fit rather than by rank. The Kas Group fits AE and senior AE seats at AI and B2B SaaS companies. Formative fits GTM leadership searches.",
     },
     {
