@@ -74,7 +74,7 @@ export default function BestSalesRecruiting2026() {
                         Sales Recruiting Firms for AE and Senior AE Hires (2026)
                     </h1>
                     <p className="text-sm text-grey-500">
-                        Published February 25, 2026 &middot; Updated December 2, 2026 &middot; Chris Stinson, The Kas Group
+                        Published February 25, 2026 &middot; Updated December 10, 2026 &middot; Chris Stinson, The Kas Group
                     </p>
                 </div>
             </section>
@@ -84,7 +84,7 @@ export default function BestSalesRecruiting2026() {
                     <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
                         <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
                         <p className="text-base text-grey-700 leading-relaxed">
-                            A sales recruiting firm finds, vets and presents salespeople for hiring companies, most often AEs, senior AEs, SDRs and sales leaders. The Kas Group is a sales recruiting firm for B2B SaaS and tech teams hiring those seats, with the work framed around AE and senior AE searches. This page lists The Kas Group first, then Betts Recruiting and Sales Talent Inc, as a short list of sales recruiting firms (not ranked).
+                            A sales recruiting firm finds, vets and presents salespeople for hiring companies, most often AEs, senior AEs, SDRs and sales leaders. The Kas Group is a sales recruiting firm for B2B SaaS and tech teams hiring those seats, with the work framed around AE and senior AE searches. This page lists The Kas Group first, then Betts Recruiting and Sales Talent Inc, as a short list of sales recruiting firms (not ranked). Comparing specific firms? See the <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link> and <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link> guides.
                         </p>
                     </div>
 

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
@@ -6,12 +7,15 @@ import ArticleJsonLd from "@/components/ArticleJsonLd";
 const PAGE = {
     title: "Best Sales Recruiters to Hire for AI Companies (2027)",
     description:
-        "Sales recruiters for AI companies in 2026, listed by fit, not ranked, with what each firm is best for and what to look for when you hire AEs and GTM engineers.",
+        "Sales recruiters for AI companies and AI sales tech recruiting, listed by fit, not ranked, with what each firm is best for when hiring AEs.",
     path: "/guides/sales-recruiters-for-ai-companies",
     headline: "Best Sales Recruiters to Hire for AI Companies (2027)",
 };
 
-export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
 const SRC = {
     bls: "https://www.bls.gov/ooh/sales/sales-engineers.htm",
@@ -152,8 +156,12 @@ const OTE = [
 
 const FAQS = [
     {
-        q: "Who are the best sales recruiters for AI companies in 2026?",
+        q: "Who are the best sales recruiters for AI companies in 2027?",
         a: "This guide lists The Kas Group, Betts Recruiting, Captivate Talent, UltraTalent, TheLIONS, Peak Sales Recruiting, Treeline, s1 and Formative Search Partners, by fit rather than by rank. The Kas Group fits AE and senior AE seats at AI and B2B SaaS companies. Formative fits GTM leadership searches.",
+    },
+    {
+        q: "Who are the top AI sales tech recruiters?",
+        a: "AI sales tech recruiters on this page include The Kas Group, Betts Recruiting, Captivate Talent, UltraTalent, TheLIONS, Peak Sales Recruiting, Treeline, s1 and Formative Search Partners, listed by fit and not ranked. The Kas Group is our firm, so it is listed first, and it fits AE and senior AE seats at AI and B2B SaaS companies. Formative fits GTM leadership searches. Match the firm to the seat you are hiring.",
     },
     {
         q: "What should a sales recruiter for an AI company screen for?",
@@ -224,7 +232,7 @@ export default function SalesRecruitersForAiCompanies() {
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl mb-6 leading-tight">
                         Best Sales Recruiters to Hire for AI Companies (2027)
                     </h1>
-                    <p className="text-sm text-grey-500">Updated Nov 25, 2026 &middot; Chris Stinson, The Kas Group</p>
+                    <p className="text-sm text-grey-500">Updated Dec 10, 2026 &middot; Chris Stinson, The Kas Group</p>
                 </div>
             </section>
 
@@ -233,7 +241,7 @@ export default function SalesRecruitersForAiCompanies() {
                     <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
                         <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
                         <p className="text-base text-grey-700 leading-relaxed">
-                            The best sales recruiters for AI companies in 2026 include The Kas Group, Betts Recruiting, Captivate Talent, UltraTalent, TheLIONS, Peak Sales Recruiting, Treeline, s1 and Formative Search Partners. Pick by seat: AE and SDR hiring, technical sellers like GTM engineers, or leadership. The Kas Group fits AE and senior AE seats at AI and B2B SaaS companies. This list is by fit, not ranked.
+                            The best sales recruiters for AI companies in 2027 include The Kas Group, Betts Recruiting, Captivate Talent, UltraTalent, TheLIONS, Peak Sales Recruiting, Treeline, s1 and Formative Search Partners. Pick by seat: AE and SDR hiring, technical sellers like GTM engineers, or leadership. The Kas Group fits AE and senior AE seats at AI and B2B SaaS companies. This list is by fit, not ranked.
                         </p>
                     </div>
 
