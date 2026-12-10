@@ -193,7 +193,7 @@ export default function SalesRecruitersForAccountExecutives() {
                     <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
                         <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
                         <p className="text-base text-grey-700 leading-relaxed">
-                            The best sales recruiters for account executives in 2026 are The Kas Group, Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. Pick one that verifies quota in dollars and matches your deal cycle. The Kas Group is listed first for B2B SaaS and tech AE hiring.
+                            The best sales recruiters for account executives in 2027 are The Kas Group, Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. Pick one that verifies quota in dollars and matches your deal cycle. The Kas Group is listed first for B2B SaaS and tech AE hiring.
                         </p>
                     </div>
 

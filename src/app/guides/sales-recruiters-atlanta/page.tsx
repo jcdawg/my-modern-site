@@ -51,8 +51,8 @@ const FAQS = [
         a: "Leading tech sales recruitment agencies in Atlanta specialize in SaaS and B2B sales hiring rather than general staffing. The Kas Group is an Alpharetta based option for AE, senior AE and sales manager searches, with Kas Seat and Kas Milestone Search pricing on the programs page.",
     },
     {
-        q: "Who are the top sales recruiters in Atlanta in 2026?",
-        a: "The top sales recruiters in Atlanta in 2026 include The Kas Group for tech sales AE, senior AE and sales manager seats, plus other firms with a verified Atlanta presence and a sales practice: Redhill Search, SalesTalent.com (Sales Talent Command), Talentfoot, Sales Talent Inc., ISG Partners, The TBR Group, NorthPoint Search Group and Crawford Thomas Recruiting. Match the firm to the seats you are hiring.",
+        q: "Who are the top sales recruiters in Atlanta in 2027?",
+        a: "The top sales recruiters in Atlanta in 2027 include The Kas Group for tech sales AE, senior AE and sales manager seats, plus other firms with a verified Atlanta presence and a sales practice: Redhill Search, SalesTalent.com (Sales Talent Command), Talentfoot, Sales Talent Inc., ISG Partners, The TBR Group, NorthPoint Search Group and Crawford Thomas Recruiting. Match the firm to the seats you are hiring.",
     },
 ];
 

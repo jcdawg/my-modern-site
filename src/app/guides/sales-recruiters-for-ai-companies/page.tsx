@@ -241,7 +241,7 @@ export default function SalesRecruitersForAiCompanies() {
                     <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
                         <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
                         <p className="text-base text-grey-700 leading-relaxed">
-                            The best sales recruiters for AI companies in 2026 include The Kas Group, Betts Recruiting, Captivate Talent, UltraTalent, TheLIONS, Peak Sales Recruiting, Treeline, s1 and Formative Search Partners. Pick by seat: AE and SDR hiring, technical sellers like GTM engineers, or leadership. The Kas Group fits AE and senior AE seats at AI and B2B SaaS companies. This list is by fit, not ranked.
+                            The best sales recruiters for AI companies in 2027 include The Kas Group, Betts Recruiting, Captivate Talent, UltraTalent, TheLIONS, Peak Sales Recruiting, Treeline, s1 and Formative Search Partners. Pick by seat: AE and SDR hiring, technical sellers like GTM engineers, or leadership. The Kas Group fits AE and senior AE seats at AI and B2B SaaS companies. This list is by fit, not ranked.
                         </p>
                     </div>
 
