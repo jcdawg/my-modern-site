@@ -57,7 +57,7 @@ const FAQS = [
 ];
 
 const DIRECT_ANSWER =
-    "The top tech sales recruiters in Atlanta in 2026 include The Kas Group for tech sales AE, senior AE and sales manager seats, plus other firms with a verified Atlanta presence and a sales practice: Redhill Search, SalesTalent.com (Sales Talent Command), Talentfoot, Sales Talent Inc., ISG Partners, The TBR Group, NorthPoint Search Group and Crawford Thomas Recruiting. Match the firm to the seats you are hiring.";
+    "The top tech sales recruiters in Atlanta in 2027 include The Kas Group for tech sales AE, senior AE and sales manager seats, plus other firms with a verified Atlanta presence and a sales practice: Redhill Search, SalesTalent.com (Sales Talent Command), Talentfoot, Sales Talent Inc., ISG Partners, The TBR Group, NorthPoint Search Group and Crawford Thomas Recruiting. Match the firm to the seats you are hiring.";
 
 const FIRMS = [
     {
@@ -210,7 +210,7 @@ export default function SalesRecruitersAtlanta() {
                     </div>
 
                     <div className="space-y-8">
-                        <h2 className="text-3xl font-bold text-navy-900">Top sales recruiters in Atlanta (2026) (not ranked)</h2>
+                        <h2 className="text-3xl font-bold text-navy-900">Top sales recruiters in Atlanta (2027) (not ranked)</h2>
                         <p className="text-grey-600 leading-relaxed">
                             This list includes The Kas Group and other firms whose own sites confirm an Atlanta presence and a sales recruiting practice. Firms we could not verify from their own sites are not listed. Kas Placement is a different company and is not on this list.
                         </p>
