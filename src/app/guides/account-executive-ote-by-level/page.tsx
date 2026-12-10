@@ -227,13 +227,16 @@ export default function AccountExecutiveOteByLevel() {
                         <p className="text-grey-400 mb-6 max-w-xl leading-relaxed relative z-10">
                             Email me the role, the segment and your deal size. I will tell you what I am seeing.
                         </p>
-                        <a
-                            href="mailto:chris@thekasgroup.com"
-                            className="relative z-10 inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all"
-                        >
-                            Email chris@thekasgroup.com
-                            <ChevronRight className="h-5 w-5" />
-                        </a>
+                        <div className="relative z-10 inline-flex flex-col items-center gap-3">
+                            <Link
+                                href="/contact#contact-form"
+                                className="relative z-10 inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all"
+                            >
+                                Schedule a consultation
+                                <ChevronRight className="h-5 w-5" />
+                            </Link>
+                            <a href="mailto:chris@thekasgroup.com" className="text-sm font-semibold text-white underline underline-offset-2 hover:text-grey-200 transition-colors">Or email chris@thekasgroup.com</a>
+                        </div>
                     </div>
 
                     <div className="space-y-6">

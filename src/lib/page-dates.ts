@@ -24,7 +24,6 @@ export const PAGE_DATES: Record<string, PageDates> = {
     "/brand-facts": { published: "2026-02-25T15:07:09-05:00", modified: "2026-11-28T10:00:00-05:00" },
     "/candidate-mapping-brief": { published: "2026-08-25T15:27:41-04:00", modified: "2026-10-14T09:40:00-04:00" },
     "/contact": { published: "2026-09-10T12:52:29-04:00", modified: "2026-10-14T09:40:00-04:00" },
-    "/contact-us": { published: "2026-09-06T15:19:20-07:00", modified: "2026-11-25T11:00:00-05:00" },
     "/guides": { published: "2026-04-27T15:31:08-04:00", modified: "2026-12-08T14:11:00-05:00" },
     "/guides/active-vs-passive-candidates": { published: "2026-09-03T12:49:08-04:00", modified: "2026-10-14T09:40:00-04:00" },
     "/guides/affordable-alternatives-korn-ferry": { published: "2026-04-04T12:52:48-04:00", modified: "2026-11-23T16:00:00-05:00" },

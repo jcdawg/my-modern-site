@@ -1,4 +1,5 @@
 import { BadgeCheck, BarChart3, ChevronRight, HelpCircle, Star, Trophy, Zap, Database, Cpu, ShieldCheck, Target, Search, BookOpen, ArrowRight } from "lucide-react";
+import ContactBand from "@/components/ContactBand";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 
@@ -153,6 +154,7 @@ export default function GuidesIndex() {
 
                 </div>
             </section>
+            <ContactBand />
         </div>
     );
 }

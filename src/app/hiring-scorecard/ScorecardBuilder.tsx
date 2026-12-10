@@ -1,5 +1,6 @@
 "use client";
 
+import TalkThroughResults from "@/components/TalkThroughResults";
 import { useState } from "react";
 import type { Scorecard } from "@/lib/hiring-scorecard/types";
 import { MAX_INPUT_CHARS } from "@/lib/hiring-scorecard/prompt";
@@ -246,7 +247,8 @@ export default function ScorecardBuilder() {
                     </div>
 
                     <div className="print:hidden">
-                        <EmailResultsForm tool="hiring-scorecard" getSummary={() => scorecardPlainText(scorecard)} />
+                        <EmailResultsForm tool="hiring-scorecard" getSummary={() => scorecardPlainText(scorecard)} className="mb-4" />
+                        <TalkThroughResults />
                     </div>
 
                 </div>

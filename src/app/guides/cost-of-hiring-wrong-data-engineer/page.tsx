@@ -415,13 +415,16 @@ export default function CostOfHiringWrongDataEngineer() {
                             Email me the AI or data role you are hiring for and what went wrong last time. I will tell you how we would vet the next one.
                         </p>
                         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 relative z-10">
-                            <a
-                                href="mailto:chris@thekasgroup.com"
-                                className="inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all"
-                            >
-                                Email chris@thekasgroup.com
-                                <ChevronRight className="h-5 w-5" />
-                            </a>
+                            <div className="relative z-10 inline-flex flex-col items-center gap-3">
+                                <Link
+                                    href="/contact?topic=ai#contact-form"
+                                    className="inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all"
+                                >
+                                    Schedule a consultation
+                                    <ChevronRight className="h-5 w-5" />
+                                </Link>
+                                <a href="mailto:chris@thekasgroup.com" className="text-sm font-semibold text-white underline underline-offset-2 hover:text-grey-200 transition-colors">Or email chris@thekasgroup.com</a>
+                            </div>
                         </div>
                     </div>
 

@@ -105,7 +105,7 @@ export default function DataEngineeringHeadhunters() {
                                 Our data engineering search is supported by a <strong>Ph.D. Statistician and former Microsoft Global Lead Data Scientist</strong>. We don't just find names; we validate the architectural depth of every candidate, ensuring they can deliver on day one.
                             </p>
                             <Link
-                                href="/contact"
+                                href="/guides/phd-vetted-ai-recruiting-methodology"
                                 className="inline-flex items-center gap-2 text-white font-bold hover:text-blue-accent transition-colors group"
                             >
                                 Learn more about our vetting process

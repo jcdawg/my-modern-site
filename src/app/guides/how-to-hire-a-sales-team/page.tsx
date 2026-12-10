@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ContactBand from "@/components/ContactBand";
 import { ChevronRight } from "lucide-react";
 import { pageMetadata } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
@@ -390,6 +391,8 @@ export default function HowToHireASalesTeam() {
                     </div>
 
                     <ToolCallout tool="hiring-scorecard" />
+
+                    <ContactBand tone="dark" />
 
                     <p className="text-grey-600 text-base">
                         <strong>Further reading:</strong>{" "}

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ContactBand from "@/components/ContactBand";
 import { ChevronRight } from "lucide-react";
 import { pageMetadata } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
@@ -163,6 +164,8 @@ export default function HowLongToHireAnAccountExecutive() {
                             See <Link href="/guides/account-executive-ote-by-level" className={link}>AE OTE by level</Link>, then how The Kas Group works on the <Link href="/programs" className={link}>programs page</Link>. Searches above Sales Manager, such as VP of Sales, are quoted on request. Questions? Email <a href="mailto:chris@thekasgroup.com" className={link}>chris@thekasgroup.com</a>.
                         </p>
                     </div>
+
+                    <ContactBand tone="dark" />
                 </div>
             </section>
         </div>
