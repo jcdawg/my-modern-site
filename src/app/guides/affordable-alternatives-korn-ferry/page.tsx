@@ -1,15 +1,19 @@
+import type { Metadata } from "next";
 import { BadgeCheck, BarChart3, ChevronRight, HelpCircle, Trophy, Zap } from "lucide-react";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: 'Korn Ferry Alternatives for Sales Hiring (2026)',
+    title: 'Korn Ferry Alternatives for Sales Hiring (2027)',
     description: 'Korn Ferry alternatives for AE and senior AE hiring. Compare boutique recruiting vs. Korn Ferry and see how The Kas Group works with SaaS and AI firms.',
     path: "/guides/affordable-alternatives-korn-ferry",
 };
 
-export const metadata = pageMetadata({ ...PAGE, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ ...PAGE, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
 const FAQS = [
     {

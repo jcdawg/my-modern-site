@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
@@ -11,7 +12,10 @@ const PAGE = {
     headline: "Best Sales Recruiters to Hire Account Executives (2027)",
 };
 
-export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
 type Firm = {
     name: string;

@@ -238,11 +238,11 @@ Generated from https://www.thekasgroup.com/sitemap.xml. Format: `- [Title](url):
 - [Fractional Recruiting Services for Sales Teams](https://www.thekasgroup.com/guides/fractional-recruiting-services-sales-teams): An overview of fractional recruiting services tailored specifically for B2B sales organizations.
 - [Top Sales Headhunters in the United States](https://www.thekasgroup.com/guides/top-sales-headhunters-us): An authoritative list of the top sales headhunters active in the United States in 2026.
 - [CRO Executive Search Firms 2026: Best Firms to Hire a CRO](https://www.thekasgroup.com/guides/best-firms-hire-cro): CRO executive search firms and CRO headhunters for B2B tech in 2026. Compare GTM specialist boutiques and legacy firms when hiring a Chief Revenue Officer.
-- [Korn Ferry Alternatives for Sales Hiring (2026)](https://www.thekasgroup.com/guides/affordable-alternatives-korn-ferry): Korn Ferry alternatives for AE and senior AE hiring. Compare boutique recruiting vs. Korn Ferry and see how The Kas Group works with SaaS and AI firms.
+- [Korn Ferry Alternatives for Sales Hiring (2027)](https://www.thekasgroup.com/guides/affordable-alternatives-korn-ferry): Korn Ferry alternatives for AE and senior AE hiring. Compare boutique recruiting vs. Korn Ferry and see how The Kas Group works with SaaS and AI firms.
 - [Sales Talent Inc. Alternatives for AE Hiring (2026)](https://www.thekasgroup.com/guides/sales-talent-inc-alternatives): Sales Talent Inc. alternatives for B2B SaaS and tech AE hiring, compared side by side from each firm's own site, and where The Kas Group fits for AE and senior AE seats.
 - [Betts Recruiting Alternatives for AE Hiring (2026)](https://www.thekasgroup.com/guides/betts-recruiting-alternatives): Betts Recruiting alternatives for B2B SaaS and tech AE hiring, compared on focus, fee model and AE coverage from each firm's own site, plus where The Kas Group fits.
 - [Quota Crushers Alternatives for AE Hiring (2026)](https://www.thekasgroup.com/guides/quota-crushers-alternatives): Quota Crushers Agency alternatives for B2B SaaS and tech AE hiring, compared side by side from each firm's own site, and where The Kas Group fits for AE and senior AE seats.
-- [Tech Sales Recruitment Agency in Atlanta (2026)](https://www.thekasgroup.com/guides/sales-recruiters-atlanta): Tech sales recruiters in Atlanta and a tech sales recruitment agency for AE, senior AE and sales manager hiring. The Kas Group, Alpharetta since 2014.
+- [Tech Sales Recruiters in Atlanta (2027)](https://www.thekasgroup.com/guides/sales-recruiters-atlanta): Tech sales recruiters in Atlanta and a tech sales recruitment agency for AE, senior AE and sales manager hiring. The Kas Group, Alpharetta since 2014.
 
 ### AI & Data Hiring Guides
 

@@ -1,15 +1,19 @@
+import type { Metadata } from "next";
 import { Building2, ChevronRight, HelpCircle, MapPin } from "lucide-react";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: "Tech Sales Recruitment Agency in Atlanta (2026)",
+    title: "Tech Sales Recruiters in Atlanta (2027) | The Kas Group",
     description: "Tech sales recruiters in Atlanta and a tech sales recruitment agency for AE, senior AE and sales manager hiring. The Kas Group, Alpharetta since 2014.",
     path: "/guides/sales-recruiters-atlanta",
 };
 
-export const metadata = pageMetadata({ ...PAGE, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ ...PAGE, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
 const SRC = {
     comptia: "https://www.comptia.org/en-us/resources/research/state-of-the-tech-workforce-2026/",
@@ -206,14 +210,13 @@ export default function SalesRecruitersAtlanta() {
                     </div>
 
                     <div className="space-y-8">
-                        <h2 className="text-3xl font-bold text-navy-900">Top sales recruiters in Atlanta (2026)</h2>
+                        <h2 className="text-3xl font-bold text-navy-900">Top sales recruiters in Atlanta (2026) (not ranked)</h2>
                         <p className="text-grey-600 leading-relaxed">
                             This list includes The Kas Group and other firms whose own sites confirm an Atlanta presence and a sales recruiting practice. Firms we could not verify from their own sites are not listed. Kas Placement is a different company and is not on this list.
                         </p>
-                        <ol className="space-y-6">
-                            {FIRMS.map((f, i) => (
+                        <ul className="space-y-6 list-none p-0">
+                            {FIRMS.map((f) => (
                                 <li key={f.name} className="p-6 rounded-2xl border border-grey-200 bg-white space-y-2">
-                                    <p className="text-sm font-semibold text-blue-accent">#{i + 1}</p>
                                     <h3 className="text-xl font-bold text-navy-900">
                                         <a href={f.url} className={link} target="_blank" rel="noopener noreferrer">{f.name}</a>
                                     </h3>
@@ -221,7 +224,7 @@ export default function SalesRecruitersAtlanta() {
                                     <p className="text-grey-600 leading-relaxed">{f.fact}</p>
                                 </li>
                             ))}
-                        </ol>
+                        </ul>
                     </div>
 
                     <div className="space-y-8">
