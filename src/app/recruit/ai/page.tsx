@@ -228,6 +228,13 @@ export default function AIRecruiting() {
                         </Link>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <Link href="/insurance" className="group p-8 rounded-2xl bg-grey-50 border border-grey-200 hover:border-blue-accent/30 hover:shadow-lg transition-all md:col-span-2">
+                            <h3 className="text-xl font-bold text-navy-900 group-hover:text-blue-accent mb-2">AI &amp; Data Hiring for Insurance</h3>
+                            <p className="text-sm text-grey-500 mb-4 leading-relaxed">Hiring AI, ML, or data engineers? The Kas Group helps insurance carriers, MGAs, and insurtechs define the role, then find production-ready talent.</p>
+                            <span className="text-blue-accent text-xs font-bold uppercase tracking-wider flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                                View Page <ArrowRight className="h-3 w-3" />
+                            </span>
+                        </Link>
                         <Link href="/guides/best-data-engineering-recruiting-agencies" className="group p-8 rounded-2xl bg-grey-50 border border-grey-200 hover:border-blue-accent/30 hover:shadow-lg transition-all">
                             <h3 className="text-xl font-bold text-navy-900 group-hover:text-blue-accent mb-2">Best Data Engineering Recruiting Agencies 2026</h3>
                             <p className="text-sm text-grey-500 mb-4 leading-relaxed">An objective analysis of the top firms specializing in the modern data stack and pipeline talent.</p>
