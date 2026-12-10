@@ -129,7 +129,7 @@ export default function AffordableAlternativesKornFerry() {
                         <p className="text-grey-600 leading-relaxed">
                             Korn Ferry is a large global firm. In its{" "}
                             <a href="https://www.sec.gov/Archives/edgar/data/56679/000005667925000012/kfy-20250731.htm" className="text-blue-accent hover:underline font-semibold" target="_blank" rel="noopener noreferrer">Form 10-Q for the period ended July 31, 2025</a>
-                            , Korn Ferry states that its search fee is generally one-third of the estimated first-year cash compensation of the placed candidate. A boutique recruiting firm is a smaller firm that focuses on one kind of hire.
+                            , Korn Ferry states that fee revenue from executive and professional search is generally one-third of the estimated first-year cash compensation of the placed candidate. A boutique recruiting firm is a smaller firm that focuses on one kind of hire.
                         </p>
                         <p className="text-grey-600 leading-relaxed">
                             The Kas Group is a boutique that focuses on AE and senior AE seats at B2B SaaS and AI companies, and it publishes its fee models on the <Link href="/programs" className="text-blue-accent hover:underline font-semibold">programs page</Link>. The right choice depends on the seat. A global, multi country or C suite search can suit a large firm. A focused AE or senior AE search can suit a boutique. Compare fee models in writing before you sign with either.
