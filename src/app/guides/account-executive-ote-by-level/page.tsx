@@ -11,7 +11,7 @@ const PAGE = {
     headline: "Account Executive OTE in 2026: Senior Account Executive OTE and Pay by Level",
 };
 
-const UPDATED = { iso: "2026-11-26", label: "Nov 26, 2026" };
+const UPDATED = { iso: "2026-12-10", label: "Dec 10, 2026" };
 
 export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
 
@@ -117,7 +117,7 @@ export default function AccountExecutiveOteByLevel() {
                     </blockquote>
 
                     <p className="text-sm text-grey-500">
-                        All figures on this page come from named outside sources, linked in the text and listed at the end. None of it is Kas placement data. RepVue figures are self-reported by reps. Postings are single examples, not medians.
+                        All figures on this page come from named outside sources, linked in the text and listed at the end. None of it is Kas placement data. RepVue figures are self-reported by reps. Postings are single examples, not medians. For pay by metro, sales manager OTE and more dated postings, see the <Link href="/guides/account-executive-ote-report-2027" className={link}>2027 Account Executive OTE Report</Link>.
                     </p>
 
                     <p className="text-base text-navy-900">
