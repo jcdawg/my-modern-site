@@ -29,7 +29,7 @@ const SRC = {
     saastr: "https://www.saastr.com/dear-saastr-what-are-the-most-common-mistakes-first-time-founders-make-building-enterprise-sales-teams/",
 };
 
-const UPDATED = { iso: "2026-11-25", label: "Nov 25, 2026" };
+const UPDATED = { iso: "2026-12-27", label: "Dec 27, 2026" };
 
 const STEPS = [
     {
@@ -165,7 +165,7 @@ export default function HowToHireEnterpriseAccountExecutive() {
                     </div>
 
                     <p>
-                        More on pay in <Link href="/guides/account-executive-ote-by-level" className={link}>account executive OTE in 2026 by level</Link>, on timing in <Link href="/guides/how-long-does-it-take-to-hire-an-account-executive" className={link}>how long it takes to hire an AE</Link> and on questions in <Link href="/guides/account-executive-interview-questions" className={link}>AE interview questions</Link>. Build the scorecard with the <Link href="/hiring-scorecard" className={link}>hiring scorecard</Link>. Comparing recruiters for strategic and enterprise AE seats? See the <Link href="/guides/sales-recruiters-for-account-executives" className={link}>best sales recruiters for account executives</Link>.
+                        More on pay in <Link href="/guides/account-executive-ote-by-level" className={link}>account executive OTE in 2026 by level</Link> and the <Link href="/guides/account-executive-ote-report-2027" className={link}>2027 Account Executive OTE Report</Link>, on timing in <Link href="/guides/how-long-does-it-take-to-hire-an-account-executive" className={link}>how long it takes to hire an AE</Link> and on questions in <Link href="/guides/account-executive-interview-questions" className={link}>AE interview questions</Link>. Build the scorecard with the <Link href="/hiring-scorecard" className={link}>hiring scorecard</Link>. Comparing recruiters for strategic and enterprise AE seats? See the <Link href="/guides/sales-recruiters-for-account-executives" className={link}>best sales recruiters for account executives</Link>.
                     </p>
 
                     <div className="space-y-4">

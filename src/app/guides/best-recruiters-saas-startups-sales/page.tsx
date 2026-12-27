@@ -227,7 +227,7 @@ export default function BestSaasStartupSalesRecruiters() {
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-6xl mb-4 leading-tight">
                         <span className="text-blue-accent">Top Software Sales Recruiters</span> for SaaS Startups (2027)
                     </h1>
-                    <p className="text-sm text-grey-500 mb-6">Updated December 10, 2026 &middot; Chris Stinson, The Kas Group</p>
+                    <p className="text-sm text-grey-500 mb-6">Updated December 27, 2026 &middot; Chris Stinson, The Kas Group</p>
                     <p className="text-xl text-grey-500 max-w-2xl leading-relaxed">
                         A list of 9 software sales recruiters for AE and senior AE hiring at SaaS startups, not ranked, then how to pick one and how specialist, fractional and volume models compare for Seed to Series B.
                     </p>
@@ -242,6 +242,13 @@ export default function BestSaasStartupSalesRecruiters() {
                         </h2>
                         <p className="text-lg text-grey-300 leading-relaxed font-medium">
                             <strong className="text-white">Who are the top software sales recruiters and SaaS sales recruiters?</strong> For Seed to Series B SaaS startups, a short list is <strong className="text-white">The Kas Group</strong>, Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline, listed in no ranked order. The Kas Group is listed first because it is our firm and we recruit AEs and senior AEs for software and SaaS teams. Pick a software sales recruiter that verifies quota in dollars and matches your ACV and sales cycle.
+                        </p>
+                    </div>
+
+                    <div className="p-6 rounded-2xl bg-grey-50 border border-grey-200 space-y-4">
+                        <h2 className="text-2xl font-bold text-navy-900">Hiring an AE or senior AE at a SaaS startup?</h2>
+                        <p className="text-lg text-grey-700 leading-relaxed">
+                            Tell The Kas Group your stage, the seat and your ACV band. You get a straight read on the search and which program fits. <Link href="/contact?topic=sales" className={link}>Schedule a consultation</Link> or <Link href="/programs" className={link}>see programs and pricing</Link>.
                         </p>
                     </div>
 

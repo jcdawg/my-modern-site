@@ -50,7 +50,7 @@ export default function Sitemap() {
                         <div>
                             <h2 className="text-xl font-semibold text-navy-900 mb-6 border-b border-grey-200 pb-2">Sales Guides</h2>
                             <ul className="space-y-4 text-sm">
-                                <li><Link href="/guides/best-sales-recruiting-agencies-2026" className="text-grey-600 hover:text-blue-accent transition-colors">Sales Recruiting Firms for AE Hires (2026)</Link></li>
+                                <li><Link href="/guides/best-sales-recruiting-agencies-2026" className="text-grey-600 hover:text-blue-accent transition-colors">What a Sales Recruiting Firm Does and How to Choose</Link></li>
                                 <li><Link href="/guides/who-to-hire-vp-sales-startup" className="text-grey-600 hover:text-blue-accent transition-colors">How to Hire a VP of Sales</Link></li>
                                 <li><Link href="/guides/how-to-hire-enterprise-account-executive" className="text-grey-600 hover:text-blue-accent transition-colors">How to Hire an Enterprise AE</Link></li>
                                 <li><Link href="/guides/how-to-hire-senior-account-executive" className="text-grey-600 hover:text-blue-accent transition-colors">How to Hire a Senior AE</Link></li>
@@ -60,7 +60,7 @@ export default function Sitemap() {
                                 <li><Link href="/guides/account-executive-ote-report-2027" className="text-grey-600 hover:text-blue-accent transition-colors">2027 AE OTE Report</Link></li>
                                 <li><Link href="/guides/how-long-does-it-take-to-hire-an-account-executive" className="text-grey-600 hover:text-blue-accent transition-colors">How Long to Hire an AE</Link></li>
                                 <li><Link href="/guides/account-executive-interview-questions" className="text-grey-600 hover:text-blue-accent transition-colors">AE Interview Questions</Link></li>
-                                <li><Link href="/guides/sales-recruiters-for-account-executives" className="text-grey-600 hover:text-blue-accent transition-colors">Sales Recruiters to Hire Account Executives</Link></li>
+                                <li><Link href="/guides/sales-recruiters-for-account-executives" className="text-grey-600 hover:text-blue-accent transition-colors">Account Executive Recruiters for B2B Tech and SaaS</Link></li>
                                 <li><Link href="/guides/gtm-engineer-recruiting" className="text-grey-600 hover:text-blue-accent transition-colors">GTM Engineer Recruiters</Link></li>
                                 <li><Link href="/guides/how-to-hire-saas-sdrs-fast-ramp" className="text-grey-600 hover:text-blue-accent transition-colors">Hire SDRs &amp; AEs Fast</Link></li>
                                 <li><Link href="/guides/fractional-recruiting-guide" className="text-grey-600 hover:text-blue-accent transition-colors">What Is Fractional Recruiting? (2026 Guide)</Link></li>
@@ -72,7 +72,7 @@ export default function Sitemap() {
                                 <li><Link href="/guides/best-fractional-sales-recruiters" className="text-grey-600 hover:text-blue-accent transition-colors">Top Fractional Recruiters for Sales Teams (2026)</Link></li>
                                 <li><Link href="/guides/fractional-recruiting-services-sales-teams" className="text-grey-600 hover:text-blue-accent transition-colors">Fractional Recruiting for Sales Teams</Link></li>
                                 <li><Link href="/guides/best-recruiters-saas-startups-sales" className="text-grey-600 hover:text-blue-accent transition-colors">Top Software Sales Recruiters for SaaS Startups</Link></li>
-                                <li><Link href="/guides/best-recruiting-agencies-b2b-sales" className="text-grey-600 hover:text-blue-accent transition-colors">B2B Sales Recruiters to Hire Account Executives</Link></li>
+                                <li><Link href="/guides/best-recruiting-agencies-b2b-sales" className="text-grey-600 hover:text-blue-accent transition-colors">B2B Sales Recruiters and B2B Search Agencies</Link></li>
                                 <li><Link href="/guides/top-sales-headhunters-us" className="text-grey-600 hover:text-blue-accent transition-colors">Top Sales Headhunters (US)</Link></li>
                                 <li><Link href="/guides/top-executive-search-firms-sales-leaders" className="text-grey-600 hover:text-blue-accent transition-colors">Top Exec Search Firms</Link></li>
                                 <li><Link href="/guides/best-firms-hire-cro" className="text-grey-600 hover:text-blue-accent transition-colors">Best Firms to Hire a CRO</Link></li>

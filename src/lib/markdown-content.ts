@@ -190,13 +190,21 @@ Explore the hidden expenses of bad hires and prolonged PIPs, including lost pipe
 
     "/tools": `# Hiring Tools | The Kas Group
 
-> Free calculators and scorecards for sales hiring
+> Free sales hiring tools from The Kas Group: PIP and territory leak, bad hire cost and ramp time calculators, a scorecard builder and a GTM diagnostic.
 
-- [Sales Territory Optimization Calculator](/pip-calculator): Measure the true financial cost of an underperforming sales rep on PIP, empty-chair downtime, and ramp. Plan confidential replacements with The Kas Group.
+These free hiring tools are built by The Kas Group, a sales recruiting firm led by Chris Stinson, Managing Director. Employers use them before and during a sales search: to estimate the quota a territory loses when an underperforming rep is on a PIP and replaced, to add up the cost of a bad sales hire, to estimate ramp time for a new hire, to build an interview scorecard from a job description, and to check whether a sales job description matches the company's GTM stage. Each tool uses only the numbers you enter.
+
+- [Sales Territory Optimization Calculator](/pip-calculator): Estimate the quota dollars a territory can lose while an underperforming rep is on a PIP, while the seat is empty, and while a replacement ramps. Free calculator from The Kas Group.
 - [Cost of a Bad Sales Hire Calculator](/bad-hire-calculator): Add up the cost of a bad sales hire with your own numbers: ramp time, lost revenue, manager hours and any other costs. Free calculator from The Kas Group.
 - [Sales Ramp Time Calculator](/ramp-time-calculator): Estimate weeks to first deal and full productivity for a new sales hire. See the revenue leak during ramp. Free tool from The Kas Group.
 - [Hiring Scorecard Builder](/hiring-scorecard): Build a free hiring scorecard from a job description: outcomes, competencies rated 1 to 5, interview questions and reference checks. From The Kas Group.
 - [GTM Role Mismatch Diagnostic](/gtm-role-mismatch): Paste a sales job description next to your company text. Twelve separate questions score your GTM stage and the seat. Free diagnostic from The Kas Group.
+
+## Guides that go with these tools
+
+- Setting AE pay before you post a role? See the [2027 Account Executive OTE Report](/guides/account-executive-ote-report-2027) and [account executive OTE by level](/guides/account-executive-ote-by-level).
+- Planning an AE search? Read [how to hire an account executive](/guides/how-to-hire-account-executive), [how to hire a senior account executive](/guides/how-to-hire-senior-account-executive) and [how to hire an enterprise account executive](/guides/how-to-hire-enterprise-account-executive).
+- Comparing recruiters? See [account executive recruiters for B2B tech and SaaS](/guides/sales-recruiters-for-account-executives).
 `,
 
     "/ramp-time-calculator": `# Sales Ramp Time Calculator | The Kas Group

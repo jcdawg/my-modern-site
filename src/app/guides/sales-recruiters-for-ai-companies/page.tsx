@@ -23,7 +23,7 @@ const SRC = {
     repvue: "https://www.repvue.com/blog/sales-salary-guide",
     bridgeAe: "https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics",
     bridgeSdr: "https://www.bridgegroupinc.com/research/2025-sdr-models-metrics-report-the-bridge-group",
-    compyl: "https://jobs.ashbyhq.com/compyl/5aa4c145-c120-459f-a64c-2b5ce2c212f5",
+    temporal: "https://jobs.ashbyhq.com/temporal/48072bf7-9536-4fc6-903a-706cc15be276",
 };
 
 type Firm = {
@@ -150,7 +150,7 @@ const OTE = [
     { seat: "SDR", base: "$60K", ote: "$85K", src: "RepVue 2026", href: SRC.repvue },
     { seat: "Mid market AE", base: "$95K", ote: "$180K", src: "RepVue 2026", href: SRC.repvue },
     { seat: "All AEs (reference)", base: "$100K", ote: "$200K", src: "RepVue 2026", href: SRC.repvue },
-    { seat: "Senior AE", base: "$120K to $150K", ote: "$240K to $300K", src: "Compyl posting, October 2026", href: SRC.compyl },
+    { seat: "Senior AE", base: "$150K", ote: "$300K (salary plus commission)", src: "Temporal posting, November 2026", href: SRC.temporal },
     { seat: "Enterprise AE", base: "$140K", ote: "$275K", src: "RepVue 2026", href: SRC.repvue },
 ];
 
@@ -232,7 +232,7 @@ export default function SalesRecruitersForAiCompanies() {
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl mb-6 leading-tight">
                         Best Sales Recruiters to Hire for AI Companies (2027)
                     </h1>
-                    <p className="text-sm text-grey-500">Updated Dec 10, 2026 &middot; Chris Stinson, The Kas Group</p>
+                    <p className="text-sm text-grey-500">Updated Dec 27, 2026 &middot; Chris Stinson, The Kas Group</p>
                 </div>
             </section>
 
@@ -452,7 +452,7 @@ export default function SalesRecruitersForAiCompanies() {
                             <li>Sales Salary Guide: What Sales Reps are Earning in 2026, RepVue, July 2026 update. Self reported data. <a href={SRC.repvue} className={link}>{SRC.repvue}</a></li>
                             <li>AE Models, Motions &amp; Metrics: 2026 Research Report, The Bridge Group, June 22, 2026. Survey of 158 B2B companies. <a href={SRC.bridgeAe} className={link}>{SRC.bridgeAe}</a></li>
                             <li>SDR Models &amp; Metrics Report, The Bridge Group, 2025. Survey of 351 B2B companies. <a href={SRC.bridgeSdr} className={link}>{SRC.bridgeSdr}</a></li>
-                            <li>Senior Account Executive posting, Compyl, live October 2026. Single employer example. <a href={SRC.compyl} className={link}>{SRC.compyl}</a></li>
+                            <li>Senior Account Executive, New Logo, West posting, Temporal, first published November 2026, checked December 27, 2026. Single employer example. <a href={SRC.temporal} className={link}>{SRC.temporal}</a></li>
                             <li>Sales Engineers, Occupational Outlook Handbook, U.S. Bureau of Labor Statistics. <a href={SRC.bls} className={link}>{SRC.bls}</a></li>
                             <li>TechCrunch Disrupt 2026: Clay&apos;s Kareem Amin on the rise of the GTM engineer, TechCrunch, October 2, 2026. <a href={SRC.techcrunch} className={link}>{SRC.techcrunch}</a></li>
                         </ul>
