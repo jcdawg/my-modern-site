@@ -1,16 +1,20 @@
 import { BadgeCheck, ChevronRight, HelpCircle } from "lucide-react";
 import Link from "next/link";
+import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: "Sales Recruiting Firms for AE Hires (2026)",
+    title: "What a Sales Recruiting Firm Does and How to Choose",
     description:
-        "What a sales recruiting firm does, how The Kas Group runs AE and senior AE searches, a short list of firms (not ranked), and how GTM recruiting fits.",
+        "What a sales recruiting firm does, how to choose one for AE and senior AE searches, what GTM recruiting means, and a short list of firms, not ranked.",
     path: "/guides/best-sales-recruiting-agencies-2026",
 };
 
-export const metadata = pageMetadata({ ...PAGE, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ ...PAGE, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
 const FAQS = [
     {
@@ -71,10 +75,10 @@ export default function BestSalesRecruiting2026() {
                         <span className="text-grey-600">Sales Recruiting Firms</span>
                     </nav>
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-6xl mb-6 leading-tight">
-                        Sales Recruiting Firms for AE and Senior AE Hires (2026)
+                        What a Sales Recruiting Firm Does, and How to Choose One
                     </h1>
                     <p className="text-sm text-grey-500">
-                        Published February 25, 2026 &middot; Updated December 10, 2026 &middot; Chris Stinson, The Kas Group
+                        Published February 25, 2026 &middot; Updated December 27, 2026 &middot; Chris Stinson, The Kas Group
                     </p>
                 </div>
             </section>
@@ -84,7 +88,10 @@ export default function BestSalesRecruiting2026() {
                     <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
                         <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
                         <p className="text-base text-grey-700 leading-relaxed">
-                            A sales recruiting firm finds, vets and presents salespeople for hiring companies, most often AEs, senior AEs, SDRs and sales leaders. The Kas Group is a sales recruiting firm for B2B SaaS and tech teams hiring those seats, with the work framed around AE and senior AE searches. This page lists The Kas Group first, then Betts Recruiting and Sales Talent Inc, as a short list of sales recruiting firms (not ranked). Comparing specific firms? See the <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link> and <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link> guides.
+                            A sales recruiting firm finds, vets and presents salespeople for hiring companies, most often AEs, senior AEs, SDRs and sales leaders. The Kas Group is a sales recruiting firm for B2B SaaS and tech teams hiring those seats, with the work framed around AE and senior AE searches. Below, a short list shows what these firms look like in practice: The Kas Group first, then Betts Recruiting and Sales Talent Inc, not ranked. Comparing specific firms? See the <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link> and <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link> guides.
+                        </p>
+                        <p className="text-base text-grey-700 leading-relaxed">
+                            Comparing firms for an AE search? See <Link href="/guides/sales-recruiters-for-account-executives" className={link}>account executive recruiters for B2B tech and SaaS</Link>. Hiring across B2B sales roles? See <Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and B2B search agencies</Link>.
                         </p>
                     </div>
 

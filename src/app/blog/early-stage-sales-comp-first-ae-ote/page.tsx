@@ -100,7 +100,7 @@ export default function EarlyStageSalesCompFirstAeOtePost() {
                     </p>
 
                     <p>
-                        Recruiter and advisor sources fill in the first-hire band. <a href="https://www.closedwontalent.com/post/2026-sales-and-gtm-comp-benchmarks-for-saas-startups" className={link}>ClosedWon Talent</a> puts founding AE OTE at $160K to $220K for SMB and mid-market, and $220K to $280K for enterprise. <a href="https://scalerr.com/founding-ae-compensation" className={link}>Scalerr</a> publishes a blended $200K to $280K headline, then splits it: SMB $160K to $200K, mid-market $200K to $240K, and enterprise Series A $260K to $350K. <a href="https://hub.causo.ai/guides/sales-compensation-plans-seed-2026" className={link}>Causo Hub</a> sits at the low end with a seed package of about $140K to $160K OTE. None of those first-AE figures come from Carta or Pave.
+                        Recruiter and advisor sources fill in the first-hire band. <a href="https://www.closedwontalent.com/post/2026-sales-and-gtm-comp-benchmarks-for-saas-startups" className={link}>ClosedWon Talent</a> puts founding AE OTE at $160K to $220K for SMB and mid-market, and $220K to $280K for enterprise. <a href="https://scalerr.com/founding-ae-compensation" className={link}>Scalerr</a> publishes a blended $200K to $280K headline, then splits it: SMB $160K to $200K, mid-market $200K to $240K, and enterprise Series A $260K to $350K. <a href="https://www.foundersramp.net/answers/founding-ae-salary/" className={link}>Founders Ramp</a> sits at the low end: in its tracker of founding AE postings, Fasten Health lists $140K to $160K OTE. None of those first-AE figures come from Carta or Pave.
                     </p>
 
                     <p>
@@ -119,7 +119,7 @@ export default function EarlyStageSalesCompFirstAeOtePost() {
                     </ul>
 
                     <p>
-                        Our <Link href="/guides/how-to-hire-saas-sdrs-fast-ramp" className={link}>SDR and AE fast-ramp guide</Link> carries the same split for general AEs ($120K to $200K SMB and mid-market, $220K to $300K enterprise) plus SDR and senior AE rows. Use that page for the full table. Use this post for the first-hire decision.
+                        Our <Link href="/guides/how-to-hire-saas-sdrs-fast-ramp" className={link}>SDR and AE fast-ramp guide</Link> carries the same split for general AEs ($120K to $200K SMB and mid-market, $220K to $300K enterprise) plus SDR and senior AE rows. Use that page for the full table. Use this post for the first-hire decision. For AE pay by segment and metro going into 2027, including live job post ranges, see the <Link href="/guides/account-executive-ote-report-2027" className={link}>2027 Account Executive OTE Report</Link>.
                     </p>
 
                     <h2 className="text-2xl font-bold text-navy-900 pt-4">OTE Is Not Take-Home Pay</h2>
@@ -191,7 +191,7 @@ export default function EarlyStageSalesCompFirstAeOtePost() {
                         <li><a href="https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics" className={link}>2026 AE Models, Motions &amp; Metrics</a>, The Bridge Group, June 22, 2026. Survey of 158 B2B companies. Median OTE $200K, quota 4.6x, 48% at quota, 6.2 month ramp.</li>
                         <li><a href="https://www.closedwontalent.com/post/2026-sales-and-gtm-comp-benchmarks-for-saas-startups" className={link}>2026 Sales Rep Comp Benchmarks for SaaS Startups</a>, ClosedWon Talent, April 17, 2026. Recruiter ranges for founding AE by segment.</li>
                         <li><a href="https://scalerr.com/founding-ae-compensation" className={link}>Founding AE Compensation Benchmarks 2026</a>, Scalerr, August 2026 (updated September 8, 2026). Recruiter ranges, quota guidance of 3x to 4x OTE, and a two-quarter commission guarantee.</li>
-                        <li><a href="https://hub.causo.ai/guides/sales-compensation-plans-seed-2026" className={link}>Sales compensation plans at seed in 2026</a>, Causo Hub, June 21, 2026. Seed-stage first AE package of about $140K to $160K OTE.</li>
+                        <li><a href="https://www.foundersramp.net/answers/founding-ae-salary/" className={link}>Founding AE salary: what startups pay a founding account executive</a>, Founders Ramp, updated November 7, 2026. Tracker of 16 live first sales hire postings as of October 30, 2026; Fasten Health lists $140K to $160K OTE.</li>
                     </ul>
 
                     <p className="text-grey-600">

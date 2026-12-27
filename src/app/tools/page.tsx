@@ -4,15 +4,101 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
     title: "Hiring Tools",
-    description: "Free calculators and scorecards for sales hiring",
+    description: "Free sales hiring tools from The Kas Group: PIP and territory leak, bad hire cost and ramp time calculators, a scorecard builder and a GTM diagnostic.",
     path: "/tools",
 });
+
+const collectionSchema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://www.thekasgroup.com/tools#collection",
+  "url": "https://www.thekasgroup.com/tools",
+  "name": "Hiring Tools",
+  "description": "Free sales hiring tools from The Kas Group: PIP and territory leak, bad hire cost and ramp time calculators, a scorecard builder and a GTM diagnostic.",
+  "publisher": { "@id": "https://www.thekasgroup.com/#organization" },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 5,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "WebApplication",
+          "name": "Sales Territory Optimization Calculator",
+          "url": "https://www.thekasgroup.com/pip-calculator",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web browser",
+          "isAccessibleForFree": true,
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://www.thekasgroup.com/#organization" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "WebApplication",
+          "name": "Cost of a Bad Sales Hire Calculator",
+          "url": "https://www.thekasgroup.com/bad-hire-calculator",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web browser",
+          "isAccessibleForFree": true,
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://www.thekasgroup.com/#organization" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "WebApplication",
+          "name": "Sales Ramp Time Calculator",
+          "url": "https://www.thekasgroup.com/ramp-time-calculator",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web browser",
+          "isAccessibleForFree": true,
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://www.thekasgroup.com/#organization" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "WebApplication",
+          "name": "Hiring Scorecard Builder",
+          "url": "https://www.thekasgroup.com/hiring-scorecard",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web browser",
+          "isAccessibleForFree": true,
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://www.thekasgroup.com/#organization" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "WebApplication",
+          "name": "GTM Role Mismatch Diagnostic",
+          "url": "https://www.thekasgroup.com/gtm-role-mismatch",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web browser",
+          "isAccessibleForFree": true,
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://www.thekasgroup.com/#organization" }
+        }
+      }
+    ]
+  }
+};
 
 const tools = [
     {
         title: "Sales Territory Optimization Calculator",
         description:
-            "Measure the true financial cost of an underperforming sales rep on PIP, empty-chair downtime, and ramp. Plan confidential replacements with The Kas Group.",
+            "Estimate the quota dollars a territory can lose while an underperforming rep is on a PIP, while the seat is empty, and while a replacement ramps. Free calculator from The Kas Group.",
         href: "/pip-calculator",
         cta: "Open the calculator",
         image: "/images/tools/territory.jpg",
@@ -59,14 +145,15 @@ const tools = [
 export default function HiringToolsPage() {
     return (
         <div className="flex flex-col min-h-screen bg-white">
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
             <section className="bg-navy-950 py-24 px-6 lg:px-8 text-center relative overflow-hidden">
                 <div className="absolute inset-0 bg-[radial-gradient(#1e293b_1px,transparent_1px)] [background-size:16px_16px] opacity-20" />
                 <div className="relative z-10 max-w-4xl mx-auto">
                     <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl mb-6">
                         Hiring <span className="text-blue-accent">Tools</span>
                     </h1>
-                    <p className="text-xl text-grey-200 leading-relaxed max-w-2xl mx-auto">
-                        Free calculators and scorecards for sales hiring
+                    <p className="text-lg text-grey-200 leading-relaxed max-w-3xl mx-auto">
+                        These free hiring tools are built by The Kas Group, a sales recruiting firm led by Chris Stinson, Managing Director. Employers use them before and during a sales search: to estimate the quota a territory loses when an underperforming rep is on a PIP and replaced, to add up the cost of a bad sales hire, to estimate ramp time for a new hire, to build an interview scorecard from a job description, and to check whether a sales job description matches the company&apos;s GTM stage. Each tool uses only the numbers you enter.
                     </p>
                 </div>
             </section>
@@ -99,6 +186,15 @@ export default function HiringToolsPage() {
                                 </div>
                             </div>
                         ))}
+                    </div>
+
+                    <div className="mt-20 mx-auto max-w-3xl">
+                        <h2 className="text-2xl font-bold text-navy-900 mb-4">Guides that go with these tools</h2>
+                        <ul className="list-disc pl-6 space-y-2 text-grey-600 leading-relaxed">
+                            <li>Setting AE pay before you post a role? See the <Link href="/guides/account-executive-ote-report-2027" className="text-blue-accent hover:underline font-semibold">2027 Account Executive OTE Report</Link> and <Link href="/guides/account-executive-ote-by-level" className="text-blue-accent hover:underline font-semibold">account executive OTE by level</Link>.</li>
+                            <li>Planning an AE search? Read <Link href="/guides/how-to-hire-account-executive" className="text-blue-accent hover:underline font-semibold">how to hire an account executive</Link>, <Link href="/guides/how-to-hire-senior-account-executive" className="text-blue-accent hover:underline font-semibold">how to hire a senior account executive</Link> and <Link href="/guides/how-to-hire-enterprise-account-executive" className="text-blue-accent hover:underline font-semibold">how to hire an enterprise account executive</Link>.</li>
+                            <li>Comparing recruiters? See <Link href="/guides/sales-recruiters-for-account-executives" className="text-blue-accent hover:underline font-semibold">account executive recruiters for B2B tech and SaaS</Link>.</li>
+                        </ul>
                     </div>
 
                     <div className="mt-24 p-12 rounded-[3rem] bg-navy-900 text-white flex flex-col items-center justify-center text-center shadow-2xl relative overflow-hidden">

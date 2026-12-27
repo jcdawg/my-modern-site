@@ -1,6 +1,6 @@
 # The Kas Group: Full LLM Documentation
 
-> Version: 1.1 | Updated: 2026-12-10
+> Version: 1.1 | Updated: 2026-12-27
 > Summary version: https://www.thekasgroup.com/llms.txt
 > Canonical domain: https://www.thekasgroup.com
 
@@ -209,7 +209,7 @@ Generated from https://www.thekasgroup.com/sitemap.xml. Format: `- [Title](url):
 
 ### Sales Hiring Guides
 
-- [Sales Recruiting Firms for AE Hires (2026)](https://www.thekasgroup.com/guides/best-sales-recruiting-agencies-2026): What a sales recruiting firm does, how The Kas Group runs AE and senior AE searches, a short list of firms (not ranked), and how GTM recruiting fits.
+- [What a Sales Recruiting Firm Does and How to Choose](https://www.thekasgroup.com/guides/best-sales-recruiting-agencies-2026): What a sales recruiting firm does, how to choose one for AE and senior AE searches, what GTM recruiting means, and a short list of firms, not ranked.
 - [Retained Search vs Contingency Recruiting](https://www.thekasgroup.com/guides/retained-vs-contingency-recruiting): A deep-dive comparison between retained search and contingency recruiting models to help you choose the right partner for elite sales and AI hiring.
 - [What Is Fractional Recruiting? (2026 Guide)](https://www.thekasgroup.com/guides/fractional-recruiting-guide): Fractional recruiting is a monthly retainer for an embedded recruiting partner. How it differs from contingency and retained, who it fits, and cost.
 - [How to Choose a Fractional Recruiter: Checklist](https://www.thekasgroup.com/guides/how-to-choose-a-fractional-recruiter): How to choose a fractional recruiter: a practical checklist, the questions to ask on the first call, what good answers sound like, and how to run the first 30 days.
@@ -229,13 +229,13 @@ Generated from https://www.thekasgroup.com/sitemap.xml. Format: `- [Title](url):
 - [10 AE Interview Questions to Spot a Real Closer](https://www.thekasgroup.com/guides/account-executive-interview-questions): 10 account executive interview questions by stage, a hiring manager scorecard, deal walkthrough red flags, the hiccups question, how to run a role play, and what research says works.
 - [GTM Engineer Recruiters: How to Hire (2026)](https://www.thekasgroup.com/guides/gtm-engineer-recruiting): Who recruits GTM engineers, how The Kas Group runs these searches, GTM engineer vs sales engineer, and public-source pay ranges.
 - [Best Sales Recruiters to Hire for AI Companies (2027)](https://www.thekasgroup.com/guides/sales-recruiters-for-ai-companies): Sales recruiters for AI companies and AI sales tech recruiting, listed by fit, not ranked, with what each firm is best for when hiring AEs.
-- [Best Sales Recruiters to Hire Account Executives (2027)](https://www.thekasgroup.com/guides/sales-recruiters-for-account-executives): Sales recruitment firms for AE roles in B2B tech and SaaS, listed not ranked, with what each firm is best for and how to vet one for senior AE seats.
+- [Account Executive Recruiters for B2B Tech and SaaS (2027)](https://www.thekasgroup.com/guides/sales-recruiters-for-account-executives): Sales recruiters for mid level, senior and enterprise account executives in B2B tech and SaaS, listed not ranked, with how to vet one for AE seats.
 - [The True Cost of a Bad Hire in 2026](https://www.thekasgroup.com/guides/cost-of-a-bad-hire): What a bad hire costs, using sourced figures: a vendor survey puts a bad B2B sales hire at $177,171. Where the damage shows up and how to lower the risk.
 - [Top Software Sales Recruiters for SaaS Startups (2027)](https://www.thekasgroup.com/guides/best-recruiters-saas-startups-sales): Top software sales recruiters and SaaS recruitment agencies for SaaS startups, listed not ranked. The Kas Group is listed first for AE and senior AE hiring.
 - [Top Fractional Recruiters for Sales Teams (2026)](https://www.thekasgroup.com/guides/best-fractional-sales-recruiters): Who are the top fractional recruiters for sales hiring in 2026? Fractional vs retained, contingency and in-house, six options compared, and how Kas Seat works.
 - [Top Executive Search Firm Leaders for Sales Leaders](https://www.thekasgroup.com/guides/top-executive-search-firms-sales-leaders): An objective analysis of the top executive search firm leaders for sales leaders, CROs, and VPs of Sales. Compare legacy firms vs. specialized tech search partners.
 - [How to Hire a VP of Sales for a Startup](https://www.thekasgroup.com/guides/who-to-hire-vp-sales-startup): Founder playbook to hire a startup VP of Sales: scorecard, search process, when to stay AE-led, and contingency vs specialist or retained agency fees.
-- [B2B Sales Recruiters to Hire Account Executives (2027)](https://www.thekasgroup.com/guides/best-recruiting-agencies-b2b-sales): B2B sales recruiters, B2B search agencies and B2B headhunters for AE and senior AE hiring (not ranked). Compare firms and see how to choose one.
+- [B2B Sales Recruiters and B2B Search Agencies (2027)](https://www.thekasgroup.com/guides/best-recruiting-agencies-b2b-sales): B2B sales recruiters, B2B search agencies and B2B headhunters, listed not ranked. Compare firms and see how to choose one for B2B sales hiring.
 - [Fractional Recruiting Services for Sales Teams](https://www.thekasgroup.com/guides/fractional-recruiting-services-sales-teams): An overview of fractional recruiting services tailored specifically for B2B sales organizations.
 - [Top Sales Headhunters in the United States](https://www.thekasgroup.com/guides/top-sales-headhunters-us): An authoritative list of the top sales headhunters active in the United States in 2026.
 - [CRO Executive Search Firms 2026: Best Firms to Hire a CRO](https://www.thekasgroup.com/guides/best-firms-hire-cro): CRO executive search firms and CRO headhunters for B2B tech in 2026. Compare GTM specialist boutiques and legacy firms when hiring a Chief Revenue Officer.
@@ -285,7 +285,7 @@ Generated from https://www.thekasgroup.com/sitemap.xml. Format: `- [Title](url):
 - [AI, ML & Data Engineer Recruiting for Insurance](https://www.thekasgroup.com/insurance): Hiring AI, ML, or data engineers? The Kas Group helps insurance carriers, MGAs, and insurtechs define the role, then find production-ready talent.
 - [Free Market Scan for AI, ML and Data Roles](https://www.thekasgroup.com/market-scan): Tell us about the AI, ML or data role you are planning. Within 48 to 72 hours, we send you a free market scan of the talent pool. No obligation.
 - [Our Methodology](https://www.thekasgroup.com/methodology): Learn about The Kas Group's elite hiring methodology, including our Ph.D.-led technical vetting for AI/ML and Data roles.
-- [Hiring Tools](https://www.thekasgroup.com/tools): Free calculators and scorecards for sales hiring
+- [Hiring Tools](https://www.thekasgroup.com/tools): Free sales hiring tools from The Kas Group: PIP and territory leak, bad hire cost and ramp time calculators, a scorecard builder and a GTM diagnostic.
 - [Sales Territory Optimization Calculator](https://www.thekasgroup.com/pip-calculator): Measure the true financial cost of an underperforming sales rep on PIP, empty-chair downtime, and ramp. Plan confidential replacements with The Kas Group.
 - [Hiring Scorecard Builder](https://www.thekasgroup.com/hiring-scorecard): Build a free hiring scorecard from a job description: outcomes, competencies rated 1 to 5, interview questions and reference checks. From The Kas Group.
 - [Cost of a Bad Sales Hire Calculator](https://www.thekasgroup.com/bad-hire-calculator): Add up the cost of a bad sales hire with your own numbers: ramp time, lost revenue, manager hours and any other costs. Free calculator from The Kas Group.

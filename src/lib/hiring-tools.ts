@@ -23,7 +23,7 @@ export const HIRING_TOOLS: Record<HiringToolId, HiringTool> = {
         id: "pip-calculator",
         title: "Sales Territory Optimization Calculator",
         description:
-            "Measure the true financial cost of an underperforming sales rep on PIP, empty-chair downtime, and ramp. Plan confidential replacements with The Kas Group.",
+            "Estimate the quota dollars a territory can lose while an underperforming rep is on a PIP, while the seat is empty, and while a replacement ramps. Free calculator from The Kas Group.",
         href: "/pip-calculator",
         cta: "Open the calculator",
     },
