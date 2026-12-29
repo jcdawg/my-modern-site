@@ -92,15 +92,15 @@ export default function SampleReportPreview({ track }: SampleReportPreviewProps)
                           role="dialog"
                           aria-modal="true"
                           aria-labelledby={labelId}
-                          className="relative flex max-h-[100dvh] w-full max-w-3xl flex-col overflow-hidden rounded-t-2xl bg-white shadow-2xl sm:max-h-[90vh] sm:rounded-2xl"
+                          className="relative flex max-h-[100dvh] w-full max-w-[960px] flex-col overflow-hidden rounded-t-2xl bg-white shadow-2xl sm:max-h-[95vh] sm:rounded-2xl"
                           onClick={(e) => e.stopPropagation()}
                       >
-                          <div className="sticky top-0 z-10 flex shrink-0 items-center justify-between gap-3 border-b border-grey-100 bg-white px-4 py-3">
-                              <div className="min-w-0">
-                                  <p id={labelId} className="truncate text-sm font-bold text-navy-900">
+                          <div className="sticky top-0 z-10 flex shrink-0 items-start justify-between gap-3 border-b border-grey-100 bg-white px-4 py-3">
+                              <div className="min-w-0 flex-1 pr-1">
+                                  <p id={labelId} className="text-sm font-bold leading-snug text-navy-900">
                                       {sample.dialogTitle}
                                   </p>
-                                  <p className="truncate text-xs text-grey-600">
+                                  <p className="mt-0.5 text-xs leading-snug text-grey-600">
                                       {sample.company}, 2 pages
                                   </p>
                               </div>
@@ -131,20 +131,20 @@ export default function SampleReportPreview({ track }: SampleReportPreviewProps)
                               className="min-h-0 flex-1 overflow-auto overscroll-contain bg-grey-50 p-3 sm:p-5"
                               style={{ touchAction: "pan-x pan-y pinch-zoom" }}
                           >
-                              <p className="mx-auto mb-3 max-w-2xl text-sm text-grey-600 leading-relaxed">
+                              <p className="mb-3 text-sm text-grey-600 leading-relaxed">
                                   {SAMPLE_REPORT_DISCLAIMER}
                               </p>
                               <p className="mb-3 text-xs text-grey-600 sm:hidden">
                                   Pinch to zoom, or open the PDF for a larger view.
                               </p>
-                              <div className="mx-auto flex max-w-2xl flex-col gap-4">
+                              <div className="flex flex-col gap-4">
                                   <Image
                                       src={sample.page1Src}
                                       alt={sample.page1Alt}
                                       width={sample.pageWidth}
                                       height={sample.pageHeight}
                                       className="h-auto w-full rounded-md border border-grey-200 bg-white shadow-sm"
-                                      sizes="(max-width: 768px) 100vw, 672px"
+                                      sizes="(max-width: 768px) 100vw, 960px"
                                       priority
                                   />
                                   <Image
@@ -153,10 +153,10 @@ export default function SampleReportPreview({ track }: SampleReportPreviewProps)
                                       width={sample.pageWidth}
                                       height={sample.pageHeight}
                                       className="h-auto w-full rounded-md border border-grey-200 bg-white shadow-sm"
-                                      sizes="(max-width: 768px) 100vw, 672px"
+                                      sizes="(max-width: 768px) 100vw, 960px"
                                   />
                               </div>
-                              <p className="mx-auto mt-4 max-w-2xl pb-2 text-center text-xs text-grey-600">
+                              <p className="mt-4 pb-2 text-center text-xs text-grey-600">
                                   Prefer a downloadable copy?{" "}
                                   <a
                                       href={sample.pdfSrc}
