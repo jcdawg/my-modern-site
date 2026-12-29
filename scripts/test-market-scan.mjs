@@ -24,6 +24,7 @@ const {
     MARKET_SCAN_PAGE_META,
     JOB_DETAILS_MAX_LENGTH,
     SAMPLE_REPORTS,
+    SAMPLE_REPORT_DISCLAIMER,
 } = await import(pathToFileURL(lib).href);
 
 assert.equal(parseMarketScanTrack(undefined), "sales");
@@ -148,6 +149,8 @@ assert.ok(SALES_ROLE_GROUPS.some((g) => g.category.includes("Sales Management"))
 assert.ok(salesTitles.some((t) => t.includes("CRO")));
 assert.ok(SCAN_COVERS.length >= 4);
 
+assert.match(SAMPLE_REPORT_DISCLAIMER, /actual report will include more information specific to your role/i);
+assert.ok(!/[—–]/.test(SAMPLE_REPORT_DISCLAIMER));
 assert.equal(SAMPLE_REPORTS.sales.company, "Larkspire Software");
 assert.equal(SAMPLE_REPORTS.ai.company, "Tirandel Health");
 assert.equal(SAMPLE_REPORTS.sales.thumbWidth, 480);

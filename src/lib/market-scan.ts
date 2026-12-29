@@ -119,6 +119,10 @@ export const SCAN_COVERS = [
     "For specialized roles, how deep the pool really is, and which tradeoffs on location, comp, or requirements would widen it",
 ];
 
+/** Shown beside the sample thumbnail and inside the viewer for both tracks. */
+export const SAMPLE_REPORT_DISCLAIMER =
+    "This is a sample. Your actual report will include more information specific to your role.";
+
 /** Sample report assets shown beside the request form. Full pages load only when the viewer opens. */
 export type SampleReportAssets = {
     company: string;

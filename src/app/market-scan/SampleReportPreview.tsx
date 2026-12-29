@@ -5,6 +5,7 @@ import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Download, X } from "lucide-react";
 import {
+    SAMPLE_REPORT_DISCLAIMER,
     SAMPLE_REPORTS,
     fireSampleReportOpened,
     type MarketScanTrack,
@@ -130,6 +131,9 @@ export default function SampleReportPreview({ track }: SampleReportPreviewProps)
                               className="min-h-0 flex-1 overflow-auto overscroll-contain bg-grey-50 p-3 sm:p-5"
                               style={{ touchAction: "pan-x pan-y pinch-zoom" }}
                           >
+                              <p className="mx-auto mb-3 max-w-2xl text-sm text-grey-600 leading-relaxed">
+                                  {SAMPLE_REPORT_DISCLAIMER}
+                              </p>
                               <p className="mb-3 text-xs text-grey-600 sm:hidden">
                                   Pinch to zoom, or open the PDF for a larger view.
                               </p>
@@ -179,26 +183,31 @@ export default function SampleReportPreview({ track }: SampleReportPreviewProps)
                 <p className="mt-1 text-xs text-grey-600 leading-relaxed">
                     Example for {sample.company} ({sample.role}). Fictional company, illustrative details.
                 </p>
-                <button
-                    ref={triggerRef}
-                    type="button"
-                    onClick={openViewer}
-                    aria-haspopup="dialog"
-                    aria-expanded={open}
-                    className="mt-3 inline-flex max-w-[7.5rem] flex-col overflow-hidden rounded-lg border border-grey-200 bg-white text-left shadow-sm transition hover:border-blue-accent hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-accent focus-visible:ring-offset-2"
-                >
-                    <Image
-                        src={sample.thumbSrc}
-                        alt={sample.thumbAlt}
-                        width={sample.thumbWidth}
-                        height={sample.thumbHeight}
-                        className="h-auto w-full"
-                        sizes="120px"
-                    />
-                    <span className="block bg-white px-2 py-1.5 text-[11px] font-semibold leading-tight text-blue-accent">
-                        View full sample
-                    </span>
-                </button>
+                <div className="mt-3 flex items-start gap-3">
+                    <button
+                        ref={triggerRef}
+                        type="button"
+                        onClick={openViewer}
+                        aria-haspopup="dialog"
+                        aria-expanded={open}
+                        className="inline-flex w-[7.5rem] shrink-0 flex-col overflow-hidden rounded-lg border border-grey-200 bg-white text-left shadow-sm transition hover:border-blue-accent hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-accent focus-visible:ring-offset-2"
+                    >
+                        <Image
+                            src={sample.thumbSrc}
+                            alt={sample.thumbAlt}
+                            width={sample.thumbWidth}
+                            height={sample.thumbHeight}
+                            className="h-auto w-full"
+                            sizes="120px"
+                        />
+                        <span className="block bg-white px-2 py-1.5 text-[11px] font-semibold leading-tight text-blue-accent">
+                            View full sample
+                        </span>
+                    </button>
+                    <p className="min-w-0 pt-1 text-xs text-grey-600 leading-relaxed">
+                        {SAMPLE_REPORT_DISCLAIMER}
+                    </p>
+                </div>
             </div>
             {viewer}
         </>
