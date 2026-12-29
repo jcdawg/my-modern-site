@@ -230,7 +230,7 @@ export default function HiringAiDataEngineersInsurance() {
                             Tell us about the AI, ML or data role you are planning. We will show you what the talent pool looks like for it.
                         </p>
                         <Link
-                            href="/market-scan"
+                            href="/market-scan?track=ai"
                             className="relative z-10 inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all"
                         >
                             Get a free market scan
