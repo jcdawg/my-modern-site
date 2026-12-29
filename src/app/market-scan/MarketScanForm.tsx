@@ -14,6 +14,7 @@ import {
     leadSourceFormFields,
 } from "@/lib/lead-source";
 import {
+    JOB_DETAILS_MAX_LENGTH,
     buildMarketScanPayload,
     hasRoleSelection,
     roleGroupsForTrack,
@@ -42,6 +43,7 @@ export default function MarketScanForm({ track }: MarketScanFormProps) {
     const [workArrangement, setWorkArrangement] = useState<WorkArrangement | "">("");
     const [city, setCity] = useState("");
     const [jobDescriptionUrl, setJobDescriptionUrl] = useState("");
+    const [jobDescriptionDetails, setJobDescriptionDetails] = useState("");
     const [name, setName] = useState("");
     const [email, setEmail] = useState("");
     const [roleError, setRoleError] = useState(false);
@@ -85,6 +87,7 @@ export default function MarketScanForm({ track }: MarketScanFormProps) {
             workArrangement,
             city,
             jobDescriptionUrl,
+            jobDescriptionDetails,
             name,
             email,
         });
@@ -213,9 +216,16 @@ export default function MarketScanForm({ track }: MarketScanFormProps) {
                 ) : null}
             </fieldset>
 
-            <div>
+            <fieldset>
+                <legend className="block text-sm font-medium text-navy-900 mb-1.5">
+                    Job description or more details{" "}
+                    <span className="font-normal text-grey-500">(optional)</span>
+                </legend>
+                <p className="text-sm text-grey-600 mb-3">
+                    Paste a link to the posting, paste the job description, or add more details about the role.
+                </p>
                 <label htmlFor="scan-jd" className="block text-sm font-medium text-navy-900 mb-1.5">
-                    Have a job description? <span className="font-normal text-grey-500">(optional)</span>
+                    Link to the posting
                 </label>
                 <input
                     type="url"
@@ -223,11 +233,25 @@ export default function MarketScanForm({ track }: MarketScanFormProps) {
                     name="job_description_url"
                     value={jobDescriptionUrl}
                     onChange={(e) => setJobDescriptionUrl(e.target.value)}
-                    placeholder="Paste a link to the posting"
+                    placeholder="https://..."
                     className={inputClasses}
                     disabled={status === "submitting" || status === "success"}
                 />
-            </div>
+                <label htmlFor="scan-jd-details" className="mt-4 block text-sm font-medium text-navy-900 mb-1.5">
+                    Paste the description or add details
+                </label>
+                <textarea
+                    id="scan-jd-details"
+                    name="job_description_details"
+                    rows={4}
+                    maxLength={JOB_DETAILS_MAX_LENGTH}
+                    value={jobDescriptionDetails}
+                    onChange={(e) => setJobDescriptionDetails(e.target.value)}
+                    placeholder="Paste the job description or write a few notes about the role, team, or must-haves."
+                    className={`${inputClasses} min-h-[6rem] resize-y`}
+                    disabled={status === "submitting" || status === "success"}
+                />
+            </fieldset>
 
             <fieldset>
                 <legend className="block text-sm font-medium text-navy-900 mb-3">Where should we send it?</legend>
