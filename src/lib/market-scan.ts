@@ -37,6 +37,13 @@ export const MARKET_SCAN_TRACKS: {
 
 export const DEFAULT_MARKET_SCAN_TRACK: MarketScanTrack = "sales";
 
+/** Shared page title/description for metadata and llms generation. */
+export const MARKET_SCAN_PAGE_META = {
+    title: "Free Market Scan for Sales and AI & Data Roles",
+    description:
+        "Tell us about the sales or AI and data role you are planning. Within 48 to 72 hours, we send you a free market scan of the talent pool. No obligation.",
+} as const;
+
 const TRACK_PARAMS = new Map<string, MarketScanTrack>([
     ["sales", "sales"],
     ["ai", "ai"],
@@ -90,12 +97,12 @@ export const TRACK_COPY: Record<
 > = {
     sales: {
         eyebrow: "Hiring sales talent?",
-        headline: "Start with a free market scan",
+        headline: "Start with a free sales market scan",
         support: "Not ready to commit to a search? Start here.",
     },
     ai: {
         eyebrow: "Hiring AI, ML, or data engineers?",
-        headline: "Start with a free market scan",
+        headline: "Start with a free AI & Data market scan",
         support: "Not ready to commit to a search? Start here.",
     },
 };
@@ -108,14 +115,15 @@ export const SCAN_COVERS = [
     "For specialized roles, how deep the pool really is, and which tradeoffs on location, comp, or requirements would widen it",
 ];
 
+/** Titles within each group are ordered junior to senior. */
 export const SALES_ROLE_GROUPS: RoleGroup[] = [
     {
         category: "SDR / BDR",
         titles: [
-            "SDR",
-            "BDR",
-            "Senior SDR",
-            "Senior BDR",
+            "Sales Development Representative (SDR)",
+            "Business Development Representative (BDR)",
+            "Senior Sales Development Representative",
+            "Senior Business Development Representative",
             "SDR / BDR Manager",
             "Head of SDR / BDR",
         ],
@@ -123,14 +131,15 @@ export const SALES_ROLE_GROUPS: RoleGroup[] = [
     {
         category: "Account Executive",
         titles: [
-            "Account Executive",
             "Junior Account Executive",
+            "SMB Account Executive",
+            "Commercial Account Executive",
             "Mid-Market Account Executive",
+            "Account Executive",
+            "Senior Account Executive",
             "Enterprise Account Executive",
             "Strategic Account Executive",
-            "Senior Account Executive",
             "Founding Account Executive",
-            "Commercial Account Executive",
         ],
     },
     {
@@ -151,6 +160,7 @@ export const SALES_ROLE_GROUPS: RoleGroup[] = [
             "Senior Sales Engineer",
             "Solutions Architect",
             "Sales Engineering Manager",
+            "Director of Sales Engineering",
         ],
     },
     {
@@ -159,6 +169,7 @@ export const SALES_ROLE_GROUPS: RoleGroup[] = [
             "Customer Success Manager",
             "Senior Customer Success Manager",
             "Customer Success Lead",
+            "Director of Customer Success",
             "Head of Customer Success",
             "VP of Customer Success",
         ],
@@ -167,7 +178,6 @@ export const SALES_ROLE_GROUPS: RoleGroup[] = [
         category: "Channel / Partnerships",
         titles: [
             "Channel Manager",
-            "Partner Manager",
             "Partnerships Manager",
             "Alliance Manager",
             "Head of Partnerships",
@@ -178,10 +188,9 @@ export const SALES_ROLE_GROUPS: RoleGroup[] = [
         category: "RevOps",
         titles: [
             "Revenue Operations Analyst",
-            "Revenue Operations Manager",
             "Sales Operations Manager",
-            "RevOps Lead",
-            "Head of RevOps",
+            "Revenue Operations Manager",
+            "Head of Revenue Operations",
             "VP of Revenue Operations",
         ],
     },
@@ -189,38 +198,42 @@ export const SALES_ROLE_GROUPS: RoleGroup[] = [
         category: "Sales Management and leadership",
         titles: [
             "Sales Manager",
+            "Head of Sales",
             "Director of Sales",
             "Senior Director of Sales",
             "VP of Sales",
             "SVP of Sales",
             "Chief Revenue Officer (CRO)",
-            "Head of Sales",
-            "GTM Leader",
         ],
     },
 ];
 
+/**
+ * Dropdown titles are singular job titles only. The on-page "Roles we recruit"
+ * list keeps the original wording separately in RECRUIT_ROLES.ai.
+ */
 export const AI_ROLE_GROUPS: RoleGroup[] = [
     {
         category: "Leadership",
         titles: [
-            "Head of AI / Chief Data Officer",
+            "Head of AI",
+            "Chief Data Officer",
             "Chief AI Officer",
-            "VP of AI",
-            "VP of Data",
+            "Head of Data",
             "Head of Machine Learning",
             "Head of Data Engineering",
             "Director of AI",
             "Director of Data Science",
             "Director of Data Engineering",
+            "VP of AI",
+            "VP of Data",
         ],
     },
     {
         category: "AI and ML engineering",
         titles: [
-            "AI Architects",
             "AI Engineer",
-            "Machine Learning Engineers and MLOps",
+            "AI Architect",
             "Machine Learning Engineer",
             "Senior Machine Learning Engineer",
             "Staff Machine Learning Engineer",
@@ -233,22 +246,21 @@ export const AI_ROLE_GROUPS: RoleGroup[] = [
     {
         category: "Data science",
         titles: [
-            "Data Scientists (NLP/LLM focus)",
             "Data Scientist",
+            "NLP / LLM Data Scientist",
             "Senior Data Scientist",
             "Staff Data Scientist",
-            "NLP Scientist",
+            "Data Science Manager",
             "Machine Learning Scientist",
         ],
     },
     {
         category: "Data engineering and infrastructure",
         titles: [
-            "Data Infrastructure and Data Engineers",
             "Data Engineer",
+            "Data Infrastructure Engineer",
             "Senior Data Engineer",
             "Staff Data Engineer",
-            "Analytics Engineers",
             "Analytics Engineer",
             "Senior Analytics Engineer",
             "Data Platform Engineer",
@@ -258,24 +270,35 @@ export const AI_ROLE_GROUPS: RoleGroup[] = [
     {
         category: "Analytics",
         titles: [
-            "Analytics Manager",
-            "Business Intelligence Engineer",
-            "BI Analyst",
             "Data Analyst",
             "Senior Data Analyst",
             "Product Analyst",
+            "BI Analyst",
+            "Business Intelligence Engineer",
+            "Analytics Manager",
         ],
     },
     {
         category: "Product",
         titles: [
-            "AI/ML Product Managers",
             "AI Product Manager",
             "ML Product Manager",
+            "AI / ML Product Manager",
             "Data Product Manager",
             "Technical Product Manager (AI / Data)",
         ],
     },
+];
+
+/** Original AI "Roles we recruit" labels → singular dropdown titles that cover them. */
+export const AI_ORIGINAL_ROLE_COVERAGE: { original: string; coveredBy: string[] }[] = [
+    { original: "Head of AI / Chief Data Officer", coveredBy: ["Head of AI", "Chief Data Officer"] },
+    { original: "AI Architects", coveredBy: ["AI Architect"] },
+    { original: "Machine Learning Engineers and MLOps", coveredBy: ["Machine Learning Engineer", "MLOps Engineer"] },
+    { original: "Data Scientists (NLP/LLM focus)", coveredBy: ["NLP / LLM Data Scientist"] },
+    { original: "Data Infrastructure and Data Engineers", coveredBy: ["Data Infrastructure Engineer", "Data Engineer"] },
+    { original: "Analytics Engineers", coveredBy: ["Analytics Engineer"] },
+    { original: "AI/ML Product Managers", coveredBy: ["AI / ML Product Manager"] },
 ];
 
 export function roleGroupsForTrack(track: MarketScanTrack): RoleGroup[] {

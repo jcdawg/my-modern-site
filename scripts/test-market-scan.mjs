@@ -16,7 +16,10 @@ const {
     RECRUIT_ROLES,
     SALES_ROLE_GROUPS,
     AI_ROLE_GROUPS,
+    AI_ORIGINAL_ROLE_COVERAGE,
     SCAN_COVERS,
+    TRACK_COPY,
+    MARKET_SCAN_PAGE_META,
 } = await import(pathToFileURL(lib).href);
 
 assert.equal(parseMarketScanTrack(undefined), "sales");
@@ -83,15 +86,40 @@ const currentAiRoles = [
     "AI/ML Product Managers",
 ];
 assert.deepEqual(RECRUIT_ROLES.ai, currentAiRoles);
-for (const title of currentAiRoles) {
-    assert.ok(
-        AI_ROLE_GROUPS.some((g) => g.titles.includes(title)),
-        "AI dropdown must keep current role: " + title
-    );
-}
 
+const aiTitles = AI_ROLE_GROUPS.flatMap((g) => g.titles);
+const salesTitles = SALES_ROLE_GROUPS.flatMap((g) => g.titles);
+
+// Dropdown options must be unique singular titles (no plural near-duplicates).
+assert.equal(new Set(aiTitles).size, aiTitles.length, "AI dropdown titles must be unique");
+for (const title of aiTitles) {
+    assert.ok(!/Engineers$|Architects$|Scientists$|Managers$/.test(title), "plural title in AI dropdown: " + title);
+    assert.ok(!title.includes(" and "), "compound list label in AI dropdown: " + title);
+}
+for (const { original, coveredBy } of AI_ORIGINAL_ROLE_COVERAGE) {
+    assert.ok(currentAiRoles.includes(original), "coverage maps a known original role: " + original);
+    for (const title of coveredBy) {
+        assert.ok(aiTitles.includes(title), original + " must be covered by dropdown title: " + title);
+    }
+}
+assert.ok(aiTitles.includes("Head of Data"));
+assert.ok(aiTitles.includes("Data Science Manager"));
+
+assert.ok(salesTitles.includes("Sales Development Representative (SDR)"));
+assert.ok(salesTitles.includes("Business Development Representative (BDR)"));
+assert.ok(salesTitles.includes("SMB Account Executive"));
+assert.ok(salesTitles.includes("Director of Sales Engineering"));
+assert.ok(salesTitles.includes("Director of Customer Success"));
+assert.ok(!salesTitles.includes("Partner Manager"));
+assert.ok(!salesTitles.includes("RevOps Lead"));
+assert.equal(new Set(salesTitles).size, salesTitles.length, "Sales dropdown titles must be unique");
+
+assert.match(TRACK_COPY.sales.headline, /sales market scan/i);
+assert.match(TRACK_COPY.ai.headline, /AI & Data market scan/);
+assert.ok(MARKET_SCAN_PAGE_META.title.includes("Sales"));
+assert.ok(!MARKET_SCAN_PAGE_META.title.includes("AI, ML"));
 assert.ok(SALES_ROLE_GROUPS.some((g) => g.category.includes("Sales Management")));
-assert.ok(SALES_ROLE_GROUPS.flatMap((g) => g.titles).includes("CRO") || SALES_ROLE_GROUPS.flatMap((g) => g.titles).some((t) => t.includes("CRO")));
+assert.ok(salesTitles.some((t) => t.includes("CRO")));
 assert.ok(SCAN_COVERS.length >= 4);
 
 console.log("market-scan: track, role, and payload cases passed");

@@ -1,42 +1,27 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useState, useSyncExternalStore } from "react";
+import { useCallback, useState } from "react";
 import { Check, ArrowRight } from "lucide-react";
 import {
-    DEFAULT_MARKET_SCAN_TRACK,
     MARKET_SCAN_TRACKS,
     RECRUIT_ROLES,
     SCAN_COVERS,
     TRACK_COPY,
-    parseMarketScanTrack,
     type MarketScanTrack,
 } from "@/lib/market-scan";
 import MarketScanForm from "./MarketScanForm";
 
-const noopSubscribe = () => () => {};
+type MarketScanClientProps = {
+    /** Server-resolved track from ?track= so deep links paint correctly with no flash. */
+    initialTrack: MarketScanTrack;
+};
 
-/** Client-only flag so SSR and first paint stay on Sales (static HTML / clean hydrate). */
-function useHasMounted(): boolean {
-    return useSyncExternalStore(
-        noopSubscribe,
-        () => true,
-        () => false
-    );
-}
-
-function readTrackFromLocation(): MarketScanTrack {
-    if (typeof window === "undefined") return DEFAULT_MARKET_SCAN_TRACK;
-    return parseMarketScanTrack(new URLSearchParams(window.location.search).get("track"));
-}
-
-export default function MarketScanClient() {
-    const mounted = useHasMounted();
-    const [override, setOverride] = useState<MarketScanTrack | null>(null);
-    const track = override ?? (mounted ? readTrackFromLocation() : DEFAULT_MARKET_SCAN_TRACK);
+export default function MarketScanClient({ initialTrack }: MarketScanClientProps) {
+    const [track, setTrack] = useState<MarketScanTrack>(initialTrack);
 
     const selectTrack = useCallback((next: MarketScanTrack) => {
-        setOverride(next);
+        setTrack(next);
         const url = new URL(window.location.href);
         url.searchParams.set("track", next);
         window.history.replaceState(window.history.state, "", `${url.pathname}?${url.searchParams.toString()}`);

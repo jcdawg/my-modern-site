@@ -59,9 +59,23 @@ function readSitemapPaths() {
     });
 }
 
+// Pages that read searchParams are dynamic and may lack prerendered HTML.
+// Keep title/description in sync with MARKET_SCAN_PAGE_META in src/lib/market-scan.ts.
+const META_FALLBACKS = {
+    "/market-scan": {
+        title: "Free Market Scan for Sales and AI & Data Roles",
+        description:
+            "Tell us about the sales or AI and data role you are planning. Within 48 to 72 hours, we send you a free market scan of the talent pool. No obligation.",
+    },
+};
+
 function pageInfo(path) {
     const file = join(BUILD_DIR, path === "/" ? "index.html" : `${path.slice(1)}.html`);
-    if (!existsSync(file)) throw new Error(`No prerendered HTML for ${path} (${file}). Run npm run build first.`);
+    if (!existsSync(file)) {
+        const fallback = META_FALLBACKS[path];
+        if (fallback) return { path, ...fallback };
+        throw new Error(`No prerendered HTML for ${path} (${file}). Run npm run build first.`);
+    }
     const html = readFileSync(file, "utf8");
     let title = decode(html.match(/<title>(.*?)<\/title>/s)?.[1] ?? path).replace(/ \| The Kas Group$/, "");
     if (path === "/") title = "Home";

@@ -283,14 +283,14 @@ export default function MarketScanForm({ track }: MarketScanFormProps) {
                         <button
                             type="submit"
                             disabled={status === "submitting"}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover hover:scale-[1.02] transition-all shadow-lg shadow-blue-accent/20 disabled:opacity-60 disabled:pointer-events-none cursor-pointer"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 whitespace-nowrap px-5 py-4 sm:px-8 bg-blue-accent text-white text-sm sm:text-base font-bold rounded-full hover:bg-blue-hover hover:scale-[1.02] transition-all shadow-lg shadow-blue-accent/20 disabled:opacity-60 disabled:pointer-events-none cursor-pointer"
                         >
                             {status === "submitting" ? (
                                 "Sending…"
                             ) : (
                                 <>
                                     Request my free market scan
-                                    <Send className="h-5 w-5" />
+                                    <Send className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" />
                                 </>
                             )}
                         </button>
