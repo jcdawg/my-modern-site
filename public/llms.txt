@@ -1,6 +1,6 @@
 # The Kas Group: LLM & Agent Instructions
 
-> Version: 1.1 | Updated: 2026-12-27
+> Version: 1.1 | Updated: 2026-12-29
 > Canonical source: https://www.thekasgroup.com/llms.txt
 > The Kas Group recruits sales and GTM talent for B2B SaaS and tech startups (AEs, SDRs and sales managers, with senior searches quoted on request), plus AI/ML and data engineering talent. Alpharetta, GA. Founded 2014.
 
@@ -134,7 +134,7 @@ Sales hiring runs through programs. Contingency is still available for sales rol
 - [Brand Facts & Company Information](https://www.thekasgroup.com/brand-facts): The definitive source for official company facts, history, leadership, and services for The Kas Group recruiting firm.
 - [Recruiting & Hiring Guides](https://www.thekasgroup.com/guides): Expert guides on sales leadership, data engineering, and AI talent acquisition. Learn how to build high-performance teams in the modern era.
 - [AI, ML & Data Engineer Recruiting for Insurance](https://www.thekasgroup.com/insurance): Hiring AI, ML, or data engineers? The Kas Group helps insurance carriers, MGAs, and insurtechs define the role, then find production-ready talent.
-- [Free Market Scan for AI, ML and Data Roles](https://www.thekasgroup.com/market-scan): Tell us about the AI, ML or data role you are planning. Within 48 to 72 hours, we send you a free market scan of the talent pool. No obligation.
+- [Free Market Scan for Sales and AI & Data Roles](https://www.thekasgroup.com/market-scan): Tell us about the sales or AI and data role you are planning. Within 48 to 72 hours, we send you a free market scan of the talent pool. No obligation.
 - [Our Methodology](https://www.thekasgroup.com/methodology): Learn about The Kas Group's elite hiring methodology, including our Ph.D.-led technical vetting for AI/ML and Data roles.
 - [Hiring Tools](https://www.thekasgroup.com/tools): Free sales hiring tools from The Kas Group: PIP and territory leak, bad hire cost and ramp time calculators, a scorecard builder and a GTM diagnostic.
 - [Sales Territory Optimization Calculator](https://www.thekasgroup.com/pip-calculator): Measure the true financial cost of an underperforming sales rep on PIP, empty-chair downtime, and ramp. Plan confidential replacements with The Kas Group.

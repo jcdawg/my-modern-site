@@ -1,0 +1,341 @@
+/**
+ * Market scan page: Sales vs AI & Data tracks, role lists, and form payload helpers.
+ * Keep copy free of em dashes and en dashes.
+ */
+
+import type { ContactTopic } from "@/lib/contact-presets";
+
+export type MarketScanTrack = "sales" | "ai";
+
+export type WorkArrangement = "Remote" | "Hybrid" | "On-site";
+
+export type RoleGroup = {
+    category: string;
+    titles: string[];
+};
+
+export type MarketScanRequestInput = {
+    track: MarketScanTrack;
+    selectedRole: string;
+    customRole: string;
+    workArrangement: WorkArrangement | "";
+    city: string;
+    jobDescriptionUrl: string;
+    name: string;
+    email: string;
+};
+
+export const MARKET_SCAN_TRACKS: {
+    id: MarketScanTrack;
+    label: string;
+    topic: ContactTopic;
+    topicLabel: string;
+}[] = [
+    { id: "sales", label: "Sales", topic: "Hiring", topicLabel: "sales hiring" },
+    { id: "ai", label: "AI & Data", topic: "Hiring AI/Technical", topicLabel: "AI / data / technical" },
+];
+
+export const DEFAULT_MARKET_SCAN_TRACK: MarketScanTrack = "sales";
+
+const TRACK_PARAMS = new Map<string, MarketScanTrack>([
+    ["sales", "sales"],
+    ["ai", "ai"],
+    ["data", "ai"],
+    ["technical", "ai"],
+]);
+
+export function parseMarketScanTrack(raw: string | null | undefined): MarketScanTrack {
+    const key = (raw ?? "").trim().toLowerCase().slice(0, 32);
+    return TRACK_PARAMS.get(key) ?? DEFAULT_MARKET_SCAN_TRACK;
+}
+
+export function marketScanTrackHref(track: MarketScanTrack): string {
+    return `/market-scan?track=${track}`;
+}
+
+export function trackTopic(track: MarketScanTrack): ContactTopic {
+    return MARKET_SCAN_TRACKS.find((t) => t.id === track)!.topic;
+}
+
+export function trackLabel(track: MarketScanTrack): string {
+    return MARKET_SCAN_TRACKS.find((t) => t.id === track)!.label;
+}
+
+/** Short "Roles we recruit" lists shown on the page (not the full form dropdown). */
+export const RECRUIT_ROLES: Record<MarketScanTrack, string[]> = {
+    sales: [
+        "SDR / BDR",
+        "Account Executives (all levels)",
+        "Account Managers",
+        "Sales Engineers",
+        "Customer Success",
+        "Channel / Partnerships",
+        "RevOps",
+        "Sales Manager, Director, VP of Sales, CRO",
+    ],
+    ai: [
+        "Head of AI / Chief Data Officer",
+        "AI Architects",
+        "Machine Learning Engineers and MLOps",
+        "Data Scientists (NLP/LLM focus)",
+        "Data Infrastructure and Data Engineers",
+        "Analytics Engineers",
+        "AI/ML Product Managers",
+    ],
+};
+
+export const TRACK_COPY: Record<
+    MarketScanTrack,
+    { eyebrow: string; headline: string; support: string }
+> = {
+    sales: {
+        eyebrow: "Hiring sales talent?",
+        headline: "Start with a free market scan",
+        support: "Not ready to commit to a search? Start here.",
+    },
+    ai: {
+        eyebrow: "Hiring AI, ML, or data engineers?",
+        headline: "Start with a free market scan",
+        support: "Not ready to commit to a search? Start here.",
+    },
+};
+
+/** Deliverables already promised on the page. Do not invent new ones. */
+export const SCAN_COVERS = [
+    "What the talent pool looks like for that role",
+    "Where the people you want are working now",
+    "What it will take to attract them",
+    "For specialized roles, how deep the pool really is, and which tradeoffs on location, comp, or requirements would widen it",
+];
+
+export const SALES_ROLE_GROUPS: RoleGroup[] = [
+    {
+        category: "SDR / BDR",
+        titles: [
+            "SDR",
+            "BDR",
+            "Senior SDR",
+            "Senior BDR",
+            "SDR / BDR Manager",
+            "Head of SDR / BDR",
+        ],
+    },
+    {
+        category: "Account Executive",
+        titles: [
+            "Account Executive",
+            "Junior Account Executive",
+            "Mid-Market Account Executive",
+            "Enterprise Account Executive",
+            "Strategic Account Executive",
+            "Senior Account Executive",
+            "Founding Account Executive",
+            "Commercial Account Executive",
+        ],
+    },
+    {
+        category: "Account Management",
+        titles: [
+            "Account Manager",
+            "Senior Account Manager",
+            "Strategic Account Manager",
+            "Enterprise Account Manager",
+            "Client Partner",
+        ],
+    },
+    {
+        category: "Sales Engineering",
+        titles: [
+            "Sales Engineer",
+            "Solutions Engineer",
+            "Senior Sales Engineer",
+            "Solutions Architect",
+            "Sales Engineering Manager",
+        ],
+    },
+    {
+        category: "Customer Success",
+        titles: [
+            "Customer Success Manager",
+            "Senior Customer Success Manager",
+            "Customer Success Lead",
+            "Head of Customer Success",
+            "VP of Customer Success",
+        ],
+    },
+    {
+        category: "Channel / Partnerships",
+        titles: [
+            "Channel Manager",
+            "Partner Manager",
+            "Partnerships Manager",
+            "Alliance Manager",
+            "Head of Partnerships",
+            "VP of Partnerships",
+        ],
+    },
+    {
+        category: "RevOps",
+        titles: [
+            "Revenue Operations Analyst",
+            "Revenue Operations Manager",
+            "Sales Operations Manager",
+            "RevOps Lead",
+            "Head of RevOps",
+            "VP of Revenue Operations",
+        ],
+    },
+    {
+        category: "Sales Management and leadership",
+        titles: [
+            "Sales Manager",
+            "Director of Sales",
+            "Senior Director of Sales",
+            "VP of Sales",
+            "SVP of Sales",
+            "Chief Revenue Officer (CRO)",
+            "Head of Sales",
+            "GTM Leader",
+        ],
+    },
+];
+
+export const AI_ROLE_GROUPS: RoleGroup[] = [
+    {
+        category: "Leadership",
+        titles: [
+            "Head of AI / Chief Data Officer",
+            "Chief AI Officer",
+            "VP of AI",
+            "VP of Data",
+            "Head of Machine Learning",
+            "Head of Data Engineering",
+            "Director of AI",
+            "Director of Data Science",
+            "Director of Data Engineering",
+        ],
+    },
+    {
+        category: "AI and ML engineering",
+        titles: [
+            "AI Architects",
+            "AI Engineer",
+            "Machine Learning Engineers and MLOps",
+            "Machine Learning Engineer",
+            "Senior Machine Learning Engineer",
+            "Staff Machine Learning Engineer",
+            "MLOps Engineer",
+            "LLM Engineer",
+            "Applied Scientist",
+            "Research Engineer",
+        ],
+    },
+    {
+        category: "Data science",
+        titles: [
+            "Data Scientists (NLP/LLM focus)",
+            "Data Scientist",
+            "Senior Data Scientist",
+            "Staff Data Scientist",
+            "NLP Scientist",
+            "Machine Learning Scientist",
+        ],
+    },
+    {
+        category: "Data engineering and infrastructure",
+        titles: [
+            "Data Infrastructure and Data Engineers",
+            "Data Engineer",
+            "Senior Data Engineer",
+            "Staff Data Engineer",
+            "Analytics Engineers",
+            "Analytics Engineer",
+            "Senior Analytics Engineer",
+            "Data Platform Engineer",
+            "Data Architect",
+        ],
+    },
+    {
+        category: "Analytics",
+        titles: [
+            "Analytics Manager",
+            "Business Intelligence Engineer",
+            "BI Analyst",
+            "Data Analyst",
+            "Senior Data Analyst",
+            "Product Analyst",
+        ],
+    },
+    {
+        category: "Product",
+        titles: [
+            "AI/ML Product Managers",
+            "AI Product Manager",
+            "ML Product Manager",
+            "Data Product Manager",
+            "Technical Product Manager (AI / Data)",
+        ],
+    },
+];
+
+export function roleGroupsForTrack(track: MarketScanTrack): RoleGroup[] {
+    return track === "sales" ? SALES_ROLE_GROUPS : AI_ROLE_GROUPS;
+}
+
+/** Resolved role title: custom title wins when present, else the dropdown pick. */
+export function resolveRoleTitle(selectedRole: string, customRole: string): string {
+    const custom = customRole.trim();
+    if (custom) return custom;
+    return selectedRole.trim();
+}
+
+export function hasRoleSelection(selectedRole: string, customRole: string): boolean {
+    return Boolean(resolveRoleTitle(selectedRole, customRole));
+}
+
+/**
+ * Build the Formspree / mailto payload. Omits city when Remote so a stale value
+ * never ships. Includes every field the page collects, plus topic + Free market scan tag.
+ */
+export function buildMarketScanPayload(input: MarketScanRequestInput): Record<string, string> {
+    const track = trackLabel(input.track);
+    const topic = trackTopic(input.track);
+    const role = resolveRoleTitle(input.selectedRole, input.customRole);
+    const custom = input.customRole.trim();
+    const arrangement = input.workArrangement;
+    const city =
+        arrangement === "Hybrid" || arrangement === "On-site" ? input.city.trim() : "";
+    const jobUrl = input.jobDescriptionUrl.trim();
+
+    const messageLines = [
+        `Track: ${track}`,
+        `Role: ${role}`,
+        custom && custom !== role ? `Custom role note: ${custom}` : "",
+        input.selectedRole.trim() && custom
+            ? `List selection (overridden by custom): ${input.selectedRole.trim()}`
+            : "",
+        `Work arrangement: ${arrangement}`,
+        city ? `City: ${city}` : "",
+        jobUrl ? `Job description URL: ${jobUrl}` : "",
+    ].filter(Boolean);
+
+    const payload: Record<string, string> = {
+        name: input.name.trim(),
+        email: input.email.trim(),
+        topic,
+        request: "Free market scan",
+        track,
+        role,
+        role_from_list: input.selectedRole.trim(),
+        role_custom: custom,
+        work_arrangement: arrangement,
+        message: messageLines.join("\n"),
+        _subject: `[Website] Free market scan - ${input.name.trim()}`,
+        _replyto: input.email.trim(),
+    };
+
+    if (city) payload.city = city;
+    if (jobUrl) payload.job_description_url = jobUrl;
+
+    return payload;
+}
