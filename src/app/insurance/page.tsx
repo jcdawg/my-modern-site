@@ -59,6 +59,17 @@ function ScanButton({ label }: { label: string }) {
     );
 }
 
+function GuideButton({ tone }: { tone: "dark" | "light" }) {
+    const toneClasses = tone === "dark"
+        ? "border-white/40 text-white hover:bg-white/10"
+        : "border-navy-900 text-navy-900 hover:bg-navy-900 hover:text-white";
+    return (
+        <Link href="/guides/hiring-ai-data-engineers-insurance" className={"inline-flex items-center gap-2 rounded-md border px-6 py-3 text-sm font-semibold transition-colors " + toneClasses}>
+            Read the insurance hiring guide <ArrowRight className="h-4 w-4" />
+        </Link>
+    );
+}
+
 export default function InsuranceAIRecruiting() {
     const faqSchema = {
         "@context": "https://schema.org",
@@ -80,7 +91,7 @@ export default function InsuranceAIRecruiting() {
                     <p className="mt-6 text-lg leading-8 text-grey-200">
                         The Kas Group helps insurance carriers, MGAs, and insurtechs hire AI engineers, machine learning engineers, data engineers, and analytics engineers. We work with you before and during the search, and every candidate is personally vetted by Derek Norton, PhD in Statistics.
                     </p>
-                    <div className="mt-10"><ScanButton label="Get a free market scan" /></div>
+                    <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row"><ScanButton label="Get a free market scan" /><GuideButton tone="dark" /></div>
                 </div>
             </div>
 
@@ -202,7 +213,7 @@ export default function InsuranceAIRecruiting() {
                     <p className="mt-6 text-lg text-grey-200">Not ready to commit to a search? Start here.</p>
                     <p className="mt-4 text-grey-300 leading-relaxed">Tell us about the role you are thinking about. Within 48 to 72 hours, we will send you a free market scan: what the talent pool looks like for that role, where the people you want are working now, and what it will take to attract them. For specialized roles, the scan also shows how deep the pool really is, and which tradeoffs on location, comp, or requirements would widen it.</p>
                     <p className="mt-4 text-grey-300">It is free, with no obligation. It is a good way to see how we think before you decide anything.</p>
-                    <div className="mt-10"><ScanButton label="Request my free market scan" /></div>
+                    <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row"><ScanButton label="Request my free market scan" /><GuideButton tone="dark" /></div>
                 </div>
             </section>
 
@@ -224,7 +235,10 @@ export default function InsuranceAIRecruiting() {
                     <p className="mt-4 text-grey-600">If you are planning an AI, ML, or data hire, we would be glad to help you get clear on the role and find people who can do the work.</p>
                     <p className="mt-4 text-grey-600">Not sure which role comes first? Read our <Link href="/guides/hiring-ai-data-engineers-insurance" className="text-blue-accent hover:underline">guide to hiring AI, ML and data engineers for insurance</Link>.</p>
                     <div className="mt-8 flex flex-col items-center gap-4">
-                        <ScanButton label="Get a free market scan" />
+                        <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
+                            <ScanButton label="Get a free market scan" />
+                            <GuideButton tone="light" />
+                        </div>
                         <a href="mailto:chris@thekasgroup.com" className="text-sm font-semibold text-navy-900 hover:text-blue-accent transition-colors">Or email chris@thekasgroup.com</a>
                     </div>
                 </div>

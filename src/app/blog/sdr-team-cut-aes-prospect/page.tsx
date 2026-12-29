@@ -183,12 +183,15 @@ export default function SdrTeamCutAesProspectPost() {
                     <div className="mt-12 rounded-2xl bg-navy-900 p-8 text-center not-prose">
                         <h3 className="text-xl font-bold text-white mb-3">Hiring AEs without an SDR team?</h3>
                         <p className="text-grey-300 text-sm mb-6 max-w-md mx-auto">Email me the seat, the quota and how pipeline gets built today. You get a straight read on the AE profile that can carry it.</p>
-                        <a
-                            href="mailto:chris@thekasgroup.com"
-                            className="inline-block rounded-md bg-blue-accent px-6 py-3 text-sm font-semibold text-white hover:bg-blue-hover transition-colors"
-                        >
-                            Email chris@thekasgroup.com
-                        </a>
+                        <div className="relative z-10 inline-flex flex-col items-center gap-3">
+                            <Link
+                                href="/contact#contact-form"
+                                className="inline-block rounded-md bg-blue-accent px-6 py-3 text-sm font-semibold text-white hover:bg-blue-hover transition-colors"
+                            >
+                                Schedule a consultation
+                            </Link>
+                            <a href="mailto:chris@thekasgroup.com" className="text-sm font-semibold text-white underline underline-offset-2 hover:text-grey-200 transition-colors">Or email chris@thekasgroup.com</a>
+                        </div>
                     </div>
 
                     <h2 className="text-2xl font-bold text-navy-900 pt-4">Frequently Asked Questions</h2>

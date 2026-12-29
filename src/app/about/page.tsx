@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ContactBand from "@/components/ContactBand";
 import { pageMetadata } from "@/lib/seo";
 
 
@@ -84,7 +85,7 @@ export default function About() {
                         </ul>
                         <div className="mt-8 relative z-10">
                             <Link
-                                href="/recruit/sales"
+                                href="/programs"
                                 className="inline-block rounded-md bg-white px-6 py-3 text-sm font-semibold text-navy-900 shadow-sm hover:bg-grey-100"
                             >
                                 View Our Services
@@ -144,6 +145,7 @@ export default function About() {
                     </div>
                 </div>
             </section>
+            <ContactBand />
         </div>
     );
 }

@@ -365,9 +365,15 @@ export default function FractionalRecruitingForStartups() {
                             Email chris@thekasgroup.com with your stage, the sales seats you plan to hire in the next two quarters, and target OTE. You get a straight answer: Kas Seat, a single Kas Milestone Search, or wait.
                         </p>
                         <div className="flex justify-center">
-                            <a href="mailto:chris@thekasgroup.com" className="inline-flex items-center justify-center rounded-full bg-blue-accent px-8 py-4 font-bold text-white hover:bg-blue-hover transition-all">
-                                Email chris@thekasgroup.com
-                            </a>
+                            <div className="relative z-10 inline-flex flex-col items-center gap-3">
+                                <Link
+                                    href="/contact?topic=fractional#contact-form"
+                                    className="inline-flex items-center justify-center rounded-full bg-blue-accent px-8 py-4 font-bold text-white hover:bg-blue-hover transition-all"
+                                >
+                                    Schedule a consultation
+                                </Link>
+                                <a href="mailto:chris@thekasgroup.com" className="text-sm font-semibold text-white underline underline-offset-2 hover:text-grey-200 transition-colors">Or email chris@thekasgroup.com</a>
+                            </div>
                         </div>
                     </div>
 

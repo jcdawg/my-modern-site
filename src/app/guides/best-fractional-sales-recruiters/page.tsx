@@ -359,13 +359,16 @@ export default function BestFractionalSalesRecruiters() {
                         <p className="text-grey-400 mb-8 max-w-lg mx-auto relative z-10">
                             Email chris@thekasgroup.com with your open GTM seats and stage. You get a straight answer on Kas Seat, Milestone Search or wait.
                         </p>
-                        <a
-                            href="mailto:chris@thekasgroup.com"
-                            className="inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all relative z-10"
-                        >
-                            Email chris@thekasgroup.com
-                            <ChevronRight className="h-5 w-5" />
-                        </a>
+                        <div className="relative z-10 inline-flex flex-col items-center gap-3">
+                            <Link
+                                href="/contact?topic=fractional#contact-form"
+                                className="inline-flex items-center gap-2 px-8 py-4 bg-blue-accent text-white font-bold rounded-full hover:bg-blue-hover transition-all relative z-10"
+                            >
+                                Schedule a consultation
+                                <ChevronRight className="h-5 w-5" />
+                            </Link>
+                            <a href="mailto:chris@thekasgroup.com" className="text-sm font-semibold text-white underline underline-offset-2 hover:text-grey-200 transition-colors">Or email chris@thekasgroup.com</a>
+                        </div>
                     </div>
                 </div>
             </section>

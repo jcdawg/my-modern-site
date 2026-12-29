@@ -63,6 +63,9 @@ export default function Header() {
                                 <Link href="/recruit/ai" className="block px-4 py-2 text-sm text-gray-700 hover:bg-grey-50 hover:text-blue-accent">
                                     Data & AI Recruiting
                                 </Link>
+                                <Link href="/insurance" className="block px-4 py-2 text-sm text-gray-700 hover:bg-grey-50 hover:text-blue-accent">
+                                    AI & Data for Insurance
+                                </Link>
                             </div>
                         </div>
                     </div>
@@ -155,6 +158,13 @@ export default function Header() {
                                 className="block rounded-md pl-6 px-3 py-2 text-base font-medium text-navy-600 hover:bg-grey-50 hover:text-blue-accent"
                             >
                                 Data & AI Recruiting
+                            </Link>
+                            <Link
+                                href="/insurance"
+                                onClick={() => setIsOpen(false)}
+                                className="block rounded-md pl-6 px-3 py-2 text-base font-medium text-navy-600 hover:bg-grey-50 hover:text-blue-accent"
+                            >
+                                AI & Data for Insurance
                             </Link>
 
                             <div className="px-3 py-2 pt-4 text-base font-medium text-navy-900">Guides</div>

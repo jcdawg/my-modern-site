@@ -1,5 +1,6 @@
 "use client";
 
+import TalkThroughResults from "@/components/TalkThroughResults";
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Calculator, Clock, TrendingDown, Users, Target } from "lucide-react";
@@ -321,7 +322,7 @@ export default function RampTimeCalculatorClient({ children }: { children?: Reac
               />
               <EmailResultsForm
                 tool="ramp-time-calculator"
-                className="mb-8"
+                className="mb-4"
                 getSummary={() =>
                   rampSummaryText({
                     scenarioLabel: SCENARIOS[scenario].label,
@@ -336,6 +337,9 @@ export default function RampTimeCalculatorClient({ children }: { children?: Reac
                   })
                 }
               />
+              <div className="mb-8">
+                <TalkThroughResults />
+              </div>
             </div>
           </div>
         </div>

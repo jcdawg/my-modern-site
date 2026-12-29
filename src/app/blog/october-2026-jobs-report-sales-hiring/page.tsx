@@ -189,12 +189,15 @@ export default function October2026JobsReportSalesHiringPost() {
                             </Link>
                             , or email me the seat.
                         </p>
-                        <a
-                            href="mailto:chris@thekasgroup.com"
-                            className="inline-block rounded-md bg-blue-accent px-6 py-3 text-sm font-semibold text-white hover:bg-blue-hover transition-colors"
-                        >
-                            Email chris@thekasgroup.com
-                        </a>
+                        <div className="relative z-10 inline-flex flex-col items-center gap-3">
+                            <Link
+                                href="/contact#contact-form"
+                                className="inline-block rounded-md bg-blue-accent px-6 py-3 text-sm font-semibold text-white hover:bg-blue-hover transition-colors"
+                            >
+                                Schedule a consultation
+                            </Link>
+                            <a href="mailto:chris@thekasgroup.com" className="text-sm font-semibold text-white underline underline-offset-2 hover:text-grey-200 transition-colors">Or email chris@thekasgroup.com</a>
+                        </div>
                     </div>
 
                     <h2 className="text-2xl font-bold text-navy-900 pt-4">Frequently Asked Questions</h2>

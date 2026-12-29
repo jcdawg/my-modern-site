@@ -348,9 +348,15 @@ export default function FractionalRecruitingGuide() {
                         <h2 className="text-3xl font-bold">Want to know if fractional recruiting fits your seats?</h2>
                         <p className="text-grey-300 text-lg leading-relaxed max-w-2xl mx-auto">Email Chris. Send your stage, open roles and target OTE. You get a straight answer: Kas Seat, Kas Milestone Search, Kas Directed Pursuit, or a specialist quote for leadership.</p>
                         <div className="flex justify-center">
-                            <a href="mailto:chris@thekasgroup.com" className="inline-flex items-center justify-center rounded-full bg-blue-accent px-8 py-4 font-bold text-white hover:bg-blue-hover transition-all">
-                                Email chris@thekasgroup.com
-                            </a>
+                            <div className="relative z-10 inline-flex flex-col items-center gap-3">
+                                <Link
+                                    href="/contact?topic=fractional#contact-form"
+                                    className="inline-flex items-center justify-center rounded-full bg-blue-accent px-8 py-4 font-bold text-white hover:bg-blue-hover transition-all"
+                                >
+                                    Schedule a consultation
+                                </Link>
+                                <a href="mailto:chris@thekasgroup.com" className="text-sm font-semibold text-white underline underline-offset-2 hover:text-grey-200 transition-colors">Or email chris@thekasgroup.com</a>
+                            </div>
                         </div>
                     </div>
 

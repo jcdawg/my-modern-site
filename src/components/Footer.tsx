@@ -41,6 +41,11 @@ export default function Footer() {
                                     Data & AI Recruiting
                                 </Link>
                             </li>
+                            <li>
+                                <Link href="/insurance" className="text-base text-grey-200 hover:text-white transition-colors">
+                                    AI & Data for Insurance
+                                </Link>
+                            </li>
                         </ul>
                     </div>
 
@@ -157,8 +162,8 @@ export default function Footer() {
                                 </Link>
                             </li>
                             <li>
-                                <Link href="https://twitter.com" target="_blank" className="text-grey-400 hover:text-white transition-colors">
-                                    <span className="sr-only">Twitter</span>
+                                <Link href="https://x.com/1chrisstinson" target="_blank" className="text-grey-400 hover:text-white transition-colors">
+                                    <span className="sr-only">X</span>
                                     <Twitter className="h-6 w-6" />
                                 </Link>
                             </li>

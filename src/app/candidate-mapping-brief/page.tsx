@@ -1,5 +1,6 @@
 "use client";
 
+import ContactBand from "@/components/ContactBand";
 import { useState } from "react";
 import Link from "next/link";
 import { 
@@ -406,6 +407,9 @@ export default function ShortlistMatrix() {
             </Link>
           </div>
         </footer>
+      </div>
+      <div className="print:hidden">
+        <ContactBand />
       </div>
     </div>
   );
