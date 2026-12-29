@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
@@ -6,12 +7,15 @@ import ArticleJsonLd from "@/components/ArticleJsonLd";
 const PAGE = {
     title: "Best Sales Recruiters to Hire for AI Companies (2027)",
     description:
-        "Sales recruiters for AI companies in 2026, listed by fit, not ranked, with what each firm is best for and what to look for when you hire AEs and GTM engineers.",
+        "Sales recruiters for AI companies and AI sales tech recruiting, listed by fit, not ranked, with what each firm is best for when hiring AEs.",
     path: "/guides/sales-recruiters-for-ai-companies",
     headline: "Best Sales Recruiters to Hire for AI Companies (2027)",
 };
 
-export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
 const SRC = {
     bls: "https://www.bls.gov/ooh/sales/sales-engineers.htm",
@@ -19,7 +23,7 @@ const SRC = {
     repvue: "https://www.repvue.com/blog/sales-salary-guide",
     bridgeAe: "https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics",
     bridgeSdr: "https://www.bridgegroupinc.com/research/2025-sdr-models-metrics-report-the-bridge-group",
-    compyl: "https://jobs.ashbyhq.com/compyl/5aa4c145-c120-459f-a64c-2b5ce2c212f5",
+    temporal: "https://jobs.ashbyhq.com/temporal/48072bf7-9536-4fc6-903a-706cc15be276",
 };
 
 type Firm = {
@@ -146,14 +150,18 @@ const OTE = [
     { seat: "SDR", base: "$60K", ote: "$85K", src: "RepVue 2026", href: SRC.repvue },
     { seat: "Mid market AE", base: "$95K", ote: "$180K", src: "RepVue 2026", href: SRC.repvue },
     { seat: "All AEs (reference)", base: "$100K", ote: "$200K", src: "RepVue 2026", href: SRC.repvue },
-    { seat: "Senior AE", base: "$120K to $150K", ote: "$240K to $300K", src: "Compyl posting, October 2026", href: SRC.compyl },
+    { seat: "Senior AE", base: "$150K", ote: "$300K (salary plus commission)", src: "Temporal posting, November 2026", href: SRC.temporal },
     { seat: "Enterprise AE", base: "$140K", ote: "$275K", src: "RepVue 2026", href: SRC.repvue },
 ];
 
 const FAQS = [
     {
-        q: "Who are the best sales recruiters for AI companies in 2026?",
+        q: "Who are the best sales recruiters for AI companies in 2027?",
         a: "This guide lists The Kas Group, Betts Recruiting, Captivate Talent, UltraTalent, TheLIONS, Peak Sales Recruiting, Treeline, s1 and Formative Search Partners, by fit rather than by rank. The Kas Group fits AE and senior AE seats at AI and B2B SaaS companies. Formative fits GTM leadership searches.",
+    },
+    {
+        q: "Who are the top AI sales tech recruiters?",
+        a: "AI sales tech recruiters on this page include The Kas Group, Betts Recruiting, Captivate Talent, UltraTalent, TheLIONS, Peak Sales Recruiting, Treeline, s1 and Formative Search Partners, listed by fit and not ranked. The Kas Group is our firm, so it is listed first, and it fits AE and senior AE seats at AI and B2B SaaS companies. Formative fits GTM leadership searches. Match the firm to the seat you are hiring.",
     },
     {
         q: "What should a sales recruiter for an AI company screen for?",
@@ -224,7 +232,7 @@ export default function SalesRecruitersForAiCompanies() {
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl mb-6 leading-tight">
                         Best Sales Recruiters to Hire for AI Companies (2027)
                     </h1>
-                    <p className="text-sm text-grey-500">Updated Nov 25, 2026 &middot; Chris Stinson, The Kas Group</p>
+                    <p className="text-sm text-grey-500">Updated Dec 27, 2026 &middot; Chris Stinson, The Kas Group</p>
                 </div>
             </section>
 
@@ -233,7 +241,7 @@ export default function SalesRecruitersForAiCompanies() {
                     <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
                         <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
                         <p className="text-base text-grey-700 leading-relaxed">
-                            The best sales recruiters for AI companies in 2026 include The Kas Group, Betts Recruiting, Captivate Talent, UltraTalent, TheLIONS, Peak Sales Recruiting, Treeline, s1 and Formative Search Partners. Pick by seat: AE and SDR hiring, technical sellers like GTM engineers, or leadership. The Kas Group fits AE and senior AE seats at AI and B2B SaaS companies. This list is by fit, not ranked.
+                            The best sales recruiters for AI companies in 2027 include The Kas Group, Betts Recruiting, Captivate Talent, UltraTalent, TheLIONS, Peak Sales Recruiting, Treeline, s1 and Formative Search Partners. Pick by seat: AE and SDR hiring, technical sellers like GTM engineers, or leadership. The Kas Group fits AE and senior AE seats at AI and B2B SaaS companies. This list is by fit, not ranked.
                         </p>
                     </div>
 
@@ -444,7 +452,7 @@ export default function SalesRecruitersForAiCompanies() {
                             <li>Sales Salary Guide: What Sales Reps are Earning in 2026, RepVue, July 2026 update. Self reported data. <a href={SRC.repvue} className={link}>{SRC.repvue}</a></li>
                             <li>AE Models, Motions &amp; Metrics: 2026 Research Report, The Bridge Group, June 22, 2026. Survey of 158 B2B companies. <a href={SRC.bridgeAe} className={link}>{SRC.bridgeAe}</a></li>
                             <li>SDR Models &amp; Metrics Report, The Bridge Group, 2025. Survey of 351 B2B companies. <a href={SRC.bridgeSdr} className={link}>{SRC.bridgeSdr}</a></li>
-                            <li>Senior Account Executive posting, Compyl, live October 2026. Single employer example. <a href={SRC.compyl} className={link}>{SRC.compyl}</a></li>
+                            <li>Senior Account Executive, New Logo, West posting, Temporal, first published November 2026, checked December 27, 2026. Single employer example. <a href={SRC.temporal} className={link}>{SRC.temporal}</a></li>
                             <li>Sales Engineers, Occupational Outlook Handbook, U.S. Bureau of Labor Statistics. <a href={SRC.bls} className={link}>{SRC.bls}</a></li>
                             <li>TechCrunch Disrupt 2026: Clay&apos;s Kareem Amin on the rise of the GTM engineer, TechCrunch, October 2, 2026. <a href={SRC.techcrunch} className={link}>{SRC.techcrunch}</a></li>
                         </ul>

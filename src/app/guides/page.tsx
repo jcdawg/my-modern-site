@@ -11,7 +11,7 @@ export const metadata = pageMetadata({
 
 export default function GuidesIndex() {
     const salesGuides = [
-        { title: "Sales Recruiting Firms for AE Hires (2026)", href: "/guides/best-sales-recruiting-agencies-2026", desc: "What a sales recruiting firm does, plus a short list of firms for AE and senior AE hires (not ranked)." },
+        { title: "What a Sales Recruiting Firm Does and How to Choose", href: "/guides/best-sales-recruiting-agencies-2026", desc: "What a sales recruiting firm does, how to choose one for AE and senior AE searches, and a short list of firms (not ranked)." },
         { title: "How to Hire a VP of Sales", href: "/guides/who-to-hire-vp-sales-startup", desc: "Founder playbook: scorecard, search process, when to stay AE-led, and Seat / Milestone / specialist fees." },
         { title: "How to Hire an Account Executive", href: "/guides/how-to-hire-account-executive", desc: "Mid-level AE hiring: motion match, public-source pay, interview scorecard, time to hire and ramp." },
         { title: "How to Hire an Enterprise AE", href: "/guides/how-to-hire-enterprise-account-executive", desc: "Hunter or book of business, how to check they built the deal, and sourced pay, quota and ramp for any AE with enterprise experience." },
@@ -19,11 +19,12 @@ export default function GuidesIndex() {
         { title: "How to Hire a Sales Manager", href: "/guides/how-to-hire-a-sales-manager", desc: "Hire or promote a top AE, player coach vs pure manager, an interview scorecard, and pay from BLS and RepVue." },
         { title: "How to Hire a Sales Team", href: "/guides/how-to-hire-a-sales-team", desc: "Who to hire first, the order to add roles, an AE scorecard, interview steps, and pay from RepVue, The Bridge Group and BLS." },
         { title: "Account Executive OTE 2026", href: "/guides/account-executive-ote-by-level", desc: "Account executive OTE in 2026 by level, including senior AE OTE, from RepVue, Bridge Group and dated postings." },
+        { title: "2027 AE OTE Report", href: "/guides/account-executive-ote-report-2027", desc: "AE, senior AE and sales manager OTE by segment and metro, base to variable split, and live job post ranges, all sourced." },
         { title: "How Long to Hire an AE", href: "/guides/how-long-does-it-take-to-hire-an-account-executive", desc: "How long AE and enterprise AE searches take, what changes the timeline, and a short sourced OTE summary." },
         { title: "AE Interview Questions", href: "/guides/account-executive-interview-questions", desc: "Spot a real closer: deal walkthrough red flags, the hiccups question, how to run a role play, and what hiring research says." },
         { title: "GTM Engineer Recruiters", href: "/guides/gtm-engineer-recruiting", desc: "Who recruits GTM engineers, GTM engineer vs sales engineer, what to screen for, public-source pay, and how The Kas Group runs these searches." },
         { title: "Sales Recruiters to Hire for AI Companies", href: "/guides/sales-recruiters-for-ai-companies", desc: "A list of sales recruiters for AI companies (not ranked), what each firm is best for, and what to look for in AE and GTM engineer hires." },
-        { title: "Sales Recruiters to Hire Account Executives", href: "/guides/sales-recruiters-for-account-executives", desc: "A list of sales recruiters for mid level, senior and enterprise AE hiring, what each firm is best for, and how to vet one." },
+        { title: "Account Executive Recruiters for B2B Tech and SaaS", href: "/guides/sales-recruiters-for-account-executives", desc: "A list of sales recruiters for mid level, senior and enterprise AE hiring, what each firm is best for, and how to vet one." },
         { title: "Hire SDRs & AEs Fast", href: "/guides/how-to-hire-saas-sdrs-fast-ramp", desc: "Zero-ramp hiring: motion-match traits, quota-verified numbers, a 4-week scorecard, and comp math." },
         { title: "Top Exec Search Firms", href: "/guides/top-executive-search-firms-sales-leaders", desc: "Best firms for CRO and VP-level sales leadership." },
         { title: "What Is Fractional Recruiting? (2026 Guide)", href: "/guides/fractional-recruiting-guide", desc: "What fractional recruiting is, how it differs from contingency and retained, who it fits, cost, and how a Kas engagement runs." },
@@ -43,7 +44,7 @@ export default function GuidesIndex() {
         { title: "Blog: They Cut the SDRs. Now Every AE Prospects.", href: "/blog/sdr-team-cut-aes-prospect", desc: "When SDR teams get cut and AEs prospect on a bigger quota: who thrives, who burns out, and how to test an AE before you hire." },
         { title: "Blog: SDR or GTM Engineer?", href: "/blog/sdr-or-gtm-engineer-pipeline-hire", desc: "A founder's framework for one pipeline seat: the questions to answer first, plus outside data on GTM engineer hiring and pay." },
         { title: "Top Software Sales Recruiters for SaaS Startups", href: "/guides/best-recruiters-saas-startups-sales", desc: "Software sales recruiters and SaaS sales recruiters compared for Seed to Series B, listed not ranked." },
-        { title: "B2B Sales Recruiters to Hire Account Executives", href: "/guides/best-recruiting-agencies-b2b-sales", desc: "A list of B2B sales recruiters and recruiting agencies for AE and senior AE hiring (not ranked)." },
+        { title: "B2B Sales Recruiters and B2B Search Agencies", href: "/guides/best-recruiting-agencies-b2b-sales", desc: "A list of B2B sales recruiters, B2B search agencies and B2B headhunters for B2B sales hiring (not ranked)." },
         { title: "Top Sales Headhunters (US)", href: "/guides/top-sales-headhunters-us", desc: "Sales headhunters active across the US, and how to pick one for your market." },
         { title: "Best Firms to Hire a CRO", href: "/guides/best-firms-hire-cro", desc: "Who runs CRO searches well, what they cost, and how to assess a CRO." },
         { title: "Korn Ferry Alternatives", href: "/guides/affordable-alternatives-korn-ferry", desc: "Boutique and fractional options for leadership searches without legacy-firm fees." },

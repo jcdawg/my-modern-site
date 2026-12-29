@@ -43,6 +43,7 @@ const entries: Entry[] = [
     { path: '/guides/how-to-hire-a-sales-team', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/how-to-hire-senior-account-executive', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/account-executive-ote-by-level', changeFrequency: 'weekly', priority: 0.9 },
+    { path: '/guides/account-executive-ote-report-2027', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/how-long-does-it-take-to-hire-an-account-executive', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/account-executive-interview-questions', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/gtm-engineer-recruiting', changeFrequency: 'weekly', priority: 0.9 },

@@ -135,7 +135,7 @@ export default function HowLongToHireAnAccountExecutive() {
                     <div className="space-y-4">
                         <h2 className={h2}>AE OTE in 2026: Short Summary</h2>
                         <p>
-                            <a href={SRC.repvue} className={link}>RepVue&apos;s 2026 sales salary guide</a> puts the median across all AEs at $200K OTE on a $100K base, and enterprise AEs at $275K OTE on a $140K base. <a href={SRC.bridgeAe} className={link}>The Bridge Group&apos;s 2026 AE survey</a> of 158 B2B companies also found a median AE OTE of $200K, with a median quota of $960K. For pay by level, from SDR to strategic AE, see <Link href="/guides/account-executive-ote-by-level" className={link}>AE OTE by level</Link>.
+                            <a href={SRC.repvue} className={link}>RepVue&apos;s 2026 sales salary guide</a> puts the median across all AEs at $200K OTE on a $100K base, and enterprise AEs at $275K OTE on a $140K base. <a href={SRC.bridgeAe} className={link}>The Bridge Group&apos;s 2026 AE survey</a> of 158 B2B companies also found a median AE OTE of $200K, with a median quota of $960K. For pay by level, from SDR to strategic AE, see <Link href="/guides/account-executive-ote-by-level" className={link}>AE OTE by level</Link>. For pay by segment and metro going into 2027, see the <Link href="/guides/account-executive-ote-report-2027" className={link}>2027 Account Executive OTE Report</Link>.
                         </p>
                     </div>
 

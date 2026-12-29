@@ -14,7 +14,7 @@ export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.desc
 
 const SRC = {
     fox: "https://www.foxbusiness.com/economy/us-jobs-report-september-2026",
-    jec: "https://www.jec.senate.gov/public/vendor/_accounts/JEC-R/employment/national/Monthly%20Employment%20Update%20(PDF).pdf",
+    jec: "https://www.jec.senate.gov/posts_rep/496k-jobs-gained-in-fy2026-29k-jobs-added-in-september-participation-rate-relatively-steady-657c2df6/",
     kpmg: "https://kpmg.com/us/en/articles/2026/september-2026-jobs-report.html",
     signalhire: "https://blog.signalhire.com/top-sales-trends-2026-understanding-sales-hiring-buyer-behavior-and-the-trends-to-watch-as-almost-every-major-market-falls/",
     herizon: "https://herizon.io/research/labor-market/2026-10",
@@ -200,7 +200,7 @@ export default function JobsReportStillNoGreatRepsPost() {
 
                     <ul className="list-disc pl-6 space-y-2 text-base">
                         <li><a href={SRC.fox} className={link}>September jobs report: US economy added jobs at a slower pace amid uncertainty</a>, Fox Business, October 2, 2026. BLS headline of 29,000 jobs, the 90,000 LSEG estimate, 4.2% unemployment, the combined 60,000 downward revision, and the Adam Schickling quote.</li>
-                        <li><a href={SRC.jec} className={link}>Employment Situation, September 2026</a>, Joint Economic Committee summary of BLS data, released October 2, 2026. Private payrolls up 46,000, government down 17,000, information sector down 120,000 over the year.</li>
+                        <li><a href={SRC.jec} className={link}>496K Jobs Gained in FY2026, 29K Jobs Added in September, Participation Rate Relatively Steady</a>, Joint Economic Committee summary of BLS data. Private payrolls up 46,000, government down 17,000, information sector down 120,000 over the year.</li>
                         <li><a href={SRC.kpmg} className={link}>Payroll numbers fuel consumer angst in September</a>, KPMG, October 2, 2026. Information sector down 10,000 in September.</li>
                         <li><a href={SRC.signalhire} className={link}>Top Sales Trends 2026</a>, SignalHire, September 14, 2026 (updated October 6, 2026). Vendor internal search data. US sales searches down 26.7%, US SDR searches up 67.0%, global sales leadership searches up 107.0%.</li>
                         <li><a href={SRC.herizon} className={link}>October 2026 labor market report</a>, Herizon, October 5, 2026. Global sample of about 60,000 postings, written for a Finland audience. Startup postings up 90% to 6,831, sales share down from 69.9 to 55.8 per 1,000.</li>

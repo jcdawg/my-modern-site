@@ -20,7 +20,7 @@ const SRC = {
     shrm: "https://www.shrm.org/executive-network/insights/people-strategy/state-of-recruiting-2025-insights-to-maximize-recruitment",
 };
 
-const UPDATED = { iso: "2026-12-04", label: "Dec 4, 2026" };
+const UPDATED = { iso: "2026-12-27", label: "Dec 27, 2026" };
 
 const STEPS = [
     {
@@ -180,7 +180,7 @@ export default function HowToHireAccountExecutive() {
                             <li><a href={SRC.bridge} className={link}>Bridge Group 2026</a> survey of 158 B2B companies: median AE OTE $200K; median quota $960K.</li>
                         </ul>
                         <p>
-                            Full ladder from SDR to enterprise AE: <Link href="/guides/account-executive-ote-by-level" className={link}>account executive OTE in 2026 by level</Link>.
+                            Full ladder from SDR to enterprise AE: <Link href="/guides/account-executive-ote-by-level" className={link}>account executive OTE in 2026 by level</Link>. For pay by segment and metro going into 2027, see the <Link href="/guides/account-executive-ote-report-2027" className={link}>2027 Account Executive OTE Report</Link>.
                         </p>
                     </div>
 

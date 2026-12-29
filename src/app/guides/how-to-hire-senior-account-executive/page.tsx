@@ -21,7 +21,7 @@ const SRC = {
     salesfuel: "https://salesfuel.com/177000-new-salesfuel-research-shows-a-bad-sales-hire-costs-sales-managers-more-than-a-luxury-car/",
     gong: "https://www.gong.io/blog/data-shows-top-reps-dont-just-sell-they-orchestrate-with-ai",
     sackett: "https://doi.org/10.1037/apl0000994",
-    compyl: "https://jobs.ashbyhq.com/compyl/5aa4c145-c120-459f-a64c-2b5ce2c212f5",
+    temporal: "https://jobs.ashbyhq.com/temporal/48072bf7-9536-4fc6-903a-706cc15be276",
     coworker: "https://jobs.ashbyhq.com/coworker/5ddd4b0b-089a-4a72-87be-b2887bad96b0",
 };
 
@@ -36,11 +36,11 @@ const FAQS = [
     },
     {
         q: "How much does a senior account executive make?",
-        a: "Expect an OTE between the RepVue mid-market median of $180K and the enterprise median of $275K. RepVue's median for all AEs is $200K OTE on a $100K base. Two live Senior AE postings in October 2026 showed a 50/50 split, one at $240K to $300K OTE and one with a $125K to $140K base.",
+        a: "Expect an OTE between the RepVue mid-market median of $180K and the enterprise median of $275K. RepVue's median for all AEs is $200K OTE on a $100K base. Two Senior AE postings checked in December 2026 show a 50/50 split: Temporal at a $150K salary plus $150K commission, and Coworker.ai at $250K to $280K OTE on a $125K to $140K base.",
     },
     {
         q: "How many years of experience should a senior AE have?",
-        a: "The Bridge Group's 2026 survey found AEs average 3.7 years of experience at hire, up from 2.7 in 2022. That covers all AEs, so senior hires usually bring more. Two live Senior AE postings in October 2026 asked for 5+ years and for 5 to 7 years.",
+        a: "The Bridge Group's 2026 survey found AEs average 3.7 years of experience at hire, up from 2.7 in 2022. That covers all AEs, so senior hires usually bring more. Two Senior AE postings checked in December 2026 asked for enterprise software sales experience, typically 4+ years, and for 5 to 7 years.",
     },
     {
         q: "What should I ask in a senior AE interview?",
@@ -180,10 +180,10 @@ export default function HowToHireSeniorAccountExecutive() {
                         <ul className="list-disc pl-6 space-y-2">
                             <li><strong className="text-navy-900">All AEs.</strong> <a href={SRC.repvue} className={link}>RepVue&apos;s sales salary guide</a> shows a median base of $100,000 and a median OTE of $200,000.</li>
                             <li><strong className="text-navy-900">Quota.</strong> The Bridge Group found a median AE quota of $960K, which is 4.6x the $200K median OTE. Bridge also has 48% of AEs at quota.</li>
-                            <li><strong className="text-navy-900">Live postings.</strong> Two Senior AE postings, live in October 2026, are single examples, not medians. <a href={SRC.compyl} className={link}>Compyl</a> lists $240,000 to $300,000 OTE on a 50/50 split, asks for 5+ years, and expects the AE to source and close $800K to $1.2M+ in ARR a year. <a href={SRC.coworker} className={link}>Coworker.ai</a> lists a 50/50 split on a $125K to $140K base, asks for 5 to 7 years, and prefers Series A to C experience.</li>
+                            <li><strong className="text-navy-900">Live postings.</strong> Two Senior AE postings are single examples, not medians. <a href={SRC.temporal} className={link}>Temporal</a>, first published in November 2026, lists a $150,000 salary plus $150,000 commission and asks for enterprise software sales experience, typically 4+ years. <a href={SRC.coworker} className={link}>Coworker.ai</a> lists $250,000 to $280,000 OTE on a 50/50 split with a $125,000 to $140,000 base, asks for 5 to 7 years, and prefers Series A to C experience.</li>
                         </ul>
                         <p>
-                            Put together, most senior AE offers land between the mid-market median of $180K and the enterprise median of $275K. Some startup postings run above that. For how to structure the plan, read <Link href="/blog/early-stage-sales-comp-first-ae-ote" className={link}>what to pay your first AE</Link>. For every level from SDR to enterprise AE, see <Link href="/guides/account-executive-ote-by-level" className={link}>AE OTE by level</Link>.
+                            Put together, most senior AE offers land between the mid-market median of $180K and the enterprise median of $275K. Some startup postings run above that. For how to structure the plan, read <Link href="/blog/early-stage-sales-comp-first-ae-ote" className={link}>what to pay your first AE</Link>. For every level from SDR to enterprise AE, see <Link href="/guides/account-executive-ote-by-level" className={link}>AE OTE by level</Link>, and for senior AE pay ranges from live job postings, see the <Link href="/guides/account-executive-ote-report-2027" className={link}>2027 Account Executive OTE Report</Link>.
                         </p>
                     </div>
 
@@ -274,8 +274,8 @@ export default function HowToHireSeniorAccountExecutive() {
                             <li>SalesFuel research on the cost of a bad sales hire, June 2026. Vendor survey of 316 US sales managers. <a href={SRC.salesfuel} className={link}>{SRC.salesfuel}</a></li>
                             <li>Data shows top reps don&apos;t just sell, they orchestrate (with AI), Gong Labs, April 28, 2025. Vendor data on 1.8 million deals. <a href={SRC.gong} className={link}>{SRC.gong}</a></li>
                             <li>Sackett, Zhang, Berry and Lievens, Journal of Applied Psychology, 2022. Peer reviewed. <a href={SRC.sackett} className={link}>{SRC.sackett}</a></li>
-                            <li>Senior Account Executive posting, Compyl, live October 2026. Single employer example. <a href={SRC.compyl} className={link}>{SRC.compyl}</a></li>
-                            <li>Senior Account Executive posting, Coworker.ai, live October 2026. Single employer example. <a href={SRC.coworker} className={link}>{SRC.coworker}</a></li>
+                            <li>Senior Account Executive, New Logo, West posting, Temporal, first published November 2026, checked December 27, 2026. Single employer example. <a href={SRC.temporal} className={link}>{SRC.temporal}</a></li>
+                            <li>Senior Account Executive posting, Coworker.ai, checked December 27, 2026. Single employer example. <a href={SRC.coworker} className={link}>{SRC.coworker}</a></li>
                         </ul>
                     </div>
 

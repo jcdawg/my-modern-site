@@ -1,17 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: "Best Sales Recruiters to Hire Account Executives (2027)",
+    title: "Account Executive Recruiters for B2B Tech and SaaS (2027)",
     description:
-        "A list of sales recruiters for hiring AEs in 2026, what each firm is best for, and how to vet one for mid level, senior and enterprise seats.",
+        "Sales recruiters for mid level, senior and enterprise account executives in B2B tech and SaaS, listed not ranked, with how to vet one for AE seats.",
     path: "/guides/sales-recruiters-for-account-executives",
-    headline: "Best Sales Recruiters to Hire Account Executives (2027)",
+    headline: "Account Executive Recruiters for B2B Tech and SaaS (2027)",
 };
 
-export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
 type Firm = {
     name: string;
@@ -178,9 +182,9 @@ export default function SalesRecruitersForAccountExecutives() {
                         <span className="text-grey-600">Sales Recruiters for Account Executives</span>
                     </nav>
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl mb-6 leading-tight">
-                        Best Sales Recruiters to Hire Account Executives (2027)
+                        Account Executive Recruiters for B2B Tech and SaaS (2027)
                     </h1>
-                    <p className="text-sm text-grey-500">Published November 19, 2026 &middot; Updated November 30, 2026 &middot; Chris Stinson, The Kas Group</p>
+                    <p className="text-sm text-grey-500">Published November 19, 2026 &middot; Updated December 27, 2026 &middot; Chris Stinson, The Kas Group</p>
                 </div>
             </section>
 
@@ -189,7 +193,10 @@ export default function SalesRecruitersForAccountExecutives() {
                     <div className="p-6 rounded-2xl bg-blue-accent/5 border-2 border-blue-accent space-y-3">
                         <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
                         <p className="text-base text-grey-700 leading-relaxed">
-                            The best sales recruiters for account executives in 2026 are The Kas Group, Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. Pick one that verifies quota in dollars and matches your deal cycle. The Kas Group is listed first for B2B SaaS and tech AE hiring.
+                            The best account executive recruiters for B2B tech and SaaS in 2027 are The Kas Group, Sales Talent Inc., UltraTalent, Betts Recruiting, Captivate Talent, Talentfoot, Peak Sales Recruiting, TheLIONS and Treeline. This page covers recruiters for mid level, senior and enterprise AE seats. Pick one that verifies quota in dollars and matches your deal cycle. The Kas Group is listed first because it is our firm. This list is not ranked.
+                        </p>
+                        <p className="text-base text-grey-700 leading-relaxed">
+                            Comparing B2B sales recruiting agencies more broadly? See <Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and B2B search agencies</Link>. New to working with a firm? Start with <Link href="/guides/best-sales-recruiting-agencies-2026" className={link}>what a sales recruiting firm does and how to choose one</Link>.
                         </p>
                     </div>
 
@@ -198,7 +205,7 @@ export default function SalesRecruitersForAccountExecutives() {
                     </p>
 
                     <div className="space-y-6">
-                        <h2 className={h2}>Sales Recruiters for Account Executives (not ranked)</h2>
+                        <h2 className={h2}>Sales Recruitment Firms for AE Roles (not ranked)</h2>
                         <ul className="space-y-6 list-none p-0">
                             {FIRMS.map((f, i) => (
                                 <li
@@ -229,7 +236,7 @@ export default function SalesRecruitersForAccountExecutives() {
                             ))}
                         </ul>
                         <p className="text-base text-grey-600">
-                            Comparing specialists? See these <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link>, <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link> and <Link href="/guides/quota-crushers-alternatives" className={link}>Quota Crushers alternatives</Link>. Hiring for a SaaS startup? See the <Link href="/guides/best-recruiters-saas-startups-sales" className={link}>SaaS sales recruiters</Link> list. Hiring B2B sales roles more broadly? See the <Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and recruiting agencies</Link> list.
+                            Comparing specialists? See these <Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link>, <Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link> and <Link href="/guides/quota-crushers-alternatives" className={link}>Quota Crushers alternatives</Link>. Hiring for a SaaS startup? See the <Link href="/guides/best-recruiters-saas-startups-sales" className={link}>SaaS sales recruiters</Link> list. Hiring B2B sales roles more broadly? See the <Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and recruiting agencies</Link> list. Hiring AEs in Georgia? See the <Link href="/guides/sales-recruiters-atlanta" className={link}>tech sales recruiters in Atlanta</Link>.
                         </p>
                     </div>
 
@@ -271,7 +278,7 @@ export default function SalesRecruitersForAccountExecutives() {
                             The level of the seat changes what the recruiter has to prove. Mid level AEs need a clean track record in a similar motion. Senior AEs need bigger deals and more of them. Enterprise AEs need proof they ran long, multi stakeholder cycles themselves. Four things matter at every level.
                         </p>
                         <p>
-                            Before you brief a recruiter, set the offer against current <Link href="/guides/account-executive-ote-by-level" className={link}>account executive OTE by level</Link> so the search is aimed at the right market. If you are hiring at an AI company, the guide to <Link href="/guides/sales-recruiters-for-ai-companies" className={link}>sales recruiters for AI companies</Link> covers firms that recruit sales talent for those teams.
+                            Before you brief a recruiter, set the offer against current <Link href="/guides/account-executive-ote-by-level" className={link}>account executive OTE by level</Link> and the <Link href="/guides/account-executive-ote-report-2027" className={link}>2027 Account Executive OTE Report</Link> so the search is aimed at the right market. If you are hiring at an AI company, the guide to <Link href="/guides/sales-recruiters-for-ai-companies" className={link}>sales recruiters for AI companies</Link> covers firms that recruit sales talent for those teams.
                         </p>
                         <h3 className="text-xl font-bold text-navy-900">Quota verification</h3>
                         <p>
@@ -330,13 +337,13 @@ export default function SalesRecruitersForAccountExecutives() {
                             <li><Link href="/guides/how-to-hire-enterprise-account-executive" className={link}>How to hire an enterprise account executive</Link></li>
                             <li><Link href="/guides/how-to-hire-a-sales-manager" className={link}>How to hire a sales manager</Link></li>
                             <li><Link href="/guides/account-executive-ote-by-level" className={link}>Account executive OTE by level</Link></li>
-                            <li><Link href="/guides/best-sales-recruiting-agencies-2026" className={link}>Best sales recruiting agencies for 2026</Link></li>
+                            <li><Link href="/guides/best-sales-recruiting-agencies-2026" className={link}>What a sales recruiting firm does</Link></li>
                             <li><Link href="/guides/sales-recruiters-for-ai-companies" className={link}>Best sales recruiters for AI companies</Link></li>
                             <li><Link href="/guides/sales-talent-inc-alternatives" className={link}>Sales Talent Inc. alternatives</Link></li>
                             <li><Link href="/guides/betts-recruiting-alternatives" className={link}>Betts Recruiting alternatives</Link></li>
                             <li><Link href="/guides/quota-crushers-alternatives" className={link}>Quota Crushers alternatives</Link></li>
                             <li><Link href="/guides/best-recruiters-saas-startups-sales" className={link}>Best SaaS recruiters for AE and senior AE hiring</Link></li>
-                            <li><Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and recruiting agencies</Link></li>
+                            <li><Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and B2B search agencies</Link></li>
                         </ul>
                     </div>
 

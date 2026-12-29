@@ -6,16 +6,16 @@ import ArticleJsonLd from "@/components/ArticleJsonLd";
 const PAGE = {
     title: "Fractional Recruiting for Startups (2026)",
     description:
-        "Making your first 1 to 5 sales hires at seed to Series B? See when fractional recruiting fits, when it does not, the cost and how the first 90 days go.",
+        "Top fractional recruiters for seed-stage founders making the first 1 to 5 sales hires. When fractional recruiting fits, the cost and the first 90 days.",
     path: "/guides/fractional-recruiting-for-startups",
 };
 
 export const metadata = pageMetadata({ ...PAGE, type: "article" });
 
-const UPDATED = { iso: "2026-11-25T14:30:00-05:00", label: "Nov 25, 2026" };
+const UPDATED = { iso: "2026-12-10T10:30:00-05:00", label: "Dec 10, 2026" };
 
 const DEFINITION =
-    "Fractional recruiting for startups is a monthly retainer for a part time recruiter who joins the founding team and runs the first sales hires inside the company's own process. The recruiter writes the scorecard, sources and screens candidates, runs interviews and helps close offers for early AE and SDR seats.";
+    "Top fractional recruiters for seed-stage founders work on a monthly retainer as a part time recruiter who joins the founding team and runs the first sales hires inside the company's own process. The recruiter writes the scorecard, sources and screens candidates, runs interviews and helps close offers for early AE and SDR seats.";
 
 const SHORT_ANSWER =
     "Fractional recruiting for startups is a monthly retainer for an embedded recruiter who runs your first sales hires inside your own process. It fits seed to Series B teams planning two to five sales hires in the next two quarters. Contingency, by comparison, usually costs 20% to 25% of first year cash compensation for each hire, according to SHRM.";

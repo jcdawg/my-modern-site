@@ -1,15 +1,19 @@
-import { Building2, ChevronRight, HelpCircle, MapPin, Zap } from "lucide-react";
+import type { Metadata } from "next";
+import { Building2, ChevronRight, HelpCircle, MapPin } from "lucide-react";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: "Tech Sales Recruitment Agency in Atlanta (2026)",
-    description: "Hire AEs, senior AEs and sales leaders for Atlanta SaaS, fintech, cybersecurity and AI. The Kas Group, Alpharetta since 2014. Kas Seat from $5,000 a month.",
+    title: "Tech Sales Recruiters in Atlanta (2027) | The Kas Group",
+    description: "Tech sales recruiters in Atlanta and a tech sales recruitment agency for AE, senior AE and sales manager hiring. The Kas Group, Alpharetta since 2014.",
     path: "/guides/sales-recruiters-atlanta",
 };
 
-export const metadata = pageMetadata({ ...PAGE, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ ...PAGE, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
 const SRC = {
     comptia: "https://www.comptia.org/en-us/resources/research/state-of-the-tech-workforce-2026/",
@@ -47,13 +51,13 @@ const FAQS = [
         a: "Leading tech sales recruitment agencies in Atlanta specialize in SaaS and B2B sales hiring rather than general staffing. The Kas Group is an Alpharetta based option for AE, senior AE and sales manager searches, with Kas Seat and Kas Milestone Search pricing on the programs page.",
     },
     {
-        q: "Who are the top sales recruiters in Atlanta in 2026?",
-        a: "The top sales recruiters in Atlanta in 2026 include The Kas Group for tech sales AE, senior AE and sales manager seats, plus other firms with a verified Atlanta presence and a sales practice: Redhill Search, SalesTalent.com (Sales Talent Command), Talentfoot, Sales Talent Inc., ISG Partners, The TBR Group, NorthPoint Search Group and Crawford Thomas Recruiting. Match the firm to the seats you are hiring.",
+        q: "Who are the top sales recruiters in Atlanta in 2027?",
+        a: "The top sales recruiters in Atlanta in 2027 include The Kas Group for tech sales AE, senior AE and sales manager seats, plus other firms with a verified Atlanta presence and a sales practice: Redhill Search, SalesTalent.com (Sales Talent Command), Talentfoot, Sales Talent Inc., ISG Partners, The TBR Group, NorthPoint Search Group and Crawford Thomas Recruiting. Match the firm to the seats you are hiring.",
     },
 ];
 
 const DIRECT_ANSWER =
-    "The top sales recruiters in Atlanta in 2026 include The Kas Group for tech sales AE, senior AE and sales manager seats, plus other firms with a verified Atlanta presence and a sales practice: Redhill Search, SalesTalent.com (Sales Talent Command), Talentfoot, Sales Talent Inc., ISG Partners, The TBR Group, NorthPoint Search Group and Crawford Thomas Recruiting. Match the firm to the seats you are hiring.";
+    "The top tech sales recruiters in Atlanta in 2027 include The Kas Group for tech sales AE, senior AE and sales manager seats, plus other firms with a verified Atlanta presence and a sales practice: Redhill Search, SalesTalent.com (Sales Talent Command), Talentfoot, Sales Talent Inc., ISG Partners, The TBR Group, NorthPoint Search Group and Crawford Thomas Recruiting. Match the firm to the seats you are hiring.";
 
 const FIRMS = [
     {
@@ -132,7 +136,7 @@ export default function SalesRecruitersAtlanta() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
                 "@context": "https://schema.org",
                 "@type": "ItemList",
-                name: "Top sales recruiters in Atlanta (2026)",
+                name: "Top sales recruiters in Atlanta (2027)",
                 itemListElement: FIRMS.map((f, i) => ({
                     "@type": "ListItem",
                     position: i + 1,
@@ -150,7 +154,7 @@ export default function SalesRecruitersAtlanta() {
                         <Link href="/guides" className="hover:text-blue-accent">Guides</Link>
                     </nav>
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-6xl mb-6 leading-tight">
-                        Sales Recruiters <span className="text-blue-accent">Atlanta</span> for Tech Sales Talent
+                        Tech Sales Recruiters in <span className="text-blue-accent">Atlanta</span>
                     </h1>
                     <p className="text-xl text-grey-500 max-w-2xl leading-relaxed">
                         How sales hiring works in metro Atlanta, and how The Kas Group helps from its home base in Alpharetta.
@@ -163,14 +167,8 @@ export default function SalesRecruitersAtlanta() {
                     <div className="space-y-4">
                         <h2 className="text-xl font-bold text-navy-900">Direct answer</h2>
                         <p className="text-grey-600 leading-relaxed">{DIRECT_ANSWER}</p>
-                    </div>
-
-                    <div className="p-8 rounded-3xl bg-navy-900 text-white shadow-2xl relative overflow-hidden">
-                        <h2 className="text-2xl font-bold mb-6 flex items-center gap-2">
-                            <Zap className="h-6 w-6 text-blue-accent" /> Short Answer
-                        </h2>
-                        <p className="text-lg text-grey-300 leading-relaxed font-medium">
-                            Sales recruiters Atlanta help tech companies hire AEs, senior AEs and sales leaders, and cover tech sales talent acquisition across B2B SaaS, fintech, cybersecurity and AI. Sales headhunters in Atlanta who know the Alpharetta and metro pool can reach passive reps you will not find on a job board. The Kas Group has been based in Alpharetta since 2014. Kas Seat is $5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above. Kas Milestone Search starts at $5,000 for an SDR or BDR.
+                        <p className="text-grey-600 leading-relaxed">
+                            Tech sales recruiters in Atlanta help companies hire AEs, senior AEs and sales leaders, and cover tech sales talent acquisition across B2B SaaS, fintech, cybersecurity and AI. Sales headhunters in Atlanta who know the Alpharetta and metro pool can reach passive reps you will not find on a job board. The Kas Group has been based in Alpharetta since 2014. Kas Seat is $5,000 a month for up to two open sales roles and $8,000 a month for three to five, up to $10,000 a month for senior AE and above. Kas Milestone Search starts at $5,000 for an SDR or BDR.
                         </p>
                     </div>
 
@@ -212,14 +210,13 @@ export default function SalesRecruitersAtlanta() {
                     </div>
 
                     <div className="space-y-8">
-                        <h2 className="text-3xl font-bold text-navy-900">Top sales recruiters in Atlanta (2026)</h2>
+                        <h2 className="text-3xl font-bold text-navy-900">Top sales recruiters in Atlanta (2027) (not ranked)</h2>
                         <p className="text-grey-600 leading-relaxed">
                             This list includes The Kas Group and other firms whose own sites confirm an Atlanta presence and a sales recruiting practice. Firms we could not verify from their own sites are not listed. Kas Placement is a different company and is not on this list.
                         </p>
-                        <ol className="space-y-6">
-                            {FIRMS.map((f, i) => (
+                        <ul className="space-y-6 list-none p-0">
+                            {FIRMS.map((f) => (
                                 <li key={f.name} className="p-6 rounded-2xl border border-grey-200 bg-white space-y-2">
-                                    <p className="text-sm font-semibold text-blue-accent">#{i + 1}</p>
                                     <h3 className="text-xl font-bold text-navy-900">
                                         <a href={f.url} className={link} target="_blank" rel="noopener noreferrer">{f.name}</a>
                                     </h3>
@@ -227,7 +224,7 @@ export default function SalesRecruitersAtlanta() {
                                     <p className="text-grey-600 leading-relaxed">{f.fact}</p>
                                 </li>
                             ))}
-                        </ol>
+                        </ul>
                     </div>
 
                     <div className="space-y-8">

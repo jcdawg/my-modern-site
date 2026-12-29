@@ -11,7 +11,7 @@ const PAGE = {
     headline: "Account Executive OTE in 2026: Senior Account Executive OTE and Pay by Level",
 };
 
-const UPDATED = { iso: "2026-11-26", label: "Nov 26, 2026" };
+const UPDATED = { iso: "2026-12-27", label: "Dec 27, 2026" };
 
 export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
 
@@ -19,18 +19,18 @@ const SRC = {
     repvue: "https://www.repvue.com/blog/sales-salary-guide",
     bridgeAe: "https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics",
     bridgeSdr: "https://www.bridgegroupinc.com/research/2025-sdr-models-metrics-report-the-bridge-group",
-    compyl: "https://jobs.ashbyhq.com/compyl/5aa4c145-c120-459f-a64c-2b5ce2c212f5",
+    temporal: "https://jobs.ashbyhq.com/temporal/48072bf7-9536-4fc6-903a-706cc15be276",
     coworker: "https://jobs.ashbyhq.com/coworker/5ddd4b0b-089a-4a72-87be-b2887bad96b0",
 };
 
 const FAQS = [
     {
         q: "What is the OTE for an account executive by level?",
-        a: "RepVue's 2026 self-reported medians put SMB AEs at $135K OTE, mid-market AEs at $180K and enterprise AEs at $275K. SDRs sit at $85K. Senior AE has no separate RepVue median, and two dated postings from October 2026 showed $240K to $300K OTE and a $125K to $140K base.",
+        a: "RepVue's 2026 self-reported medians put SMB AEs at $135K OTE, mid-market AEs at $180K and enterprise AEs at $275K. SDRs sit at $85K. Senior AE has no separate RepVue median, and two senior AE postings checked in December 2026 list a $150K salary plus $150K commission at Temporal, and $250K to $280K OTE on a $125K to $140K base at Coworker.ai.",
     },
     {
         q: "What is senior account executive OTE in 2026?",
-        a: "No survey we found reports a separate senior AE median. A Compyl senior AE posting live in October 2026 lists $240K to $300K OTE on a $120K to $150K base, and a Coworker.ai posting from the same month lists a $125K to $140K base. Both use a 50/50 split. For context, RepVue's 2026 enterprise AE median is $275K OTE.",
+        a: "No survey we found reports a separate senior AE median. A Temporal senior AE posting first published in November 2026 lists a $150K salary plus $150K commission, and a Coworker.ai posting checked in December 2026 lists $250K to $280K OTE on a $125K to $140K base. Both use a 50/50 split. For context, RepVue's 2026 enterprise AE median is $275K OTE.",
     },
     {
         q: "What is the median OTE for all account executives?",
@@ -42,7 +42,7 @@ const FAQS = [
     },
     {
         q: "What is a typical base to variable split for an AE?",
-        a: "RepVue reports that base lands between 50% and 53% of OTE across closing AE roles. SDRs keep about 71% of OTE as base. Both October 2026 senior AE postings cited here use a 50/50 split.",
+        a: "RepVue reports that base lands between 50% and 53% of OTE across closing AE roles. SDRs keep about 71% of OTE as base. Both senior AE postings cited here use a 50/50 split.",
     },
     {
         q: "How much does an enterprise AE make?",
@@ -57,7 +57,7 @@ const SUMMARY = [
     { level: "Mid-market AE", ote: "$180K", base: "$95K", source: "RepVue 2026 median", href: "repvue" },
     { level: "Enterprise AE", ote: "$275K", base: "$140K", source: "RepVue 2026 median", href: "repvue" },
     { level: "Strategic AE", ote: "$300K", base: "$150K", source: "RepVue 2026 median", href: "repvue" },
-    { level: "Senior AE", ote: "$240K to $300K", base: "$120K to $150K", source: "Compyl posting, October 2026 (single example)", href: "compyl" },
+    { level: "Senior AE", ote: "$300K (salary plus commission)", base: "$150K", source: "Temporal posting, November 2026 (single example)", href: "temporal" },
     { level: "All AEs", ote: "$200K", base: "$100K", source: "RepVue 2026 median. Bridge Group 2026 median OTE is also $200K.", href: "repvue" },
 ] as const;
 
@@ -66,8 +66,8 @@ const ROWS = [
     { level: "SMB AE", base: "$70K", ote: "$135K", src: "RepVue 2026" },
     { level: "Mid-market AE", base: "$95K", ote: "$180K", src: "RepVue 2026" },
     { level: "All AEs (reference)", base: "$100K", ote: "$200K", src: "RepVue 2026. Bridge Group 2026 median OTE is also $200K." },
-    { level: "Senior AE", base: "$120K to $150K", ote: "$240K to $300K", src: "Compyl posting, October 2026. Single example, not a median." },
-    { level: "Senior AE", base: "$125K to $140K", ote: "Not listed", src: "Coworker.ai posting, October 2026. Single example, not a median." },
+    { level: "Senior AE", base: "$150K", ote: "$300K (salary plus commission)", src: "Temporal posting, November 2026. Single example, not a median." },
+    { level: "Senior AE", base: "$125K to $140K", ote: "$250K to $280K", src: "Coworker.ai posting, checked December 2026. Single example, not a median." },
     { level: "Enterprise AE", base: "$140K", ote: "$275K", src: "RepVue 2026" },
     { level: "Strategic AE", base: "$150K", ote: "$300K", src: "RepVue 2026" },
 ];
@@ -113,11 +113,11 @@ export default function AccountExecutiveOteByLevel() {
                 <div className="mx-auto max-w-4xl space-y-12 text-grey-700 leading-relaxed text-lg">
 
                     <blockquote className="border-l-4 border-blue-accent pl-4 text-navy-900 font-medium">
-                        <strong>Short answer:</strong> RepVue&apos;s 2026 self-reported medians put SDR OTE at $85K, SMB AE at $135K, mid-market AE at $180K and enterprise AE at $275K. The median across all AEs is $200K, and the Bridge Group&apos;s 2026 survey lands on the same number. Senior AE has no separate median. Dated postings from October 2026 run $240K to $300K OTE.
+                        <strong>Short answer:</strong> RepVue&apos;s 2026 self-reported medians put SDR OTE at $85K, SMB AE at $135K, mid-market AE at $180K and enterprise AE at $275K. The median across all AEs is $200K, and the Bridge Group&apos;s 2026 survey lands on the same number. Senior AE has no separate median. Dated senior AE postings checked in December 2026 list $250K to $300K at target.
                     </blockquote>
 
                     <p className="text-sm text-grey-500">
-                        All figures on this page come from named outside sources, linked in the text and listed at the end. None of it is Kas placement data. RepVue figures are self-reported by reps. Postings are single examples, not medians.
+                        All figures on this page come from named outside sources, linked in the text and listed at the end. None of it is Kas placement data. RepVue figures are self-reported by reps. Postings are single examples, not medians. For pay by metro, sales manager OTE and more dated postings, see the <Link href="/guides/account-executive-ote-report-2027" className={link}>2027 Account Executive OTE Report</Link>.
                     </p>
 
                     <p className="text-base text-navy-900">
@@ -127,7 +127,7 @@ export default function AccountExecutiveOteByLevel() {
                     <div className="space-y-4">
                         <h2 className={h2}>Account executive OTE in 2026</h2>
                         <p className="text-navy-900">
-                            The median account executive OTE in 2026 is $200K on a $100K base, according to <a href={SRC.repvue} className={link}>RepVue&apos;s self-reported 2026 data</a>, and <a href={SRC.bridgeAe} className={link}>the Bridge Group&apos;s 2026 survey</a> of 158 B2B companies also lands at $200K. By segment, RepVue puts SMB AEs at $135K, mid-market AEs at $180K, enterprise AEs at $275K and strategic AEs at $300K. Senior AE has no separate survey median, and a <a href={SRC.compyl} className={link}>Compyl posting from October 2026</a> lists $240K to $300K OTE on a $120K to $150K base.
+                            The median account executive OTE in 2026 is $200K on a $100K base, according to <a href={SRC.repvue} className={link}>RepVue&apos;s self-reported 2026 data</a>, and <a href={SRC.bridgeAe} className={link}>the Bridge Group&apos;s 2026 survey</a> of 158 B2B companies also lands at $200K. By segment, RepVue puts SMB AEs at $135K, mid-market AEs at $180K, enterprise AEs at $275K and strategic AEs at $300K. Senior AE has no separate survey median, and a <a href={SRC.temporal} className={link}>Temporal posting from November 2026</a> lists a $150K salary plus $150K commission, which is $300K at target on a 50/50 split.
                         </p>
                         <div className="overflow-x-auto border border-grey-200 rounded-2xl shadow-sm bg-white">
                             <table className="w-full text-left border-collapse text-base">
@@ -203,7 +203,7 @@ export default function AccountExecutiveOteByLevel() {
                     <div className="space-y-4">
                         <h2 className={h2}>Senior AE OTE</h2>
                         <p>
-                            No survey we found reports a separate senior AE median. Two dated postings show where offers land. <a href={SRC.compyl} className={link}>Compyl</a>, live in October 2026, lists $240K to $300K OTE on a $120K to $150K base with a 50/50 split. <a href={SRC.coworker} className={link}>Coworker.ai</a>, live in October 2026, lists a $125K to $140K base with a 50/50 split. For how to hire one, read <Link href="/guides/how-to-hire-senior-account-executive" className={link}>how to hire a senior account executive</Link>.
+                            No survey we found reports a separate senior AE median. Two dated postings show where offers land. <a href={SRC.temporal} className={link}>Temporal</a>, first published in November 2026, lists a $150K salary plus $150K commission. <a href={SRC.coworker} className={link}>Coworker.ai</a>, checked in December 2026, lists $250K to $280K OTE on a 50/50 split, with a $125K to $140K base. For how to hire one, read <Link href="/guides/how-to-hire-senior-account-executive" className={link}>how to hire a senior account executive</Link>.
                         </p>
                     </div>
 
@@ -255,8 +255,8 @@ export default function AccountExecutiveOteByLevel() {
                             <li>Sales Salary Guide: What Sales Reps are Earning in 2026, RepVue, January 2, 2026, July 2026 update. Self-reported data. <a href={SRC.repvue} className={link}>{SRC.repvue}</a></li>
                             <li>AE Models, Motions &amp; Metrics: 2026 Research Report, The Bridge Group, June 22, 2026. Survey of 158 B2B companies. <a href={SRC.bridgeAe} className={link}>{SRC.bridgeAe}</a></li>
                             <li>SDR Models &amp; Metrics Report, The Bridge Group, 2025. Survey of 351 B2B companies. <a href={SRC.bridgeSdr} className={link}>{SRC.bridgeSdr}</a></li>
-                            <li>Senior Account Executive posting, Compyl, live October 2026. Single employer example. <a href={SRC.compyl} className={link}>{SRC.compyl}</a></li>
-                            <li>Senior Account Executive posting, Coworker.ai, live October 2026. Single employer example. <a href={SRC.coworker} className={link}>{SRC.coworker}</a></li>
+                            <li>Senior Account Executive, New Logo, West posting, Temporal, first published November 2026, checked December 27, 2026. Single employer example. <a href={SRC.temporal} className={link}>{SRC.temporal}</a></li>
+                            <li>Senior Account Executive posting, Coworker.ai, checked December 27, 2026. Single employer example. <a href={SRC.coworker} className={link}>{SRC.coworker}</a></li>
                         </ul>
                     </div>
 
