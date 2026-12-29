@@ -20,6 +20,7 @@ const {
     SCAN_COVERS,
     TRACK_COPY,
     MARKET_SCAN_PAGE_META,
+    JOB_DETAILS_MAX_LENGTH,
 } = await import(pathToFileURL(lib).href);
 
 assert.equal(parseMarketScanTrack(undefined), "sales");
@@ -44,6 +45,7 @@ const remotePayload = buildMarketScanPayload({
     workArrangement: "Remote",
     city: "Atlanta",
     jobDescriptionUrl: "",
+    jobDescriptionDetails: "",
     name: "Chris Test",
     email: "chris@example.com",
 });
@@ -55,6 +57,7 @@ assert.equal(remotePayload.work_arrangement, "Remote");
 assert.equal(remotePayload.city, undefined);
 assert.ok(!("city" in remotePayload));
 assert.ok(!("job_description_url" in remotePayload));
+assert.ok(!("job_description_details" in remotePayload));
 assert.match(remotePayload._subject, /Free market scan/);
 
 const hybridPayload = buildMarketScanPayload({
@@ -64,6 +67,7 @@ const hybridPayload = buildMarketScanPayload({
     workArrangement: "Hybrid",
     city: "Austin",
     jobDescriptionUrl: "https://example.com/jobs/1",
+    jobDescriptionDetails: "Looking for someone who has shipped LLM features in production.",
     name: "Alex",
     email: "alex@example.com",
 });
@@ -73,8 +77,27 @@ assert.equal(hybridPayload.role, "Staff LLM Engineer");
 assert.equal(hybridPayload.role_custom, "Staff LLM Engineer");
 assert.equal(hybridPayload.city, "Austin");
 assert.equal(hybridPayload.job_description_url, "https://example.com/jobs/1");
+assert.equal(
+    hybridPayload.job_description_details,
+    "Looking for someone who has shipped LLM features in production."
+);
 assert.match(hybridPayload.message, /Staff LLM Engineer/);
 assert.match(hybridPayload.message, /Austin/);
+assert.match(hybridPayload.message, /shipped LLM features/);
+
+const longDetails = "x".repeat(JOB_DETAILS_MAX_LENGTH + 500);
+const capped = buildMarketScanPayload({
+    track: "sales",
+    selectedRole: "Account Executive",
+    customRole: "",
+    workArrangement: "Remote",
+    city: "",
+    jobDescriptionUrl: "",
+    jobDescriptionDetails: longDetails,
+    name: "Cap Test",
+    email: "cap@example.com",
+});
+assert.equal(capped.job_description_details.length, JOB_DETAILS_MAX_LENGTH);
 
 const currentAiRoles = [
     "Head of AI / Chief Data Officer",

@@ -14,6 +14,9 @@ export type RoleGroup = {
     titles: string[];
 };
 
+/** Cap pasted job details so a full JD fits without unbounded payloads. */
+export const JOB_DETAILS_MAX_LENGTH = 15000;
+
 export type MarketScanRequestInput = {
     track: MarketScanTrack;
     selectedRole: string;
@@ -21,6 +24,7 @@ export type MarketScanRequestInput = {
     workArrangement: WorkArrangement | "";
     city: string;
     jobDescriptionUrl: string;
+    jobDescriptionDetails: string;
     name: string;
     email: string;
 };
@@ -329,6 +333,7 @@ export function buildMarketScanPayload(input: MarketScanRequestInput): Record<st
     const city =
         arrangement === "Hybrid" || arrangement === "On-site" ? input.city.trim() : "";
     const jobUrl = input.jobDescriptionUrl.trim();
+    const jobDetails = input.jobDescriptionDetails.trim().slice(0, JOB_DETAILS_MAX_LENGTH);
 
     const messageLines = [
         `Track: ${track}`,
@@ -340,6 +345,7 @@ export function buildMarketScanPayload(input: MarketScanRequestInput): Record<st
         `Work arrangement: ${arrangement}`,
         city ? `City: ${city}` : "",
         jobUrl ? `Job description URL: ${jobUrl}` : "",
+        jobDetails ? `Job description / details:\n${jobDetails}` : "",
     ].filter(Boolean);
 
     const payload: Record<string, string> = {
@@ -359,6 +365,7 @@ export function buildMarketScanPayload(input: MarketScanRequestInput): Record<st
 
     if (city) payload.city = city;
     if (jobUrl) payload.job_description_url = jobUrl;
+    if (jobDetails) payload.job_description_details = jobDetails;
 
     return payload;
 }
