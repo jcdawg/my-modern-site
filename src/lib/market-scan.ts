@@ -119,6 +119,88 @@ export const SCAN_COVERS = [
     "For specialized roles, how deep the pool really is, and which tradeoffs on location, comp, or requirements would widen it",
 ];
 
+/** Shown beside the sample thumbnail and inside the viewer for both tracks. */
+export const SAMPLE_REPORT_DISCLAIMER =
+    "This is a sample. Your actual report will include more information specific to your role.";
+
+/** Sample report assets shown beside the request form. Full pages load only when the viewer opens. */
+export type SampleReportAssets = {
+    company: string;
+    role: string;
+    thumbSrc: string;
+    thumbWidth: number;
+    thumbHeight: number;
+    page1Src: string;
+    page2Src: string;
+    pageWidth: number;
+    pageHeight: number;
+    pdfSrc: string;
+    thumbAlt: string;
+    page1Alt: string;
+    page2Alt: string;
+    dialogTitle: string;
+};
+
+export const SAMPLE_REPORTS: Record<MarketScanTrack, SampleReportAssets> = {
+    sales: {
+        company: "Larkspire Software",
+        role: "Enterprise Account Executive, Southeast",
+        thumbSrc: "/images/market-scan/sales-sample-thumb.webp",
+        thumbWidth: 480,
+        thumbHeight: 621,
+        page1Src: "/images/market-scan/sales-sample-page-1.webp",
+        page2Src: "/images/market-scan/sales-sample-page-2.webp",
+        pageWidth: 1600,
+        pageHeight: 2071,
+        pdfSrc: "/images/market-scan/sales-sample.pdf",
+        thumbAlt:
+            "Thumbnail of a sample sales market scan for Larkspire Software, a fictional company, covering an Enterprise Account Executive role",
+        page1Alt:
+            "Page 1 of a sample sales market scan for Larkspire Software, a fictional company, covering an Enterprise Account Executive role in the Southeast",
+        page2Alt:
+            "Page 2 of a sample sales market scan for Larkspire Software, a fictional company, with compensation ranges and a sourcing plan",
+        dialogTitle: "Sample sales market scan",
+    },
+    ai: {
+        company: "Tirandel Health",
+        role: "Data Engineer, Healthcare Data Platforms",
+        thumbSrc: "/images/market-scan/ai-sample-thumb.webp",
+        thumbWidth: 480,
+        thumbHeight: 621,
+        page1Src: "/images/market-scan/ai-sample-page-1.webp",
+        page2Src: "/images/market-scan/ai-sample-page-2.webp",
+        pageWidth: 1600,
+        pageHeight: 2071,
+        pdfSrc: "/images/market-scan/ai-sample.pdf",
+        thumbAlt:
+            "Thumbnail of a sample AI and Data market scan for Tirandel Health, a fictional company, covering a Data Engineer role",
+        page1Alt:
+            "Page 1 of a sample AI and Data market scan for Tirandel Health, a fictional company, covering a Data Engineer role in healthcare data platforms",
+        page2Alt:
+            "Page 2 of a sample AI and Data market scan for Tirandel Health, a fictional company, with compensation ranges and a sourcing plan",
+        dialogTitle: "Sample AI and Data market scan",
+    },
+};
+
+/** Fire GA4 + Vercel Analytics when a visitor opens a sample report. Track id only, no visitor data. */
+export function fireSampleReportOpened(track: MarketScanTrack) {
+    if (typeof window === "undefined") return;
+
+    const eventParams: Record<string, string> = { track };
+
+    if (typeof window.gtag === "function") {
+        window.gtag("event", "sample_report_opened", eventParams);
+    }
+
+    void import("@vercel/analytics")
+        .then(({ track: vaTrack }) => {
+            vaTrack("sample_report_opened", eventParams);
+        })
+        .catch(() => {
+            // no-op if the package is unavailable
+        });
+}
+
 /** Titles within each group are ordered junior to senior. */
 export const SALES_ROLE_GROUPS: RoleGroup[] = [
     {
