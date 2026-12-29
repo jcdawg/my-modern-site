@@ -11,6 +11,7 @@ import {
     type MarketScanTrack,
 } from "@/lib/market-scan";
 import MarketScanForm from "./MarketScanForm";
+import SampleReportPreview from "./SampleReportPreview";
 
 type MarketScanClientProps = {
     /** Server-resolved track from ?track= so deep links paint correctly with no flash. */
@@ -127,6 +128,7 @@ export default function MarketScanClient({ initialTrack }: MarketScanClientProps
                                 <p className="mt-6 text-sm text-grey-600 leading-relaxed">
                                     It is free, with no obligation. It is a good way to see how we think before you decide anything.
                                 </p>
+                                <SampleReportPreview track={track} />
                             </div>
                         </aside>
                     </div>

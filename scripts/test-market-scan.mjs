@@ -4,10 +4,12 @@
  * Run: node --experimental-strip-types scripts/test-market-scan.mjs
  */
 import assert from "node:assert/strict";
+import { accessSync, constants } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const lib = join(dirname(fileURLToPath(import.meta.url)), "..", "src", "lib", "market-scan.ts");
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const lib = join(root, "src", "lib", "market-scan.ts");
 const {
     parseMarketScanTrack,
     buildMarketScanPayload,
@@ -21,6 +23,7 @@ const {
     TRACK_COPY,
     MARKET_SCAN_PAGE_META,
     JOB_DETAILS_MAX_LENGTH,
+    SAMPLE_REPORTS,
 } = await import(pathToFileURL(lib).href);
 
 assert.equal(parseMarketScanTrack(undefined), "sales");
@@ -144,5 +147,20 @@ assert.ok(!MARKET_SCAN_PAGE_META.title.includes("AI, ML"));
 assert.ok(SALES_ROLE_GROUPS.some((g) => g.category.includes("Sales Management")));
 assert.ok(salesTitles.some((t) => t.includes("CRO")));
 assert.ok(SCAN_COVERS.length >= 4);
+
+assert.equal(SAMPLE_REPORTS.sales.company, "Larkspire Software");
+assert.equal(SAMPLE_REPORTS.ai.company, "Tirandel Health");
+assert.equal(SAMPLE_REPORTS.sales.thumbWidth, 480);
+assert.equal(SAMPLE_REPORTS.sales.pageWidth, 1600);
+assert.equal(SAMPLE_REPORTS.ai.thumbHeight, 621);
+assert.equal(SAMPLE_REPORTS.ai.pageHeight, 2071);
+for (const track of ["sales", "ai"]) {
+    const sample = SAMPLE_REPORTS[track];
+    for (const src of [sample.thumbSrc, sample.page1Src, sample.page2Src, sample.pdfSrc]) {
+        assert.ok(src.startsWith("/images/market-scan/"), `${track} asset path: ${src}`);
+        accessSync(join(root, "public", src.slice(1)), constants.R_OK);
+    }
+    assert.ok(!/[—–]/.test(sample.thumbAlt + sample.page1Alt + sample.page2Alt + sample.dialogTitle));
+}
 
 console.log("market-scan: track, role, and payload cases passed");
