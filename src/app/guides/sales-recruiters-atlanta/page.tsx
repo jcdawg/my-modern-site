@@ -205,7 +205,9 @@ export default function SalesRecruitersAtlanta() {
                                 <li>
                                     <Link href="/recruit/sales" className={`${link} font-semibold`}>Sales recruiting with The Kas Group</Link>
                                 </li>
-                            </ul>
+                                                        <li><Link href="/guides/best-recruiters-saas-startups-sales" className={link}>software sales recruiters outside Atlanta</Link></li>
+                            <li><Link href="/guides/tech-sales-recruiters" className={link}>tech sales recruiters nationwide</Link></li>
+</ul>
                         </div>
                     </div>
 

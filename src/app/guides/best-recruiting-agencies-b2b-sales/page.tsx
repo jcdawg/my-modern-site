@@ -366,7 +366,10 @@ export default function BestRecruitingAgenciesB2bSales() {
                             <li><Link href="/guides/retained-vs-contingency-recruiting" className={link}>Retained vs contingency recruiting</Link></li>
                             <li><Link href="/guides/how-to-hire-account-executive" className={link}>How to hire an account executive</Link></li>
                             <li><Link href="/guides/how-to-hire-a-sales-manager" className={link}>How to hire a sales manager</Link></li>
-                        </ul>
+                                                    <li><Link href="/guides/best-recruiters-saas-startups-sales" className={link}>SaaS recruiting firms and software sales recruitment agencies</Link></li>
+                            <li><Link href="/guides/top-sales-headhunters-us" className={link}>top sales recruiters in the US</Link></li>
+                            <li><Link href="/guides/tech-sales-recruiters" className={link}>tech sales recruiters</Link></li>
+</ul>
                     </div>
 
                     <div className="space-y-4">

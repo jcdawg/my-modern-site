@@ -144,7 +144,11 @@ export default function SalesRecruiting() {
             </section>
             {/* FAQ Section */}
             <section className="py-24 bg-grey-50 border-t border-grey-100">
-                <div className="mx-auto max-w-4xl px-6 lg:px-8">
+                <div className="mb-12 p-6 rounded-2xl bg-grey-50 border border-grey-200">
+                        <p className="text-grey-700 leading-relaxed">Planning a Sales Manager search? Read our employer guide on <Link href="/guides/how-to-hire-a-sales-manager" className="text-blue-accent font-semibold hover:underline">how to hire a sales manager</Link>. Comparing firms nationwide? See our guide to <Link href="/guides/tech-sales-recruiters" className="text-blue-accent font-semibold hover:underline">tech sales recruiters</Link>.</p>
+                    </div>
+
+                    <div className="mx-auto max-w-4xl px-6 lg:px-8">
                     <h2 className="text-3xl font-bold tracking-tight text-navy-900 sm:text-4xl mb-12 text-center">Frequently Asked Questions</h2>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                         {FAQS.map((f) => (

@@ -6,12 +6,12 @@ import ArticleJsonLd from "@/components/ArticleJsonLd";
 const PAGE = {
     title: "Account Executive OTE 2026: Senior AE OTE by Level",
     description:
-        "Account executive OTE in 2026 by level, SDR to strategic AE, plus senior account executive OTE from dated postings. RepVue and Bridge Group, all sourced.",
+        "Account executive OTE by level for employers setting an offer: sourced pay ranges from SDR to senior, enterprise and strategic AE.",
     path: "/guides/account-executive-ote-by-level",
     headline: "Account Executive OTE in 2026: Senior Account Executive OTE and Pay by Level",
 };
 
-const UPDATED = { iso: "2026-12-27", label: "Dec 27, 2026" };
+const UPDATED = { iso: "2026-12-31", label: "Dec 31, 2026" };
 
 export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
 
@@ -24,6 +24,10 @@ const SRC = {
 };
 
 const FAQS = [
+    {
+        q: "What is a competitive OTE to offer an account executive?",
+        a: "Set OTE against the deal size and band you are hiring for using public benchmarks rather than a guess. RepVue's 2026 self-reported medians put SMB AEs at $135K OTE, mid-market AEs at $180K and enterprise AEs at $275K, with SDRs at $85K. For senior AEs, dated December 2026 postings checked for this guide list $150K base plus $150K commission at Temporal and $250K to $280K OTE on a $125K to $140K base at Coworker.ai, both on a 50/50 split.",
+    },
     {
         q: "What is the OTE for an account executive by level?",
         a: "RepVue's 2026 self-reported medians put SMB AEs at $135K OTE, mid-market AEs at $180K and enterprise AEs at $275K. SDRs sit at $85K. Senior AE has no separate RepVue median, and two senior AE postings checked in December 2026 list a $150K salary plus $150K commission at Temporal, and $250K to $280K OTE on a $125K to $140K base at Coworker.ai.",

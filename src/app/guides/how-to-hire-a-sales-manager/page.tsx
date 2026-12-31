@@ -322,6 +322,16 @@ export default function HowToHireASalesManager() {
                         </p>
                     </div>
 
+                    <div className="space-y-4">
+                        <h2 className={h2}>When to Use a Sales Manager Recruiter</h2>
+                        <p>
+                            You can usually hire a sales manager directly if you already have a strong internal candidate who wants to coach, or if your founder network includes proven front-line managers from your exact deal size and sales motion. Bring in a sales manager recruiter when you need an outside player-coach who has built pipeline and managed AEs at your stage, and when inbound applicants are mostly career managers from larger teams who have not closed deals in years.
+                        </p>
+                        <p>
+                            Watch for common recruiter red flags before you start: firms that forward unvetted resumes within 48 hours without verifying team attainment, recruiters who cannot explain the difference between a player-coach and a second-line director, or agencies that pitch every candidate on the same generic script. A specialist should screen for both personal quota history and the reps that candidate actually coached.
+                        </p>
+                    </div>
+
                     <div className="space-y-6">
                         <h2 className={h2}>Frequently Asked Questions</h2>
                         {FAQS.map((f) => (

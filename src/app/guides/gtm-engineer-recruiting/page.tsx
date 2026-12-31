@@ -1,17 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { pageMetadata } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: "GTM Engineer Recruiters: How to Hire (2026)",
+    title: "GTM Engineer and Sales Engineer Recruiters (2027)",
     description:
         "Who recruits GTM engineers, how The Kas Group runs these searches, GTM engineer vs sales engineer, and public-source pay ranges.",
     path: "/guides/gtm-engineer-recruiting",
     headline: "GTM Engineer Recruiters: How to Hire GTM Engineers and Sales Engineers",
 };
 
-export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
 const SRC = {
     bls: "https://www.bls.gov/ooh/sales/sales-engineers.htm",
@@ -156,6 +160,27 @@ export default function GtmEngineerRecruiting() {
                         <p>
                             These are different measures. BLS is a wage survey for a defined occupation. Revnu is an analyst sample of job postings. Read them as direction, not a single market number.
                         </p>
+                    </div>
+
+                    <div id="sales-engineer-recruiters" className="space-y-4 scroll-mt-24">
+                        <h2 className={h2}>Sales Engineer Recruiters for SaaS and AI Companies</h2>
+                        <p>
+                            If you are hiring classic pre-sales engineers or solutions engineers alongside GTM engineers, look for sales engineer recruiters that list technical seller seats on their own sites. Listed not ranked, with The Kas Group first:
+                        </p>
+                        <ul className="list-disc pl-6 space-y-2 text-grey-700">
+                            <li>
+                                <strong className="text-navy-900">The Kas Group:</strong> Recruits GTM engineers, sales engineers, AEs and senior AEs for B2B SaaS and AI companies on Kas Seat or Kas Milestone Search, with <Link href="/guides/sales-recruiters-for-ai-companies" className={link}>AI sales recruiting</Link> coverage for technical buyers.
+                            </li>
+                            <li>
+                                <strong className="text-navy-900"><a href="https://www.captivatetalent.com/" target="_blank" rel="noopener noreferrer" className={link}>Captivate Talent</a>:</strong> Recruits revenue teams for high growth tech companies in the US and Canada, and explicitly includes sales engineers and GTM engineers in its RevOps and GTM practice.
+                            </li>
+                            <li>
+                                <strong className="text-navy-900"><a href="https://www.stage1gtm.com/" target="_blank" rel="noopener noreferrer" className={link}>s1</a>:</strong> A GTM recruiting firm for AI and SaaS startups whose AI startup practice lists founding AEs, account executives, sales engineers and GTM engineers.
+                            </li>
+                            <li>
+                                <strong className="text-navy-900"><a href="https://www.formativesp.com/" target="_blank" rel="noopener noreferrer" className={link}>Formative Search Partners</a>:</strong> Recruits go to market and technical pre-sales roles for B2B software and AI companies, including sales engineers and solutions consultants.
+                            </li>
+                        </ul>
                     </div>
 
                     <div className="space-y-4">

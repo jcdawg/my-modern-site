@@ -5,11 +5,10 @@ import { pageMetadata, SITE_URL } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: "Best Sales Recruiters to Hire for AI Companies (2027)",
-    description:
-        "Sales recruiters for AI companies and AI sales tech recruiting, listed by fit, not ranked, with what each firm is best for when hiring AEs.",
+    title: "Sales Recruiters for AI Companies: AE Hiring (2027)",
+    description: "Compare sales recruiters for AI companies hiring AEs, senior AEs and sales managers. See which firm fits your stage, sales cycle and hiring program.",
     path: "/guides/sales-recruiters-for-ai-companies",
-    headline: "Best Sales Recruiters to Hire for AI Companies (2027)",
+    headline: "Sales Recruiters for AI Companies: AE Hiring (2027)",
 };
 
 export const metadata: Metadata = {
@@ -230,7 +229,7 @@ export default function SalesRecruitersForAiCompanies() {
                         <span className="text-grey-600">Sales Recruiters for AI Companies</span>
                     </nav>
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl mb-6 leading-tight">
-                        Best Sales Recruiters to Hire for AI Companies (2027)
+                        Sales Recruiters for AI Companies: AE Hiring (2027)
                     </h1>
                     <p className="text-sm text-grey-500">Updated Dec 27, 2026 &middot; Chris Stinson, The Kas Group</p>
                 </div>
@@ -432,7 +431,8 @@ export default function SalesRecruitersForAiCompanies() {
                             <li><Link href="/guides/gtm-engineer-recruiting" className={link}>GTM engineer recruiting</Link></li>
                             <li><Link href="/guides/how-to-hire-a-sales-manager" className={link}>How to hire a sales manager</Link></li>
                             <li><Link href="/guides/best-recruiters-saas-startups-sales" className={link}>Best SaaS sales recruiters for startups</Link></li>
-                        </ul>
+                                                    <li><Link href="/guides/gtm-engineer-recruiting#sales-engineer-recruiters" className={link}>sales engineer recruiters</Link></li>
+</ul>
                     </div>
 
                     <div className="space-y-4">

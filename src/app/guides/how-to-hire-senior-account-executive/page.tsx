@@ -236,6 +236,10 @@ export default function HowToHireSeniorAccountExecutive() {
                         </p>
                     </div>
 
+                    <p className="text-grey-700 leading-relaxed">
+                        Hiring a mid-level rep instead of a senior seat? See our step-by-step guide on <Link href="/guides/how-to-hire-account-executive" className={link}>how to hire an account executive</Link>.
+                    </p>
+
                     <div className="p-10 rounded-3xl bg-navy-900 text-white relative overflow-hidden">
                         <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(37,99,235,0.25),transparent)]" />
                         <h2 className="text-2xl font-bold mb-4 relative z-10">Hiring a senior AE?</h2>
