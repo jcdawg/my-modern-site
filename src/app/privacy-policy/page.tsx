@@ -31,6 +31,7 @@ const sections = [
         paragraphs: [
             "Like most websites, the Site uses cookies and similar technologies to help it function properly and to understand how visitors use the Site.",
             "We use Google Analytics (our Analytics ID: G-HSFJV4BFRG) to collect standard usage data, such as how many people visit the Site, which pages are viewed, and how visitors arrive at the Site. Google Analytics uses cookies to collect this information. You can learn more about how Google uses data from partner sites at https://policies.google.com/technologies/partner-sites.",
+            "We use Microsoft Clarity to understand how visitors use the Site.",
             "You can refuse or disable cookies through the settings in your browser. Disabling cookies may affect your experience on some parts of the Site.",
         ],
     },

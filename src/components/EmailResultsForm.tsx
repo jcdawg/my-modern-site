@@ -83,7 +83,7 @@ export default function EmailResultsForm({ tool, getSummary, className = "" }: P
     }
 
     return (
-        <form onSubmit={onSubmit} className={`space-y-3 ${className}`.trim()}>
+        <form onSubmit={onSubmit} className={`space-y-3 ${className}`.trim()} data-clarity-mask="True">
             <label htmlFor={emailId} className="block text-sm font-semibold text-navy-900">
                 {EMAIL_RESULTS_COPY.label}
             </label>

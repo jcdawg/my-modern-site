@@ -147,7 +147,7 @@ export default function BadHireCalculator() {
     ] as const;
 
     return (
-        <div id="calculator" className="flex scroll-mt-24 flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xl lg:flex-row">
+        <div id="calculator" className="flex scroll-mt-24 flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xl lg:flex-row" data-clarity-mask="True">
             <div className="w-full border-slate-200 bg-slate-50 p-6 sm:p-8 lg:w-1/2 lg:border-r lg:p-12">
                 <div className="mb-8 flex items-center justify-between gap-3">
                     <div className="flex items-center gap-3">

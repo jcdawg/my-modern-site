@@ -105,7 +105,7 @@ export default function ScorecardBuilder() {
 
     return (
         <div className="space-y-8">
-            <div className="grid grid-cols-1 gap-4">
+            <div className="grid grid-cols-1 gap-4" data-clarity-mask="True">
                 <div>
                     <label className="block text-sm font-semibold text-navy-900 mb-2">
                         Job description or role details
@@ -160,7 +160,7 @@ export default function ScorecardBuilder() {
             </div>
 
             {scorecard && (
-                <div id="scorecard-print" className="space-y-8 border border-grey-200 rounded-3xl p-6 md:p-10 bg-white">
+                <div id="scorecard-print" className="space-y-8 border border-grey-200 rounded-3xl p-6 md:p-10 bg-white" data-clarity-mask="True">
                     <header className="border-b border-grey-100 pb-4">
                         <p className="text-sm font-semibold text-blue-accent">Hiring Scorecard Builder, by The Kas Group</p>
                         <h2 className="text-3xl font-bold text-navy-900 mt-2">{scorecard.roleTitle}</h2>

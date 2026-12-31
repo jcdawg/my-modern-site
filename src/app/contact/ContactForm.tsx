@@ -133,7 +133,7 @@ export default function ContactForm({ defaultTopic = "Hiring", intent }: Contact
     };
 
     return (
-        <form onSubmit={handleSubmit} className="space-y-5">
+        <form onSubmit={handleSubmit} className="space-y-5" data-clarity-mask="True">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
                     <label htmlFor="name" className="block text-sm font-medium text-navy-900 mb-1.5">
