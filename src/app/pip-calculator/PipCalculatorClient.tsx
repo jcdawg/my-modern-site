@@ -86,7 +86,7 @@ export default function PipCalculatorClient({ children }: { children?: React.Rea
       </section>
 
       {/* Main Calculator Section */}
-      <section id="calculator" className="py-12 bg-white relative z-20 rounded-t-[3rem] shadow-[0_-20px_50px_rgba(0,0,0,0.5)]">
+      <section id="calculator" className="py-12 bg-white relative z-20 rounded-t-[3rem] shadow-[0_-20px_50px_rgba(0,0,0,0.5)]" data-clarity-mask="True">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           
           <div className="bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col lg:flex-row">

@@ -172,7 +172,7 @@ export default function RampTimeCalculatorClient({ children }: { children?: Reac
               </a>
             </div>
           </div>
-          <div className="relative rounded-2xl overflow-visible transform lg:translate-x-4 lg:rotate-1 hover:rotate-0 transition-transform duration-500 bg-slate-800 p-8 border border-slate-700">
+          <div className="relative rounded-2xl overflow-visible transform lg:translate-x-4 lg:rotate-1 hover:rotate-0 transition-transform duration-500 bg-slate-800 p-8 border border-slate-700" data-clarity-mask="True">
             <div className="text-center">
               <Clock className="h-16 w-16 text-blue-400 mx-auto mb-4" />
               <p className="text-3xl font-bold text-white">{weeksToFull} weeks</p>
@@ -183,7 +183,7 @@ export default function RampTimeCalculatorClient({ children }: { children?: Reac
         </div>
       </section>
 
-      <section id="calculator" className="py-12 bg-white relative z-20 rounded-t-[3rem] shadow-[0_-20px_50px_rgba(0,0,0,0.5)]">
+      <section id="calculator" className="py-12 bg-white relative z-20 rounded-t-[3rem] shadow-[0_-20px_50px_rgba(0,0,0,0.5)]" data-clarity-mask="True">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <div className="bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col lg:flex-row">
             <div className="w-full lg:w-1/2 p-8 lg:p-12 bg-slate-50 border-r border-slate-200">

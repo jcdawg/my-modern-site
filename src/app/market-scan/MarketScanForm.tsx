@@ -125,7 +125,7 @@ export default function MarketScanForm({ track }: MarketScanFormProps) {
     };
 
     return (
-        <form onSubmit={handleSubmit} className="space-y-6" noValidate>
+        <form onSubmit={handleSubmit} className="space-y-6" noValidate data-clarity-mask="True">
             <div>
                 <label htmlFor="scan-role" className="block text-sm font-medium text-navy-900 mb-1.5">
                     What role are you hiring for? *

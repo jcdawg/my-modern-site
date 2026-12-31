@@ -166,7 +166,7 @@ function Form({
 }) {
     return (
         <div className="grid items-start gap-8 lg:grid-cols-12">
-            <div className="rounded-3xl border border-grey-200 bg-white p-6 shadow-sm sm:p-8 lg:col-span-7">
+            <div className="rounded-3xl border border-grey-200 bg-white p-6 shadow-sm sm:p-8 lg:col-span-7" data-clarity-mask="True">
                 <div className="space-y-6">
                     <Field
                         id="gtm-jd"
@@ -389,7 +389,7 @@ function Report({ result, onReset }: { result: Diagnosis; onReset: () => void })
     }
 
     return (
-        <div className="space-y-6">
+        <div className="space-y-6" data-clarity-mask="True">
             <section className="gtm-rise relative overflow-hidden rounded-3xl bg-navy-900 px-6 py-8 text-white sm:px-10 sm:py-10">
                 <MarkGhost />
                 <div className="relative grid items-end gap-8 md:grid-cols-[1fr_auto]">
