@@ -1,4 +1,4 @@
-import { BadgeCheck, BarChart3, ChevronRight, HelpCircle, Star, Trophy, Zap, Database, Cpu, ShieldCheck, Target, Search, BookOpen, ArrowRight } from "lucide-react";
+import { Database, Target, ArrowRight } from "lucide-react";
 import ContactBand from "@/components/ContactBand";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
@@ -22,8 +22,8 @@ export default function GuidesIndex() {
         { title: "2027 AE OTE Report", href: "/guides/account-executive-ote-report-2027", desc: "AE, senior AE and sales manager OTE by segment and metro, base to variable split, and live job post ranges, all sourced." },
         { title: "How Long to Hire an AE", href: "/guides/how-long-does-it-take-to-hire-an-account-executive", desc: "How long AE and enterprise AE searches take, what changes the timeline, and a short sourced OTE summary." },
         { title: "AE Interview Questions", href: "/guides/account-executive-interview-questions", desc: "Spot a real closer: deal walkthrough red flags, the hiccups question, how to run a role play, and what hiring research says." },
-        { title: "GTM Engineer Recruiters", href: "/guides/gtm-engineer-recruiting", desc: "Who recruits GTM engineers, GTM engineer vs sales engineer, what to screen for, public-source pay, and how The Kas Group runs these searches." },
-        { title: "Sales Recruiters to Hire for AI Companies", href: "/guides/sales-recruiters-for-ai-companies", desc: "A list of sales recruiters for AI companies (not ranked), what each firm is best for, and what to look for in AE and GTM engineer hires." },
+        { title: "GTM Engineer and Sales Engineer Recruiters (2027)", href: "/guides/gtm-engineer-recruiting", desc: "Who recruits GTM engineers and sales engineers, GTM engineer vs sales engineer, public-source pay, and how The Kas Group runs these searches." },
+        { title: "Sales Recruiters for AI Companies: AE Hiring (2027)", href: "/guides/sales-recruiters-for-ai-companies", desc: "Compare sales recruiters for AI companies hiring AEs, senior AEs and sales managers." },
         { title: "Account Executive Recruiters for B2B Tech and SaaS", href: "/guides/sales-recruiters-for-account-executives", desc: "A list of sales recruiters for mid level, senior and enterprise AE hiring, what each firm is best for, and how to vet one." },
         { title: "Hire SDRs & AEs Fast", href: "/guides/how-to-hire-saas-sdrs-fast-ramp", desc: "Zero-ramp hiring: motion-match traits, quota-verified numbers, a 4-week scorecard, and comp math." },
         { title: "Top Exec Search Firms", href: "/guides/top-executive-search-firms-sales-leaders", desc: "Best firms for CRO and VP-level sales leadership." },
@@ -35,7 +35,7 @@ export default function GuidesIndex() {
         { title: "Retained vs Contingency", href: "/guides/retained-vs-contingency-recruiting", desc: "How contingency and retained search fees differ, using SHRM's 20 to 25 percent contingency range and Korn Ferry's one-third of first-year cash compensation." },
         { title: "Fractional vs In-House Recruiter", href: "/guides/fractional-recruiting-vs-in-house-recruiter", desc: "Fully loaded TA salary math vs Kas Seat at $5,000 a month for up to two open sales roles and $8,000 a month for three to five, and when Seed to Series B teams should hire internal TA." },
         { title: "Atlanta Sales Recruiters", href: "/guides/sales-recruiters-atlanta", desc: "The local guide to GTM talent in the Alpharetta tech corridor." },
-        { title: "Top Fractional Recruiters for Sales Teams (2026)", href: "/guides/best-fractional-sales-recruiters", desc: "Who is the top fractional recruiter for sales hiring, what they cost, and when Kas Seat beats contingency." },
+        { title: "Top Fractional Recruiters for Sales Teams (2027)", href: "/guides/best-fractional-sales-recruiters", desc: "Compare fractional recruiters for sales teams hiring AEs and sales managers, and see how fractional, retained and contingency recruiting differ." },
         { title: "Fractional Recruiting for Sales Teams", href: "/guides/fractional-recruiting-services-sales-teams", desc: "What a fractional engagement covers, who it fits, and how it compares to agencies and in-house TA." },
         { title: "Blog: Your First Sales Hire Needs a Playbook", href: "/blog/founder-led-sales-first-hire", desc: "When to move off founder-led sales, why first sales hires end in restarts, and what to write down before day one." },
         { title: "Blog: What to Pay Your First AE", href: "/blog/early-stage-sales-comp-first-ae-ote", desc: "First AE OTE for startups: SMB and mid-market $140K to $220K, enterprise $220K to $300K. Why ranges disagree, and how to pressure-test attainment." },
@@ -43,9 +43,10 @@ export default function GuidesIndex() {
         { title: "Blog: 29,000 Jobs Added and Still No Great Reps", href: "/blog/jobs-report-still-no-great-reps", desc: "Why a soft jobs report does not make sales hiring easy, why strong reps are staying put, and what it takes to move one." },
         { title: "Blog: They Cut the SDRs. Now Every AE Prospects.", href: "/blog/sdr-team-cut-aes-prospect", desc: "When SDR teams get cut and AEs prospect on a bigger quota: who thrives, who burns out, and how to test an AE before you hire." },
         { title: "Blog: SDR or GTM Engineer?", href: "/blog/sdr-or-gtm-engineer-pipeline-hire", desc: "A founder's framework for one pipeline seat: the questions to answer first, plus outside data on GTM engineer hiring and pay." },
-        { title: "Top Software Sales Recruiters for SaaS Startups", href: "/guides/best-recruiters-saas-startups-sales", desc: "Software sales recruiters and SaaS sales recruiters compared for Seed to Series B, listed not ranked." },
+        { title: "Top SaaS and Software Sales Recruiters (2027)", href: "/guides/best-recruiters-saas-startups-sales", desc: "Top SaaS and software sales recruiters for AE and senior AE hiring, listed not ranked." },
         { title: "B2B Sales Recruiters and B2B Search Agencies", href: "/guides/best-recruiting-agencies-b2b-sales", desc: "A list of B2B sales recruiters, B2B search agencies and B2B headhunters for B2B sales hiring (not ranked)." },
-        { title: "Top Sales Headhunters (US)", href: "/guides/top-sales-headhunters-us", desc: "Sales headhunters active across the US, and how to pick one for your market." },
+        { title: "Top US Sales Recruiters and Sales Headhunters (2027)", href: "/guides/top-sales-headhunters-us", desc: "Unranked national roundup of US sales recruiters and sales headhunters for AE, senior AE and sales manager hiring." },
+        { title: "Tech Sales Recruiters for AE and Senior AE Hiring (2027)", href: "/guides/tech-sales-recruiters", desc: "Compare tech sales recruiters nationwide for AE, senior AE and sales manager hiring, listed not ranked with The Kas Group first." },
         { title: "Best Firms to Hire a CRO", href: "/guides/best-firms-hire-cro", desc: "Who runs CRO searches well, what they cost, and how to assess a CRO." },
         { title: "Korn Ferry Alternatives", href: "/guides/affordable-alternatives-korn-ferry", desc: "Boutique and fractional options for leadership searches without legacy-firm fees." },
         { title: "Sales Talent Inc. Alternatives", href: "/guides/sales-talent-inc-alternatives", desc: "Sales Talent Inc. alternatives for AE hiring, compared side by side on focus, fee model and AE coverage." },

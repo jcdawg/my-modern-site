@@ -313,7 +313,7 @@ export default function Home() {
             </Link>
           </div>
           <p className="text-center mt-12 text-grey-600">
-            Comparing firms? See the <Link href="/guides/best-sales-recruiting-agencies-2026" className="text-blue-accent font-semibold hover:underline">best sales recruiting agencies for 2026</Link> and the <Link href="/guides/best-recruiting-agencies-b2b-sales" className="text-blue-accent font-semibold hover:underline">best recruiting agencies for B2B sales hiring</Link>.
+            Comparing firms? See the <Link href="/guides/best-sales-recruiting-agencies-2026" className="text-blue-accent font-semibold hover:underline">best sales recruiting agencies for 2026</Link>, the <Link href="/guides/best-recruiting-agencies-b2b-sales" className="text-blue-accent font-semibold hover:underline">best recruiting agencies for B2B sales hiring</Link>, <Link href="/guides/sales-recruiters-for-ai-companies" className="text-blue-accent font-semibold hover:underline">sales recruiters for AI companies</Link>, and <Link href="/guides/sales-recruiters-atlanta" className="text-blue-accent font-semibold hover:underline">tech sales recruiters in Atlanta</Link>.
           </p>
           <div className="text-center mt-6">
             <Link href="/blog" className="inline-flex items-center gap-2 text-navy-700 font-bold hover:text-blue-accent transition-colors">

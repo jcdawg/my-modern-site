@@ -67,6 +67,7 @@ const entries: Entry[] = [
     { path: '/guides/best-recruiting-agencies-b2b-sales', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/fractional-recruiting-services-sales-teams', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/top-sales-headhunters-us', changeFrequency: 'weekly', priority: 0.9 },
+    { path: '/guides/tech-sales-recruiters', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/best-firms-hire-cro', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/affordable-alternatives-korn-ferry', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/guides/sales-talent-inc-alternatives', changeFrequency: 'weekly', priority: 0.9 },

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { pageMetadata } from "@/lib/seo";
@@ -5,14 +6,17 @@ import ArticleJsonLd from "@/components/ArticleJsonLd";
 import ToolCallout from "@/components/ToolCallout";
 
 const PAGE = {
-    title: "How to Hire an Account Executive (Mid-Level Guide)",
+    title: "How to Hire an Account Executive: SaaS Hiring Guide",
     description:
-        "How to hire a mid-level account executive: motion match, pay from public sources, interview scorecard, time to hire and ramp. Cross-links to senior and enterprise AE guides.",
+        "How to hire an account executive: motion match, pay from public sources, interview scorecard, and ramp timeline, plus links to senior and enterprise guides.",
     path: "/guides/how-to-hire-account-executive",
-    headline: "How to Hire an Account Executive: Mid-Level AE Hiring Guide",
+    headline: "How to Hire an Account Executive: A Guide for SaaS Employers",
 };
 
-export const metadata = pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ title: PAGE.title, description: PAGE.description, path: PAGE.path, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
 const SRC = {
     repvue: "https://www.repvue.com/blog/sales-salary-guide",
@@ -125,7 +129,7 @@ export default function HowToHireAccountExecutive() {
                         <span className="text-grey-600">Hire an Account Executive</span>
                     </nav>
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl mb-6 leading-tight">
-                        How to Hire an Account Executive: Mid-Level AE Hiring Guide
+                        How to Hire an Account Executive: A Guide for SaaS Employers
                     </h1>
                     <p className="text-sm text-grey-500">Published November 9, 2026 &middot; Updated <time dateTime={UPDATED.iso}>{UPDATED.label}</time> &middot; Chris Stinson, Managing Director, The Kas Group</p>
                 </div>
@@ -147,7 +151,7 @@ export default function HowToHireAccountExecutive() {
                     <div className="space-y-4">
                         <h2 className={h2}>Who This Guide Is For</h2>
                         <p>
-                            Mid-level AE hiring: mid-market deal sizes, a proven motion, and a seat that is not yet senior or enterprise. If your first sales hire is still founder led, start with <Link href="/blog/founder-led-sales-first-hire" className={link}>your first sales hire needs a playbook</Link> before you post the role.
+                            These steps focus on mid-level AE hiring: mid-market deal sizes, a proven motion, and a seat that is not yet senior or enterprise. If you are hiring at a higher band, read <Link href="/guides/how-to-hire-senior-account-executive" className={link}>how to hire a senior account executive</Link> or <Link href="/guides/how-to-hire-enterprise-account-executive" className={link}>how to hire an enterprise account executive</Link>. If your first sales hire is still founder led, start with <Link href="/blog/founder-led-sales-first-hire" className={link}>your first sales hire needs a playbook</Link> before you post the role.
                         </p>
                     </div>
 

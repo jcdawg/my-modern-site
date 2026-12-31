@@ -344,7 +344,8 @@ export default function SalesRecruitersForAccountExecutives() {
                             <li><Link href="/guides/quota-crushers-alternatives" className={link}>Quota Crushers alternatives</Link></li>
                             <li><Link href="/guides/best-recruiters-saas-startups-sales" className={link}>Best SaaS recruiters for AE and senior AE hiring</Link></li>
                             <li><Link href="/guides/best-recruiting-agencies-b2b-sales" className={link}>B2B sales recruiters and B2B search agencies</Link></li>
-                        </ul>
+                                                    <li><Link href="/guides/top-sales-headhunters-us" className={link}>top sales recruiters in the US</Link></li>
+</ul>
                     </div>
 
                     <div className="space-y-4">

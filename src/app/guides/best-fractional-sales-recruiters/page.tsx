@@ -1,17 +1,21 @@
+import type { Metadata } from "next";
 import { BadgeCheck, ChevronRight, HelpCircle, Layers, ListChecks, ShieldCheck, Users, Zap } from "lucide-react";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 const PAGE = {
-    title: "Top Fractional Recruiters for Sales Teams (2026)",
-    description: "Who are the top fractional recruiters for sales hiring in 2026? Fractional vs retained, contingency and in-house, six options compared, and how Kas Seat works.",
+    title: "Top Fractional Recruiters for Sales Teams (2027)",
+    description: "Compare fractional recruiters for sales teams hiring AEs and sales managers, and see how fractional, retained and contingency recruiting differ.",
     path: "/guides/best-fractional-sales-recruiters",
 };
 
-export const metadata = pageMetadata({ ...PAGE, type: "article" });
+export const metadata: Metadata = {
+    ...pageMetadata({ ...PAGE, type: "article" }),
+    title: { absolute: PAGE.title },
+};
 
-const UPDATED = { iso: "2026-11-25", label: "Nov 25, 2026" };
+const UPDATED = { iso: "2026-12-31", label: "Dec 31, 2026" };
 
 const SRC = {
     shrm: "https://www.shrm.org/topics-tools/news/talent-acquisition/how-to-work-effectively-executive-search-firm",
@@ -154,7 +158,7 @@ export default function BestFractionalSalesRecruiters() {
     const itemListSchema = {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        name: "Fractional Recruiting Options for Sales Teams (2026)",
+        name: "Fractional Recruiting Options for Sales Teams (2027)",
         itemListOrder: "https://schema.org/ItemListUnordered",
         numberOfItems: FIRMS.length,
         itemListElement: FIRMS.map((f, i) => ({
@@ -182,7 +186,7 @@ export default function BestFractionalSalesRecruiters() {
                         <Link href="/guides" className="hover:text-blue-accent">Guides</Link>
                     </nav>
                     <h1 className="text-4xl font-bold tracking-tight text-navy-900 sm:text-6xl mb-6 leading-tight">
-                        Top <span className="text-blue-accent">Fractional Recruiters</span> for Sales Teams (2026)
+                        Top <span className="text-blue-accent">Fractional Recruiters</span> for Sales Teams (2027)
                     </h1>
                     <p className="text-xl text-grey-500 max-w-2xl leading-relaxed">
                         What a fractional sales recruiter does, how it compares with retained, contingency and in-house hiring, six options side by side, and how The Kas Group runs embedded sales recruiting for Seed to Series B.
@@ -202,7 +206,7 @@ export default function BestFractionalSalesRecruiters() {
                         <h2 className="text-2xl font-bold mb-6 flex items-center gap-2">
                             <Zap className="h-6 w-6 text-blue-accent" /> Short answer
                         </h2>
-                        <p className="text-lg text-grey-300 leading-relaxed font-medium">{SHORT_ANSWER}</p>
+                        <p className="text-lg text-grey-300 leading-relaxed font-medium">{SHORT_ANSWER} Employers filling several sales roles at once can use one fractional recruiter to run those searches together.</p>
                         <p className="mt-4 text-base text-grey-300 leading-relaxed">
                             <strong className="text-white">Kas Seat pricing:</strong> {KAS_SEAT_PRICE}.
                         </p>
@@ -244,7 +248,7 @@ export default function BestFractionalSalesRecruiters() {
                     <div className="space-y-8">
                         <h2 className="text-3xl font-bold text-navy-900 flex items-center gap-3">
                             <ListChecks className="h-8 w-8 text-blue-accent" />
-                            Fractional Recruiting Options for Sales Teams in 2026
+                            Fractional Recruiting Options for Sales Teams in 2027
                         </h2>
                         <p className="text-grey-600 leading-relaxed">
                             Six ways to bring in a fractional recruiter, listed by model rather than ranked. Facts for each firm come from its own website. Match the model to the seats you are hiring.
